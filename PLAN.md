@@ -45,7 +45,7 @@ Hesap / aile paylaşımı sonraki bir aşama.
 - Tema: krem zemin, koyu yeşil, turuncu buton (bizim renk paletimiz),
   ortak bileşenler: `Button`, `OptionCard`, `Chip`, `ProgressDots`, `Stepper`.
 
-### Adım 1 — Veri modeli + tohum veriler (devam ediyor, ayrıntılar: DEVAM.md)
+### Adım 1 — Veri modeli + tohum veriler (devam ediyor)
 - ✅ Malzemeler: 2.014 malzeme, `src/data/types.ts` veri modeli, `npm run build:ingredients`
   ile `src/data/ingredients.json` (besin değeri, reyon, alerjen, diyet etiketleri, tahmini fiyat).
 - ✅ Tarif biçimi + doğrulama betiği (`npm run build:recipes`) + 72 pilot tarif (20 mutfak).

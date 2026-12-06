@@ -42,3 +42,7 @@ yarn-error.*
 
 # Referans ekran görüntüleri (başka bir uygulamaya ait, depoya girmez)
 ekran görüntüleri/
+
+# Yerel çalışma notları ve Claude Code ayarları (depoya girmez)
+DEVAM.md
+.claude/
