@@ -1,11 +1,12 @@
 import { StyleSheet, Text, View } from 'react-native';
-import { router } from 'expo-router';
+import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { CalendarCheck, Repeat, Salad, ShoppingBasket } from 'lucide-react-native';
 import { Button, Screen } from '@/components';
 import { colors, font, radius, spacing } from '@/theme';
 
 export default function Welcome() {
+  const router = useRouter();
   const { t } = useTranslation();
 
   const features = [
@@ -18,8 +19,7 @@ export default function Welcome() {
     <Screen
       footer={
         <View style={{ gap: spacing.sm }}>
-          {/* Adım 3'te burası onboarding'e gidecek */}
-          <Button title={t('common.start')} onPress={() => router.replace('/plan')} />
+          <Button title={t('common.start')} onPress={() => router.push('/onboarding/hedef')} />
           {__DEV__ && (
             <Button variant="link" title="Bileşen vitrini (geliştirici)" onPress={() => router.push('/dev')} />
           )}

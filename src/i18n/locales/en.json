@@ -26,5 +26,103 @@
     "market": "Your shopping list will live here.",
     "profile": "Your targets and settings will live here.",
     "comingSoon": "Coming soon"
+  },
+  "onboarding": {
+    "goal": {
+      "title": "What's your goal?",
+      "subtitle": "We'll set your daily calorie target around it.",
+      "options": {
+        "kilo-ver": {
+          "title": "Lose weight",
+          "desc": "About half a kilo per week"
+        },
+        "koru": {
+          "title": "Maintain my weight",
+          "desc": "Eat balanced and regularly"
+        },
+        "kas-yap": {
+          "title": "Build muscle",
+          "desc": "A few extra calories, plenty of protein"
+        }
+      },
+      "short": {
+        "kilo-ver": "weight loss",
+        "koru": "maintenance",
+        "kas-yap": "muscle gain"
+      }
+    },
+    "body": {
+      "title": "Tell us about yourself",
+      "subtitle": "We use these to estimate your daily energy needs.",
+      "sex": "Sex",
+      "sexes": {
+        "kadin": "Female",
+        "erkek": "Male"
+      },
+      "age": "Age",
+      "height": "Height",
+      "weight": "Weight",
+      "units": {
+        "age": "yrs",
+        "height": "cm",
+        "weight": "kg"
+      },
+      "range": "Must be between {{min}} and {{max}}"
+    },
+    "activity": {
+      "title": "How active are you?",
+      "subtitle": "Think of a typical week, work and exercise included.",
+      "options": {
+        "hareketsiz": {
+          "title": "Mostly sitting",
+          "desc": "Desk job, no exercise"
+        },
+        "hafif": {
+          "title": "Lightly active",
+          "desc": "Light exercise 1–3 days a week"
+        },
+        "orta": {
+          "title": "I work out regularly",
+          "desc": "Exercise 3–5 days a week"
+        },
+        "yuksek": {
+          "title": "Very active",
+          "desc": "Hard exercise 6–7 days a week"
+        },
+        "cok-yuksek": {
+          "title": "Physical job",
+          "desc": "Manual labour or training twice a day"
+        }
+      },
+      "short": {
+        "hareketsiz": "sedentary",
+        "hafif": "lightly active",
+        "orta": "moderately active",
+        "yuksek": "very active",
+        "cok-yuksek": "physical job"
+      }
+    },
+    "targets": {
+      "title": "Your daily targets",
+      "kcalUnit": "kcal / day",
+      "range": "Your plan keeps every day between {{min}} and {{max}} kcal.",
+      "protein": "Protein",
+      "fat": "Fat",
+      "carbs": "Carbs",
+      "grams": "{{value}} g",
+      "formulaTitle": "The formula, step by step",
+      "bmr": "Basal metabolic rate (Mifflin-St Jeor)",
+      "bmrCalc": "10 × {{weight}} kg + 6.25 × {{height}} cm − 5 × {{age}} yrs {{sexConst}} = {{bmr}} kcal",
+      "tdee": "Daily energy use",
+      "tdeeCalc": "{{bmr}} × {{factor}} ({{activity}}) = {{tdee}} kcal",
+      "goal": "Adjusted for your goal",
+      "goalCalc": "{{tdee}} × {{factor}} ({{goal}}) = {{kcal}} kcal",
+      "floorNote": "The calculated value fell below the safe minimum, so your target was raised to {{kcal}} kcal. Talk to a professional before going lower.",
+      "proteinCalc": "{{weight}} kg × {{perKg}} g = {{protein}} g",
+      "proteinAdjusted": "Because your BMI is {{bmi}}, protein is based on your weight at a BMI of 25 ({{weight}} kg).",
+      "macroNote": "30% of calories come from fat, the rest from carbs.",
+      "disclaimer": "These are estimates, not medical advice.",
+      "cta": "Go to my plan"
+    }
   }
 }

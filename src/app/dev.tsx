@@ -1,12 +1,13 @@
 import { useState, type ReactNode } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { router } from 'expo-router';
+import { useRouter } from 'expo-router';
 import { Armchair, Footprints, Trophy } from 'lucide-react-native';
 import { Button, Chip, OptionCard, ProgressDots, Screen, Stepper } from '@/components';
 import { colors, font, spacing } from '@/theme';
 
 /** Geliştirici vitrini: ortak bileşenleri tek yerde görmek için. */
 export default function Dev() {
+  const router = useRouter();
   const [step, setStep] = useState(4);
   const [activity, setActivity] = useState<string | null>('sit');
   const [chips, setChips] = useState<string[]>(['Akdeniz usulü']);

@@ -26,5 +26,103 @@
     "market": "Alışveriş listen burada olacak.",
     "profile": "Hedeflerin ve ayarların burada olacak.",
     "comingSoon": "Yakında"
+  },
+  "onboarding": {
+    "goal": {
+      "title": "Hedefin ne?",
+      "subtitle": "Günlük kalori hedefini buna göre ayarlayacağız.",
+      "options": {
+        "kilo-ver": {
+          "title": "Kilo vermek",
+          "desc": "Haftada yaklaşık yarım kilo"
+        },
+        "koru": {
+          "title": "Kilomu korumak",
+          "desc": "Dengeli ve düzenli beslenmek"
+        },
+        "kas-yap": {
+          "title": "Kas yapmak",
+          "desc": "Biraz fazla kalori, bol protein"
+        }
+      },
+      "short": {
+        "kilo-ver": "kilo verme",
+        "koru": "koruma",
+        "kas-yap": "kas yapma"
+      }
+    },
+    "body": {
+      "title": "Biraz kendinden bahset",
+      "subtitle": "Günlük enerji ihtiyacını bunlarla hesaplıyoruz.",
+      "sex": "Cinsiyet",
+      "sexes": {
+        "kadin": "Kadın",
+        "erkek": "Erkek"
+      },
+      "age": "Yaş",
+      "height": "Boy",
+      "weight": "Kilo",
+      "units": {
+        "age": "yaş",
+        "height": "cm",
+        "weight": "kg"
+      },
+      "range": "{{min}} ile {{max}} arasında olmalı"
+    },
+    "activity": {
+      "title": "Ne kadar hareketlisin?",
+      "subtitle": "İş ve spor dahil, sıradan bir haftanı düşün.",
+      "options": {
+        "hareketsiz": {
+          "title": "Çoğunlukla oturuyorum",
+          "desc": "Masa başı iş, egzersiz yok"
+        },
+        "hafif": {
+          "title": "Biraz hareketliyim",
+          "desc": "Haftada 1–3 gün hafif egzersiz"
+        },
+        "orta": {
+          "title": "Düzenli spor yapıyorum",
+          "desc": "Haftada 3–5 gün egzersiz"
+        },
+        "yuksek": {
+          "title": "Çok hareketliyim",
+          "desc": "Haftada 6–7 gün yoğun egzersiz"
+        },
+        "cok-yuksek": {
+          "title": "Ağır fiziksel iş",
+          "desc": "Bedensel iş ya da günde iki antrenman"
+        }
+      },
+      "short": {
+        "hareketsiz": "hareketsiz",
+        "hafif": "hafif aktif",
+        "orta": "orta aktif",
+        "yuksek": "çok aktif",
+        "cok-yuksek": "ağır iş"
+      }
+    },
+    "targets": {
+      "title": "Günlük hedeflerin",
+      "kcalUnit": "kcal / gün",
+      "range": "Planın her günü {{min}}–{{max}} kcal arasında tutar.",
+      "protein": "Protein",
+      "fat": "Yağ",
+      "carbs": "Karbonhidrat",
+      "grams": "{{value}} g",
+      "formulaTitle": "Formül, açık açık",
+      "bmr": "Bazal metabolizma (Mifflin-St Jeor)",
+      "bmrCalc": "10 × {{weight}} kg + 6,25 × {{height}} cm − 5 × {{age}} yaş {{sexConst}} = {{bmr}} kcal",
+      "tdee": "Günlük harcama",
+      "tdeeCalc": "{{bmr}} × {{factor}} ({{activity}}) = {{tdee}} kcal",
+      "goal": "Hedefe göre",
+      "goalCalc": "{{tdee}} × {{factor}} ({{goal}}) = {{kcal}} kcal",
+      "floorNote": "Hesaplanan değer güvenli alt sınırın altında kaldığı için hedef {{kcal}} kcal'ye çekildi. Daha düşük bir hedef için bir uzmana danış.",
+      "proteinCalc": "{{weight}} kg × {{perKg}} g = {{protein}} g",
+      "proteinAdjusted": "Vücut kitle indeksin {{bmi}} olduğu için protein, indeks 25'teki kiloya ({{weight}} kg) göre hesaplandı.",
+      "macroNote": "Kalorinin %30'u yağdan, kalanı karbonhidrattan gelir.",
+      "disclaimer": "Bu değerler tahmindir, tıbbi tavsiye değildir.",
+      "cta": "Planıma geç"
+    }
   }
 }

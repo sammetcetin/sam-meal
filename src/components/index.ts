@@ -4,3 +4,5 @@ export { OptionCard } from './OptionCard';
 export { ProgressDots } from './ProgressDots';
 export { Screen } from './Screen';
 export { Stepper } from './Stepper';
+export { NumberField } from './NumberField';
+export { ONBOARDING_STEPS, OnboardingHeader } from './OnboardingHeader';

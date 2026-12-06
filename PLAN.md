@@ -60,6 +60,7 @@ Hesap / aile paylaşımı sonraki bir aşama.
 - Ekrandaki gibi "Formül, açık açık" dökümü üretir.
 
 ### Adım 3 — Karşılama + Onboarding (18 adım)
+- ✅ Kısa sürüm (4 adım: hedef, beden, aktivite, hedef dökümü) — `src/app/onboarding/`. Kalan adımlar sonra eklenecek.
 1 Market seçimi · 2 Hedef · 3 Engeller · 4 Cinsiyet/yaş · 5 Boy/kilo ·
 6 Aktivite · 7 Hedefler (hesap dökümü, düzenlenebilir) · 8 Öğünler ·
 9 Beslenme tipi / çıkarılanlar · 10 Alerjiler · 11 İstenmeyen malzemeler ·
