@@ -123,6 +123,39 @@
       "macroNote": "30% of calories come from fat, the rest from carbs.",
       "disclaimer": "These are estimates, not medical advice.",
       "cta": "Go to my plan"
+    },
+    "diet": {
+      "title": "How do you eat?",
+      "subtitle": "Only recipes that fit go into your plan.",
+      "options": {
+        "hepsi": {
+          "title": "I eat everything",
+          "desc": "Meat, fish, dairy and eggs"
+        },
+        "pesketaryen": {
+          "title": "Pescatarian",
+          "desc": "No meat; fish and seafood are fine"
+        },
+        "vejetaryen": {
+          "title": "Vegetarian",
+          "desc": "No meat or fish; dairy and eggs are fine"
+        },
+        "vegan": {
+          "title": "Vegan",
+          "desc": "No animal products at all"
+        }
+      },
+      "extra": "Also",
+      "halal": {
+        "title": "Halal",
+        "desc": "No pork and no alcohol"
+      }
+    },
+    "allergy": {
+      "title": "Any allergies or intolerances?",
+      "subtitle": "Recipes containing what you pick won't be in your plan.",
+      "none": "None",
+      "note": "Allergens are detected automatically from ingredient names. If you have a serious allergy, still check the ingredients."
     }
   },
   "profile": {
@@ -132,7 +165,9 @@
     "activity": "Activity",
     "body": "Body",
     "bodyValue": "{{age}} yrs · {{height}} cm · {{weight}} kg",
-    "empty": "You haven't calculated your targets yet."
+    "empty": "You haven't calculated your targets yet.",
+    "eating": "Diet",
+    "allergens": "Allergies"
   },
   "plan": {
     "title": "Your week",

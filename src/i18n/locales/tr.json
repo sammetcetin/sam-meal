@@ -123,6 +123,39 @@
       "macroNote": "Kalorinin %30'u yağdan, kalanı karbonhidrattan gelir.",
       "disclaimer": "Bu değerler tahmindir, tıbbi tavsiye değildir.",
       "cta": "Planıma geç"
+    },
+    "diet": {
+      "title": "Nasıl besleniyorsun?",
+      "subtitle": "Planına yalnızca buna uyan tarifler girer.",
+      "options": {
+        "hepsi": {
+          "title": "Her şeyi yerim",
+          "desc": "Et, balık, süt ve yumurta"
+        },
+        "pesketaryen": {
+          "title": "Pesketaryen",
+          "desc": "Et yok, balık ve deniz ürünü var"
+        },
+        "vejetaryen": {
+          "title": "Vejetaryen",
+          "desc": "Et ve balık yok; süt ve yumurta var"
+        },
+        "vegan": {
+          "title": "Vegan",
+          "desc": "Hayvansal hiçbir ürün yok"
+        }
+      },
+      "extra": "Ek tercih",
+      "halal": {
+        "title": "Helal",
+        "desc": "Domuz ürünü ve alkol yok"
+      }
+    },
+    "allergy": {
+      "title": "Alerjin ya da hassasiyetin var mı?",
+      "subtitle": "Seçtiklerini içeren tarifler planına girmez.",
+      "none": "Yok",
+      "note": "Alerjenler malzeme adlarından otomatik belirleniyor. Ciddi bir alerjin varsa tarifin malzemelerini yine de kontrol et."
     }
   },
   "profile": {
@@ -132,7 +165,9 @@
     "activity": "Hareket",
     "body": "Beden",
     "bodyValue": "{{age}} yaş · {{height}} cm · {{weight}} kg",
-    "empty": "Henüz hedeflerini hesaplamadın."
+    "empty": "Henüz hedeflerini hesaplamadın.",
+    "eating": "Beslenme",
+    "allergens": "Alerjiler"
   },
   "plan": {
     "title": "Bu haftan",

@@ -29,7 +29,7 @@ export default function TargetsStep() {
             router.replace('/plan');
           }}
         />}>
-      <OnboardingHeader step={4} title={t('onboarding.targets.title')} />
+      <OnboardingHeader step={6} title={t('onboarding.targets.title')} />
 
       <View style={styles.hero}>
         <Text style={font.number}>{n(targets.kcal)}</Text>

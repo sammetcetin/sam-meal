@@ -5,8 +5,8 @@ import { ChevronLeft } from 'lucide-react-native';
 import { ProgressDots } from './ProgressDots';
 import { colors, font, spacing } from '@/theme';
 
-/** Kısa onboarding'in adım sayısı: hedef, beden, aktivite, sonuç. */
-export const ONBOARDING_STEPS = 4;
+/** Kısa onboarding'in adım sayısı: hedef, beden, aktivite, beslenme, alerjiler, sonuç. */
+export const ONBOARDING_STEPS = 6;
 
 type Props = { step: number; total?: number; title: string; subtitle?: string };
 

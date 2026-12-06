@@ -26,7 +26,7 @@ export default function ActivityStep() {
         <Button
           title={t('common.continue')}
           disabled={!activity}
-          onPress={() => router.push('/onboarding/hedefler')}
+          onPress={() => router.push('/onboarding/beslenme')}
         />
       }
     >

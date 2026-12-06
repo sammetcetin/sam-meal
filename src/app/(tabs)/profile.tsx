@@ -11,6 +11,7 @@ export default function ProfileScreen() {
   const router = useRouter();
   const { t } = useTranslation();
   const draft = useProfileStore((s) => s.draft);
+  const prefs = useProfileStore((s) => s.prefs);
   const profile = completeProfile(draft);
   const targets = profile ? calculateTargets(profile) : null;
 
@@ -31,6 +32,23 @@ export default function ProfileScreen() {
           <Row label={t('onboarding.targets.protein')} value={`${n(targets.proteinG)} g`} />
           <Row label={t('profile.goal')} value={t(`onboarding.goal.options.${profile.goal}.title`)} />
           <Row label={t('profile.activity')} value={t(`onboarding.activity.options.${profile.activity}.title`)} />
+          <Row
+            label={t('profile.eating')}
+            value={[
+              t(`onboarding.diet.options.${prefs.eating ?? 'hepsi'}.title`),
+              prefs.halal ? t('onboarding.diet.halal.title') : null,
+            ]
+              .filter(Boolean)
+              .join(' · ')}
+          />
+          <Row
+            label={t('profile.allergens')}
+            value={
+              prefs.allergens.length
+                ? prefs.allergens.map((a) => t(`labels.allergen.${a}`)).join(', ')
+                : t('onboarding.allergy.none')
+            }
+          />
           <Row
             label={t('profile.body')}
             value={t('profile.bodyValue', {

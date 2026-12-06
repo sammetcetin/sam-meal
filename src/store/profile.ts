@@ -3,6 +3,8 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import Storage from 'expo-sqlite/kv-store';
 import type { ActivityLevel, Goal, Profile, Sex } from '@/core/calories';
+import { DEFAULT_PREFERENCES, toggleAllergen, type EatingStyle, type Preferences } from '@/core/preferences';
+import type { Allergen } from '@/data/types';
 
 /**
  * Kullanıcının profili: onboarding boyunca doldurulur, cihazda kalıcı saklanır.
@@ -15,12 +17,18 @@ type ProfileState = {
   draft: ProfileDraft;
   /** Onboarding sonunda hedefler onaylandı mı? true ise uygulama doğrudan plana açılır. */
   onboarded: boolean;
+  /** Beslenme tipi, helal ve alerjiler: planın filtreleri. */
+  prefs: Preferences;
   /** Haftalık planın tohumu: aynı tohum aynı planı verir; "Planı yenile" artırır. */
   planSeed: number;
   setGoal: (goal: Goal) => void;
   setSex: (sex: Sex) => void;
   setBody: (body: Partial<Pick<Profile, 'ageYears' | 'heightCm' | 'weightKg'>>) => void;
   setActivity: (activity: ActivityLevel) => void;
+  setEating: (eating: EatingStyle) => void;
+  setHalal: (halal: boolean) => void;
+  toggleAllergen: (allergen: Allergen) => void;
+  clearAllergens: () => void;
   finishOnboarding: () => void;
   regeneratePlan: () => void;
   reset: () => void;
@@ -31,20 +39,25 @@ export const useProfileStore = create<ProfileState>()(
     (set) => ({
       draft: {},
       onboarded: false,
+      prefs: DEFAULT_PREFERENCES,
       planSeed: 1,
       setGoal: (goal) => set((s) => ({ draft: { ...s.draft, goal } })),
       setSex: (sex) => set((s) => ({ draft: { ...s.draft, sex } })),
       setBody: (body) => set((s) => ({ draft: { ...s.draft, ...body } })),
       setActivity: (activity) => set((s) => ({ draft: { ...s.draft, activity } })),
+      setEating: (eating) => set((s) => ({ prefs: { ...s.prefs, eating } })),
+      setHalal: (halal) => set((s) => ({ prefs: { ...s.prefs, halal } })),
+      toggleAllergen: (a) => set((s) => ({ prefs: { ...s.prefs, allergens: toggleAllergen(s.prefs.allergens, a) } })),
+      clearAllergens: () => set((s) => ({ prefs: { ...s.prefs, allergens: [] } })),
       finishOnboarding: () => set({ onboarded: true }),
       regeneratePlan: () => set((s) => ({ planSeed: s.planSeed + 1 })),
-      reset: () => set({ draft: {}, onboarded: false, planSeed: 1 }),
+      reset: () => set({ draft: {}, onboarded: false, prefs: DEFAULT_PREFERENCES, planSeed: 1 }),
     }),
     {
       name: 'profile',
       version: 1,
       storage: createJSONStorage(() => Storage),
-      partialize: (s) => ({ draft: s.draft, onboarded: s.onboarded, planSeed: s.planSeed }),
+      partialize: (s) => ({ draft: s.draft, onboarded: s.onboarded, prefs: s.prefs, planSeed: s.planSeed }),
     },
   ),
 );
