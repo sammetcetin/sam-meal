@@ -244,6 +244,40 @@
       "duduklu": "Pressure cooker",
       "tost-makinesi": "Sandwich press",
       "izgara": "Grill"
+    },
+    "aisle": {
+      "meyve-sebze": "Fruit & veg",
+      "et-tavuk-balik": "Meat & poultry",
+      "balik-deniz": "Fish & seafood",
+      "sarkuteri": "Deli",
+      "sut-kahvaltilik": "Dairy",
+      "yumurta": "Eggs",
+      "kahvaltilik": "Breakfast",
+      "firin": "Bakery",
+      "temel-gida": "Pantry",
+      "bakliyat": "Pulses",
+      "makarna": "Pasta & noodles",
+      "baharat-sos": "Spices & sauces",
+      "konserve": "Canned",
+      "kuru-meyve-kuruyemis": "Dried fruit & nuts",
+      "dondurulmus": "Frozen",
+      "atistirmalik": "Snacks",
+      "icecek": "Drinks",
+      "saglikli-yasam": "Health food",
+      "hazir-yemek": "Ready meals",
+      "pismis": "Cooked"
     }
+  },
+  "market": {
+    "title": "Shopping list",
+    "subtitle": "For this week's plan · {{count}} items",
+    "total": "Estimated total",
+    "totalValue": "~{{value}} TL",
+    "progress": "{{done}} / {{total}} picked up",
+    "note": "Amounts cover only what you eat in the plan; package sizes are not taken into account yet.",
+    "unpriced": "{{count}} items have no price and aren't included.",
+    "noProfile": "Your shopping list comes from your weekly plan. Let's calculate your daily targets first.",
+    "error": "There's no list because the plan couldn't be built.",
+    "checkItem": "Mark {{name}} as picked up"
   }
 }

@@ -4,38 +4,20 @@ import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { AlertTriangle, ChevronRight, RefreshCw } from 'lucide-react-native';
 import { Button, Screen } from '@/components';
-import { calculateTargets, type CalorieTargets } from '@/core/calories';
-import { generateWeekPlan, type DayPlan, type WeekPlan } from '@/core/planner';
-import recipesFile from '@/data/recipes.json';
-import type { Recipe, RecipesFile } from '@/data/types';
-import { formatNumber as n } from '@/i18n/format';
-import { completeProfile, useProfileStore } from '@/store/profile';
+import type { DayPlan } from '@/core/planner';
+import { localName, recipeById } from '@/data/catalog';
+import { REQUESTED_REPEAT_LIMIT, useWeekPlan } from '@/hooks/useWeekPlan';
+import { formatNumber as n, formatUpper } from '@/i18n/format';
+import { useProfileStore } from '@/store/profile';
 import { colors, font, radius, spacing } from '@/theme';
 
-const { recipes } = recipesFile as RecipesFile;
-const recipeById = new Map<string, Recipe>(recipes.map((r) => [r.id, r]));
-const REQUESTED_REPEAT_LIMIT = 2;
-
-/** Hedeflere ve tohuma göre haftalık plan; tarif bulunamazsa null. (~2 ms; React Compiler önbelleğe alır.) */
-function buildPlan(targets: CalorieTargets, seed: number): WeekPlan | null {
-  try {
-    return generateWeekPlan(recipes, targets, { seed, maxRepeatsPerWeek: REQUESTED_REPEAT_LIMIT });
-  } catch {
-    return null;
-  }
-}
 
 export default function PlanScreen() {
   const router = useRouter();
   const { t, i18n } = useTranslation();
-  const draft = useProfileStore((s) => s.draft);
-  const planSeed = useProfileStore((s) => s.planSeed);
+  const { targets, plan } = useWeekPlan();
   const regeneratePlan = useProfileStore((s) => s.regeneratePlan);
   const [dayIndex, setDayIndex] = useState(0);
-
-  const profile = completeProfile(draft);
-  const targets = profile ? calculateTargets(profile) : null;
-  const plan = targets ? buildPlan(targets, planSeed) : null;
 
   if (!targets) {
     return (
@@ -47,7 +29,6 @@ export default function PlanScreen() {
   }
 
   const day = plan?.days[dayIndex];
-  const nameOf = (r: Recipe) => (i18n.language === 'en' && r.name.en) || r.name.tr;
 
   return (
     <Screen>
@@ -78,7 +59,7 @@ export default function PlanScreen() {
               <Pressable
                 key={i}
                 accessibilityRole="tab"
-                accessibilityState={{ selected: i === dayIndex }}
+                aria-selected={i === dayIndex}
                 accessibilityLabel={t('plan.day', { n: i + 1 })}
                 onPress={() => setDayIndex(i)}
                 style={[styles.dayChip, i === dayIndex && styles.dayChipOn]}
@@ -93,7 +74,7 @@ export default function PlanScreen() {
 
           {day.meals.map((m) => (
             <View key={m.meal} style={styles.meal}>
-              <Text style={styles.mealTitle}>{t(`plan.meals.${m.meal}`)}</Text>
+              <Text style={styles.mealTitle}>{formatUpper(t(`plan.meals.${m.meal}`))}</Text>
               {m.dishes.map((dish) => {
                 const recipe = recipeById.get(dish.recipeId);
                 if (!recipe) return null;
@@ -110,7 +91,7 @@ export default function PlanScreen() {
                     style={({ pressed }) => [styles.dish, pressed && styles.pressed]}
                   >
                     <View style={styles.dishText}>
-                      <Text style={styles.dishName}>{nameOf(recipe)}</Text>
+                      <Text style={styles.dishName}>{localName(recipe, i18n.language)}</Text>
                       <Text style={font.caption}>
                         {t('plan.servings', { value: n(dish.servings) })}
                         {' · '}
@@ -203,7 +184,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.border,
   },
-  mealTitle: { ...font.caption, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 1 },
+  mealTitle: { ...font.caption, fontWeight: '700', letterSpacing: 1 },
   dish: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   pressed: { opacity: 0.6 },
   dishText: { flex: 1, gap: 2 },

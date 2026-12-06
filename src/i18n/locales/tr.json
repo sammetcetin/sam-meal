@@ -244,6 +244,40 @@
       "duduklu": "Düdüklü tencere",
       "tost-makinesi": "Tost makinesi",
       "izgara": "Izgara"
+    },
+    "aisle": {
+      "meyve-sebze": "Meyve ve sebze",
+      "et-tavuk-balik": "Et ve tavuk",
+      "balik-deniz": "Balık ve deniz ürünleri",
+      "sarkuteri": "Şarküteri",
+      "sut-kahvaltilik": "Süt ürünleri",
+      "yumurta": "Yumurta",
+      "kahvaltilik": "Kahvaltılık",
+      "firin": "Fırın",
+      "temel-gida": "Temel gıda",
+      "bakliyat": "Bakliyat",
+      "makarna": "Makarna ve şehriye",
+      "baharat-sos": "Baharat ve sos",
+      "konserve": "Konserve",
+      "kuru-meyve-kuruyemis": "Kuru meyve ve kuruyemiş",
+      "dondurulmus": "Dondurulmuş",
+      "atistirmalik": "Atıştırmalık",
+      "icecek": "İçecek",
+      "saglikli-yasam": "Sağlıklı yaşam",
+      "hazir-yemek": "Hazır yemek",
+      "pismis": "Pişmiş"
     }
+  },
+  "market": {
+    "title": "Market listesi",
+    "subtitle": "Bu haftanın planı için · {{count}} kalem",
+    "total": "Tahmini tutar",
+    "totalValue": "~{{value}} TL",
+    "progress": "{{done}} / {{total}} alındı",
+    "note": "Miktarlar yalnızca planda yediğin kadar; paket boyutları henüz hesaba katılmıyor.",
+    "unpriced": "{{count}} kalemin fiyatı bilinmiyor, toplama girmedi.",
+    "noProfile": "Market listen, haftalık planından çıkar. Önce günlük hedeflerini hesaplayalım.",
+    "error": "Plan oluşturulamadığı için liste de yok.",
+    "checkItem": "{{name}}, alındı olarak işaretle"
   }
 }

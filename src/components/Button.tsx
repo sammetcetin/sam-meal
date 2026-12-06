@@ -13,7 +13,7 @@ export function Button({ title, onPress, disabled, variant = 'primary', style }:
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ disabled: !!disabled }}
+      aria-disabled={!!disabled}
       onPress={onPress}
       disabled={disabled}
       style={({ pressed }) => [

@@ -18,7 +18,7 @@ export function OptionCard({ title, description, icon, selected, onPress, indica
   return (
     <Pressable
       accessibilityRole={indicator === 'check' ? 'checkbox' : 'radio'}
-      accessibilityState={{ checked: selected }}
+      aria-checked={selected}
       onPress={onPress}
       style={[styles.card, selected && styles.cardSelected]}
     >

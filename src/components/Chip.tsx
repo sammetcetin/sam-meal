@@ -13,7 +13,7 @@ export function Chip({ label, emoji, selected, onPress }: Props) {
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ selected: !!selected }}
+      aria-selected={!!selected}
       onPress={onPress}
       style={[styles.chip, selected && styles.chipSelected]}
     >

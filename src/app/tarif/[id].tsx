@@ -4,24 +4,10 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { ChevronLeft, Clock } from 'lucide-react-native';
 import { Chip, Screen, Stepper } from '@/components';
-import ingredientsFile from '@/data/ingredients.json';
-import recipesFile from '@/data/recipes.json';
+import { ingredientById, localName, recipeById } from '@/data/catalog';
 import { dietsFor } from '@/data/diet';
-import type { Ingredient, IngredientsFile, Recipe, RecipesFile } from '@/data/types';
-import { formatNumber as n } from '@/i18n/format';
+import { formatGrams, formatNumber as n, formatUpper } from '@/i18n/format';
 import { colors, font, radius, spacing } from '@/theme';
-
-const recipeById = new Map<string, Recipe>((recipesFile as RecipesFile).recipes.map((r) => [r.id, r]));
-const ingredientById = new Map<string, Ingredient>(
-  (ingredientsFile as IngredientsFile).ingredients.map((i) => [i.id, i]),
-);
-
-/** 1500 → "1,5 kg", 250 → "250 g", 2,5 → "2,5 g". */
-function formatGrams(g: number): string {
-  if (g >= 1000) return `${n(g / 1000, 2)} kg`;
-  if (g < 10) return `${n(g, 1)} g`;
-  return `${n(Math.round(g))} g`;
-}
 
 export default function RecipeScreen() {
   const router = useRouter();
@@ -51,7 +37,7 @@ export default function RecipeScreen() {
     );
   }
 
-  const name = (i18n.language === 'en' && recipe.name.en) || recipe.name.tr;
+  const name = localName(recipe, i18n.language);
   const ps = recipe.perServing;
   const myServings = porsiyon ? Number(porsiyon) : null;
   const scale = cookServings / recipe.servings;
@@ -62,7 +48,7 @@ export default function RecipeScreen() {
       {back}
       <View style={styles.head}>
         <Text style={styles.meta}>
-          {t(`labels.cuisine.${recipe.cuisine}`)} · {t(`labels.kind.${recipe.kind}`)}
+          {formatUpper(`${t(`labels.cuisine.${recipe.cuisine}`)} · ${t(`labels.kind.${recipe.kind}`)}`)}
         </Text>
         <Text style={font.title} accessibilityRole="header">
           {name}
@@ -108,7 +94,7 @@ export default function RecipeScreen() {
         />
         {recipe.ingredients.map((it) => {
           const ing = ingredientById.get(it.ingredientId);
-          const ingName = ing ? (i18n.language === 'en' && ing.name.en) || ing.name.tr : it.ingredientId;
+          const ingName = ing ? localName(ing, i18n.language) : it.ingredientId;
           return (
             <View key={it.ingredientId} style={styles.ingRow}>
               <Text style={styles.ingName}>{ingName}</Text>
@@ -180,7 +166,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 const styles = StyleSheet.create({
   back: { alignSelf: 'flex-start', marginLeft: -6 },
   head: { gap: spacing.xs },
-  meta: { ...font.caption, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 1, color: colors.primary },
+  meta: { ...font.caption, fontWeight: '700', letterSpacing: 1, color: colors.primary },
   timeRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
   portion: { padding: spacing.md, borderRadius: radius.md, backgroundColor: colors.primaryDark, gap: 2 },
   portionTitle: { ...font.bodyStrong, color: colors.textInverse },
