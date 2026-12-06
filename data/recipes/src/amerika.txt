@@ -94,6 +94,37 @@ alet: ocak
 3. Yağsız tavaya birer kepçe döküp üzerine yaban mersini serpin; kabarcıklar çıkınca çevirin.
 4. Bal ile servis yapın.
 
+# Avokadolu Tost
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 3
+porsiyon: 1
+alet: ocak
+- tam-bugday-ekmegi 80 | 2 dilim
+- avokado 100 | yarım büyük
+- domates 80 | 1 küçük
+- limon-suyu 5 | 1 tatlı kaşığı
+- pul-biber 0.5
+- tuz 1
+1. Ekmekleri yağsız tavada iki yüzünü 1-2 dakika kızartın.
+2. Avokadoyu limon suyu ve tuzla çatalla ezin.
+3. Ekmeklere sürüp dilimlenmiş domates ve pul biberle servis yapın.
+
+# Fıstık Ezmeli Gece Yulafı
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 0
+porsiyon: 1
+etiket: pisirmesiz, soguk-yenir
+- yulaf-ezmesi 50 | 5 yemek kaşığı
+- badem-sutu-sekersiz 200 | 1 su bardağı
+- chia-tohumu 15 | 1 yemek kaşığı
+- fistik-ezmesi 20 | 1 yemek kaşığı
+- muz 100 | 1 orta boy
+1. Yulaf, badem sütü, chia ve fıstık ezmesini kavanozda karıştırın.
+2. Bir gece buzdolabında bekletin.
+3. Sabah dilimlenmiş muzla servis yapın.
+
 # Gece Yulafı
 ogun: kahvalti
 tur: kahvaltilik

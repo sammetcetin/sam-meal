@@ -69,6 +69,54 @@ alet: ocak
 2. Domates ve salatalığı dilimleyin.
 3. Peynir, zeytin, bal ve ekmekle birlikte tabağa dizin.
 
+# Tofu Menemen
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 12
+porsiyon: 2
+alet: ocak
+- tofu-sert 300 | 1 paket
+- domates 300 | 2 orta boy
+- sivri-biber 100 | 4 adet
+- zeytinyagi-sizma 20 | 2 yemek kaşığı
+- zerdecal 1 | bir tutam (renk için)
+- pul-biber 1
+- tuz 3
+1. Biberleri doğrayıp zeytinyağında 3-4 dakika kavurun.
+2. Soyulup doğranmış domatesi ekleyip suyunu çekene kadar 5 dakika pişirin.
+3. Tofuyu elinizle ufalayıp zerdeçal ve tuzla ekleyin, 3 dakika karıştırarak ısıtın.
+4. Pul biber serpip sıcak servis yapın.
+
+# Tahinli Pekmezli Kahvaltı
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 0
+porsiyon: 1
+etiket: pisirmesiz
+- tam-bugday-ekmegi 80 | 2 dilim
+- tahin 20 | 1 yemek kaşığı
+- pekmez-uzum-dut 20 | 1 yemek kaşığı
+- domates 100 | 1 küçük
+- salatalik 80 | yarım
+- siyah-zeytin 30 | 8-10 adet
+1. Tahin ve pekmezi küçük bir kasede karıştırın.
+2. Ekmeği dilimleyin; domates ve salatalığı doğrayın.
+3. Zeytinle birlikte tabağa alıp servis yapın.
+
+# Yulaf Sütlü Yulaf Lapası
+ogun: kahvalti
+tur: kahvaltilik
+sure: 2 + 6
+porsiyon: 1
+alet: ocak
+- yulaf-ezmesi 60 | 6 yemek kaşığı
+- yulaf-sutu-sekersiz 250 | 1 büyük su bardağı
+- muz 100 | 1 orta boy
+- ceviz-ici 15 | 3-4 adet
+- tarcin-toz 1
+1. Yulafı yulaf sütüyle karıştırarak 5-6 dakika koyulaşana kadar pişirin.
+2. Dilimlenmiş muz, kırılmış ceviz ve tarçınla servis yapın.
+
 # Muzlu Yulaf Lapası
 ogun: kahvalti
 tur: kahvaltilik

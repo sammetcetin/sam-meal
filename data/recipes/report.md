@@ -4,17 +4,17 @@
 
 ## Özet
 
-- Tarif: **72**, mutfak: 20/20
-- Öğün: kahvalti 13, ogle 62, aksam 61, ara 8
-- Diyet: vegan 19, vejetaryen 46, pesketaryen 49, helal 72
+- Tarif: **77**, mutfak: 20/20
+- Öğün: kahvalti 18, ogle 62, aksam 61, ara 8
+- Diyet: vegan 24, vejetaryen 51, pesketaryen 54, helal 77
 - Alerjensiz (12 alerjenin hiçbiri yok): 16
-- Medyan porsiyon: 352 kcal, 15.7 g protein, 33.6 TL, 40 dk
+- Medyan porsiyon: 353 kcal, 15.7 g protein, 33.6 TL, 35 dk
 
 ## Mutfak × tür
 
 | Mutfak | kahvaltilik | corba | ana-yemek | tek-kap | yan-yemek | salata | meze | tatli | atistirmalik | icecek | Toplam |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| turk | 6 | 5 | 12 | 2 | 2 | 2 | 3 | 2 | 1 |  | 35 |
+| turk | 9 | 5 | 12 | 2 | 2 | 2 | 3 | 2 | 1 |  | 38 |
 | balkan |  |  | 1 |  |  |  |  |  |  |  | 1 |
 | kafkas |  |  | 1 |  |  |  |  |  |  |  | 1 |
 | yunan |  |  | 1 |  |  | 1 |  |  |  |  | 2 |
@@ -33,7 +33,7 @@
 | vietnam |  |  |  | 1 |  |  |  |  |  |  | 1 |
 | meksika |  |  |  | 1 |  |  | 1 |  |  |  | 2 |
 | latin-amerika |  |  |  | 1 |  |  |  |  |  |  | 1 |
-| amerikan | 2 |  |  |  |  | 1 |  |  |  |  | 3 |
+| amerikan | 4 |  |  |  |  | 1 |  |  |  |  | 5 |
 
 ## Uyarılar
 
@@ -47,6 +47,8 @@ Yok.
 | Guacamole | meksika | meze | 222 | 2.3 | 20.4 | 12.1 | 24.3 | 10 | vegan, vejetaryen, pesketaryen, helal |  |
 | Arroz con Pollo | latin-amerika | tek-kap | 635 | 36.7 | 20.6 | 73.6 | 62.4 | 55 | helal |  |
 | Yaban Mersinli Pankek | amerikan | kahvaltilik | 388 | 11.5 | 10.9 | 63.1 | 39.8 | 30 | vejetaryen, pesketaryen, helal | sut, yumurta, gluten |
+| Avokadolu Tost | amerikan | kahvaltilik | 426 | 12.4 | 23.4 | 46.5 | 31.6 | 8 | vegan, vejetaryen, pesketaryen, helal | gluten |
+| Fıstık Ezmeli Gece Yulafı | amerikan | kahvaltilik | 507 | 16.5 | 20.9 | 69.4 | 53.5 | 5 | vegan, vejetaryen, pesketaryen, helal | gluten, yer-fistigi, kuruyemis |
 | Gece Yulafı | amerikan | kahvaltilik | 462 | 24.1 | 11 | 69.7 | 82.3 | 5 | vejetaryen, pesketaryen, helal | sut, gluten |
 | Tavuklu Sezar Salata | amerikan | salata | 524 | 42.8 | 28.9 | 22.6 | 89.9 | 30 | helal | sut, yumurta, gluten, hardal |
 | Chana Masala | hint | ana-yemek | 382 | 15.7 | 14.8 | 50.7 | 20.5 | 105 | vegan, vejetaryen, pesketaryen, helal |  |
@@ -84,6 +86,9 @@ Yok.
 | Sucuklu Yumurta | turk | kahvaltilik | 340 | 19.5 | 27.5 | 2.2 | 62.3 | 10 | helal | sut, yumurta |
 | Çılbır | turk | kahvaltilik | 322 | 21.6 | 22.7 | 7.1 | 41.7 | 15 | vejetaryen, pesketaryen, helal | sut, yumurta |
 | Kahvaltı Tabağı | turk | kahvaltilik | 464 | 21.4 | 20.8 | 49.9 | 49.9 | 15 | vejetaryen, pesketaryen, helal | sut, yumurta, gluten |
+| Tofu Menemen | turk | kahvaltilik | 348 | 28.3 | 23.7 | 13.4 | 76 | 17 | vegan, vejetaryen, pesketaryen, helal | soya |
+| Tahinli Pekmezli Kahvaltı | turk | kahvaltilik | 444 | 14.9 | 17.3 | 61.8 | 32.7 | 5 | vegan, vejetaryen, pesketaryen, helal | gluten, susam |
+| Yulaf Sütlü Yulaf Lapası | turk | kahvaltilik | 541 | 13.4 | 21.1 | 79.2 | 53.8 | 8 | vegan, vejetaryen, pesketaryen, helal | gluten, kuruyemis |
 | Muzlu Yulaf Lapası | turk | kahvaltilik | 479 | 16.2 | 14 | 77.1 | 37.2 | 8 | vejetaryen, pesketaryen, helal | sut, gluten, kuruyemis |
 | Peynirli Gözleme | turk | kahvaltilik | 430 | 15.9 | 24.5 | 37.2 | 34.6 | 20 | vejetaryen, pesketaryen, helal | sut, gluten |
 | Mercimek Çorbası | turk | corba | 285 | 13.5 | 8 | 42.8 | 14.3 | 40 | vejetaryen, pesketaryen, helal | sut |
