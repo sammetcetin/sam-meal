@@ -20,7 +20,8 @@ npx expo start --web  # tarayıcıda aç
 ## Geliştirme
 
 ```bash
-npm run typecheck          # TypeScript kontrolü (uygulama + betikler)
+npm run typecheck          # TypeScript kontrolü (uygulama + betikler/testler)
+npm test                   # birim testleri
 npx expo lint              # lint
 npm run build:ingredients  # data/ingredients/src → src/data/ingredients.json
 npm run build:recipes      # data/recipes/src → src/data/recipes.json (doğrulamalı)
@@ -37,6 +38,7 @@ src/
     index.tsx   Karşılama ekranı
     dev.tsx     Bileşen vitrini (yalnız geliştirmede)
   components/   Ortak bileşenler (Button, OptionCard, Chip, ...)
+  core/         Uygulama mantığı, arayüzden bağımsız (kalori motoru, ileride plan üretici)
   data/         Veri modeli (types.ts), diyet kuralları, üretilmiş ingredients.json ve recipes.json
   i18n/         Çeviriler (tr, en)
   theme/        Renkler, boşluklar, yazı stilleri
@@ -45,6 +47,7 @@ data/
   recipes/src/      Tarif kaynakları (sade metin biçimi, mutfak mutfak)
   usda/             USDA FoodData Central'dan çıkarılmış besin tablosu
 scripts/        Veri betikleri (node scripts/x.ts ile çalışır)
+tests/          Birim testleri (npm test)
 ```
 
 Besin değerleri: U.S. Department of Agriculture, FoodData Central (kamu malı, CC0).

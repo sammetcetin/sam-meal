@@ -33,11 +33,12 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
     "lint": "expo lint",
     "build:ingredients": "node --no-warnings scripts/build-ingredients.ts",
     "build:recipes": "node --no-warnings scripts/build-recipes.ts",
-    "find": "node --no-warnings scripts/find-ingredient.ts"
+    "find": "node --no-warnings scripts/find-ingredient.ts",
+    "test": "node --no-warnings --test \"tests/**/*.test.ts\""
   },
   "private": true,
   "license": "MIT"

@@ -15,7 +15,7 @@ marka (isim, kuş maskotu, görseller) **bize ait ve özgün** olacak.
 | Durum yönetimi | Zustand | MIT |
 | İkonlar | lucide-react-native | ISC (MIT benzeri) |
 | Grafik | victory-native veya react-native-svg | MIT |
-| Testler | Jest | MIT |
+| Testler | Node yerleşik test aracı (`node --test`) — ek bağımlılık yok | MIT |
 
 Uygulama **önce çevrimdışı** çalışır: sunucu yok, veriler telefonda kalır.
 Hesap / aile paylaşımı sonraki bir aşama.
@@ -54,7 +54,8 @@ Hesap / aile paylaşımı sonraki bir aşama.
 - Saklama (karar): malzeme ve tarifler JSON olarak uygulamaya gömülü; SQLite (expo-sqlite + Drizzle)
   yalnız kullanıcı verisi için: `profile`, `meal_plan`, `planned_meal`, `shopping_item`, `price`.
 
-### Adım 2 — Kalori motoru (saf TypeScript + testler)
+### Adım 2 — Kalori motoru (saf TypeScript + testler) ✅
+- `src/core/calories.ts`, testler `tests/calories.test.ts` (`npm test`).
 - BMR, TDEE, hedef kalori, protein alt sınırı, çocuk porsiyon katsayıları.
 - Ekrandaki gibi "Formül, açık açık" dökümü üretir.
 

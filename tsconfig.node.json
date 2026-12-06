@@ -1,0 +1,13 @@
+{
+  // Node ile doğrudan çalışan kod: veri betikleri (node scripts/x.ts) ve testler (node --test).
+  // Node tipleri yalnız burada; uygulama kodu (tsconfig.json) onları görmez.
+  // Yalnız silinebilir TS sözdizimi: enum, namespace, parametre özelliği yok.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "lib": ["ESNext"],
+    "erasableSyntaxOnly": true
+  },
+  "include": ["scripts/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules"]
+}
