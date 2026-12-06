@@ -7,7 +7,7 @@
 174527 | Acı sos (tabasco tipi) | 600
 171604 | Acı kırmızı biber sosu | 400
 ~171604 | Harissa | 600
-~171604 | Gochujang (Kore biber ezmesi) | 700
+~172886 | Gochujang (Kore biber ezmesi) | 700
 ~171186 | Sambal oelek | 600
 ~171186 | Tatlı chili sos | 350
 174531 | Balık sosu | 600
@@ -34,7 +34,7 @@
 171824 | Salsa verde | 400
 174074 | Enchilada sosu | 400
 171174 | Sofrito | 400
-171825 | Steak sosu | 400
+171825 | Steak sosu | 400 | -kirmizi-et
 174525 | Beşamel sos (ev yapımı) | 100
 ~171826 | Aioli | 450
 ~171826 | Cacık sos / yoğurtlu sos | 200

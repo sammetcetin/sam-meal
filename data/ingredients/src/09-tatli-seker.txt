@@ -48,7 +48,7 @@
 168835 | Çikolata sosu | 350
 168841 | Karamel sosu | 350
 168758 | Çilek sosu | 300
-169664 | Marshmallow kreması | 400
+169664 | Marshmallow kreması | 400 | -sut -jelatin
 167953 | Meyve şurubu | 200
 168088 | Nar şurubu (grenadin) | 250
 
@@ -75,7 +75,7 @@
 ~167989 | Lokum | 300
 ~167989 | Fıstıklı lokum | 500
 ~169588 | Pestil | 500
-~169585 | Cevizli sucuk (köme) | 500
+~169585 | Cevizli sucuk (köme) | 500 | -yer-fistigi
 169586 | Fıstık ezmeli kırma (brittle) | 400
 169588 | Susamlı gevrek (pasteli) | 350
 169060 | Bademli nuga | 600

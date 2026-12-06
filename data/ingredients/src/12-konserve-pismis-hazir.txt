@@ -85,11 +85,11 @@
 @aisle hazir-yemek
 170317 | Pizza, peynirli (dondurulmuş, pişmiş) | 300
 ~172096 | Pizza, sucuklu (dondurulmuş, pişmiş) | 320
-170715 | Pizza, karışık (dondurulmuş, pişmiş) | 320
+170715 | Pizza, karışık (dondurulmuş, pişmiş) | 320 | +sut +kirmizi-et
 173292 | Pizza, peynirli (restoran, normal hamur) | 0
 173294 | Pizza, peynirli (restoran, ince hamur) | 0
 173295 | Pizza, pepperonili (restoran) | 0 | +domuz
-172055 | Pizza, karışık (restoran) | 0
+172055 | Pizza, karışık (restoran) | 0 | +sut +kirmizi-et
 170694 | Hamburger (fast food) | 0
 170710 | Hamburger, büyük (fast food) | 0
 170691 | Cheeseburger (fast food) | 0
@@ -117,24 +117,24 @@
 170765 | Quesadilla (tavuklu) | 0
 169035 | Quesadilla (peynirli) | 0
 169855 | Enchilada (peynirli) | 0
-170696 | Sandviç, karışık şarküteri (sub) | 0
+170696 | Sandviç, karışık şarküteri (sub) | 0 | +sut +kirmizi-et
 170309 | Sandviç, tavuklu (sub) | 0
 170299 | Sandviç, ton balıklı (sub) | 0
 170706 | Sandviç, hindi füme (sub) | 0
 170311 | Sandviç, etli-peynirli (steak & cheese) | 0
 170709 | Sandviç, köfteli (marinara) | 0
-170300 | Coleslaw salatası | 0
+170300 | Coleslaw salatası | 0 | +yumurta
 173343 | Patates salatası (yumurtalı) | 0
-170699 | Patates püresi (fast food) | 0
+170699 | Patates püresi (fast food) | 0 | +sut
 173273 | Hash brown (fast food) | 0
 170775 | Smoothie (çilek-muz, yoğurtlu) | 0
 170355 | Yoğurtlu parfe (meyve-granola) | 0
-173275 | Sundae, karamelli | 0
-173276 | Sundae, çikolatalı | 0
+173275 | Sundae, karamelli | 0 | +sut
+173276 | Sundae, çikolatalı | 0 | +sut
 173274 | Külah dondurma (yumuşak) | 0
 173334 | Lazanya, kıymalı (hazır) | 350
 173333 | Lazanya, peynirli (hazır) | 350
-172106 | Lazanya, sebzeli (hazır) | 350
+172106 | Lazanya, sebzeli (hazır) | 350 | +sut
 172089 | Spagetti, kıymalı sos (hazır) | 0
 169029 | Spagetti ve köfte (restoran) | 0
 169033 | Spagetti, domates soslu (restoran) | 0
@@ -143,7 +143,7 @@
 173328 | Ravioli konservesi, peynirli | 250
 169770 | Makarna-peynir (mac & cheese) | 0
 173340 | Mac & cheese kutu (pişmemiş) | 300
-172097 | Chili con carne (fasulyeli) | 300
+172097 | Chili con carne (fasulyeli) | 300 | +kirmizi-et
 173330 | Dana güveç (konserve) | 300
 173331 | Tavuklu börek-turta (pot pie) | 300
 168062 | Tavuk parmesan | 0
@@ -162,23 +162,23 @@
 168072 | Çin usulü sebzeli dana | 0
 167678 | Çin usulü sebzeli tavuk | 0
 168083 | Tavuklu chow mein | 0
-167668 | Kızarmış pilav (Çin usulü) | 0
+167668 | Kızarmış pilav (Çin usulü) | 0 | +yumurta +soya
 167675 | General Tso tavuk | 0
 167676 | Kung pao tavuk | 0
 167679 | Portakallı tavuk (Çin) | 0
 168087 | Susamlı tavuk | 0
 168081 | Tatlı-ekşi soslu tavuk | 0
 168080 | Sebzeli karides (Çin) | 0
-167677 | Sebzeli lo mein | 0
+167677 | Sebzeli lo mein | 0 | +soya +gluten
 167667 | Spring roll (restoran) | 0
 174807 | Yumurtalı çorba (egg drop) | 0
-174808 | Ekşi-acı çorba (hot and sour) | 0
-171821 | Wonton çorbası | 0
+174808 | Ekşi-acı çorba (hot and sour) | 0 | +yumurta +soya
+171821 | Wonton çorbası | 0 | +domuz +yumurta
 168064 | Siyah fasulyeli pilav (Latin) | 0
 168065 | Kırmızı fasulyeli pilav (Latin) | 0
 168063 | Sütlaç (arroz con leche) | 0
 167660 | Etli empanada | 0
-168070 | Arepa | 0
+168070 | Arepa | 0 | -gluten
 167664 | Tamale (mısır) | 0
 167659 | Tavuklu pilav (Latin usulü) | 0
 167665 | İspanyol pilavı (Meksika usulü) | 0

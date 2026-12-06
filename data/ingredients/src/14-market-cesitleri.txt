@@ -127,8 +127,8 @@
 ~2346394 | Ceviz içi, Şili (ithal) | 650
 ~2346393 | Badem, Datça | 1100
 ~2515379 | Antep fıstığı, Siirt | 1700
-~173806 | Leblebi, çifte kavrulmuş | 250
-~173806 | Leblebi, tuzlu | 250
+~173756 | Leblebi, çifte kavrulmuş | 250
+~173756 | Leblebi, tuzlu | 250
 ~170557 | Kabak çekirdeği, Nevşehir (kavrulmuş) | 350
 ~325524 | Ayçekirdeği, Çerezlik siyah | 180
 

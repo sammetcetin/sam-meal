@@ -1,0 +1,277 @@
+// İtalyan, Yunan, İspanyol, Fransız, Orta Avrupa, Balkan, Kafkas mutfakları.
+
+@mutfak italyan
+
+# Spagetti Bolonez
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 45
+porsiyon: 4
+alet: ocak
+etiket: dondurulabilir
+- spagetti 400 | 1 paket
+- dana-kiyma-20-yagli 300
+- kuru-sogan 100 | 1 orta boy
+- havuc 80 | 1 adet
+- sap-kereviz 60 | 1 sap
+- sarimsak 10 | 2 diş
+- kup-dogranmis-domates-konservesi 400 | 1 kutu
+- domates-salcasi 20 | 1 yemek kaşığı
+- zeytinyagi-sizma 20 | 1,5 yemek kaşığı
+- parmesan-rendelenmis 40 | 4 yemek kaşığı
+- kekik-kuru 1
+- tuz 8
+- karabiber-toz 1
+1. Soğan, havuç ve kerevizi çok ince doğrayıp zeytinyağında 8 dakika yumuşatın.
+2. Kıymayı ve sarımsağı ekleyip suyunu çekene kadar kavurun.
+3. Salça, domates konservesi, kekik ve yarım su bardağı suyu ekleyin; kısık ateşte 30 dakika pişirin.
+4. Spagettiyi tuzlu suda haşlayıp süzün; sosla karıştırıp parmesanla servis yapın.
+
+# Penne Arrabbiata
+ogun: ogle, aksam
+tur: tek-kap
+sure: 5 + 20
+porsiyon: 4
+alet: ocak
+- penne 400 | 1 paket
+- kup-dogranmis-domates-konservesi 400 | 1 kutu
+- sarimsak 15 | 3 diş
+- pul-biber 3 | 1 tatlı kaşığı
+- zeytinyagi-sizma 40 | 3 yemek kaşığı
+- maydanoz 15
+- tuz 8
+1. Makarnayı tuzlu suda haşlamaya koyun.
+2. Zeytinyağında ince dilimlenmiş sarımsak ve pul biberi 1 dakika çevirin.
+3. Domatesi ekleyip 12-15 dakika koyulaşana kadar pişirin, tuzlayın.
+4. Süzülen makarnayı sosa katın, kıyılmış maydanozla servis yapın.
+
+# Mantarlı Risotto
+ogun: ogle, aksam
+tur: tek-kap
+sure: 10 + 30
+porsiyon: 4
+alet: ocak
+- pirinc-risotto-arborio 320 | 1,5 su bardağı
+- mantar-kestane-crimini 300
+- kuru-sogan 80 | 1 küçük
+- sarimsak 8 | 2 diş
+- tereyagi-tuzsuz 30 | 2 yemek kaşığı
+- zeytinyagi-sizma 15 | 1 yemek kaşığı
+- parmesan-rendelenmis 50 | 5 yemek kaşığı
+- sebze-bulyon-tablet 20 | 2 tablet
+- tuz 2
+- karabiber-toz 1
+1. Bulyonları 1,2 litre sıcak suda eritin, kısık ateşte sıcak tutun.
+2. Dilimlenmiş mantarı zeytinyağında suyunu çekene kadar soteleyip ayırın.
+3. Soğan ve sarımsağı yarım tereyağında yumuşatın, pirinci ekleyip 2 dakika kavurun.
+4. Sıcak suyu kepçe kepçe ekleyip her seferinde çekene kadar karıştırarak 18-20 dakika pişirin.
+5. Mantar, kalan tereyağı ve parmesanı ekleyip karıştırın; hemen servis yapın.
+
+# Caprese Salata
+ogun: ogle, aksam
+tur: salata
+sure: 10 + 0
+porsiyon: 2
+etiket: pisirmesiz
+- domates 300 | 2 iri
+- mozzarella-tam-yagli 200 | 1 top
+- feslegen-taze 10 | birkaç yaprak
+- zeytinyagi-sizma 20 | 1,5 yemek kaşığı
+- balzamik-sirke 10 | 2 tatlı kaşığı
+- tuz 2
+1. Domates ve mozzarellayı yuvarlak dilimleyin.
+2. Tabağa sırayla dizip aralarına fesleğen yaprakları koyun.
+3. Tuz, zeytinyağı ve balzamik sirkeyle servis yapın.
+
+@mutfak yunan
+
+# Yunan Salatası
+ogun: ogle, aksam
+tur: salata
+sure: 15 + 0
+porsiyon: 4
+etiket: pisirmesiz, soguk-yenir
+- domates 400 | 3 adet
+- salatalik 300 | 2 adet
+- yesil-dolmalik-biber 100 | 1 adet
+- mor-sogan 80 | 1 küçük
+- feta-peyniri 150
+- siyah-zeytin 60 | bir avuç
+- zeytinyagi-sizma 40 | 3 yemek kaşığı
+- kekik-kuru 1
+- tuz 2
+1. Domates, salatalık ve biberi iri doğrayın; soğanı halka kesin.
+2. Zeytinle birlikte kaseye alıp tuzla harmanlayın.
+3. Üzerine dilim feta koyun, kekik serpip zeytinyağı gezdirin.
+
+# Tavuk Souvlaki ve Cacık
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 15
+porsiyon: 4
+alet: izgara
+etiket: soguk-yenir
+- tavuk-gogsu-derisiz-kemiksiz 600
+- zeytinyagi-sizma 30 | 2 yemek kaşığı
+- limon-suyu 40 | 3 yemek kaşığı
+- sarimsak 10 | 2 diş
+- kekik-kuru 3 | 1 tatlı kaşığı
+- suzme-yogurt-tam-yagli 200 | 1 su bardağı
+- salatalik 150 | 1 adet
+- dereotu-taze 5
+- tuz 6
+- karabiber-toz 1
+1. Tavuğu iri küp kesip zeytinyağı, limon, sarımsak, kekik, tuz ve karabiberle en az 30 dakika marine edin.
+2. Şişlere dizip ızgarada çevirerek 12-15 dakika pişirin.
+3. Rendelenip suyu sıkılmış salatalığı yoğurt, dereotu ve bir tutam tuzla karıştırın; şişlerle servis yapın.
+
+@mutfak ispanyol
+
+# İspanyol Omleti (Tortilla Española)
+ogun: kahvalti, ogle, aksam
+tur: ana-yemek
+sure: 15 + 30
+porsiyon: 4
+alet: ocak
+etiket: soguk-yenir
+- patates 600 | 4 orta boy
+- yumurta 300 | 6 adet
+- kuru-sogan 150 | 1 büyük
+- zeytinyagi-sizma 80 | 6 yemek kaşığı (emilen miktar)
+- tuz 6
+1. Patatesleri ince dilimleyin, soğanı yarım ay doğrayın.
+2. Zeytinyağında kısık ateşte, kızartmadan yumuşayana kadar 20 dakika pişirip süzün.
+3. Çırpılmış tuzlu yumurtayla karıştırıp 10 dakika bekletin.
+4. Tavaya döküp kısık ateşte alt yüzü pişince bir tabak yardımıyla çevirin, diğer yüzünü 3-4 dakika pişirin.
+
+# Gazpacho
+ogun: ogle, aksam
+tur: corba
+sure: 15 + 0
+porsiyon: 4
+alet: blender
+etiket: pisirmesiz, soguk-yenir, toplu-pisirme
+- domates 1000 | 7-8 olgun domates
+- salatalik 200 | 1 büyük
+- kirmizi-biber-kapya-dolmalik 150 | 1 adet
+- sarimsak 5 | 1 diş
+- ekmek-beyaz-somun 50 | 1 dilim bayat
+- zeytinyagi-sizma 50 | 4 yemek kaşığı
+- kirmizi-sarap-sirkesi 20 | 1,5 yemek kaşığı
+- tuz 6
+1. Sebzeleri iri doğrayın, ekmeği suda ıslatıp sıkın.
+2. Tümünü sirke, tuz ve zeytinyağıyla blenderda pürüzsüz olana kadar çekin.
+3. Buzdolabında en az 2 saat soğutup servis yapın.
+
+@mutfak fransiz
+
+# Ratatouille
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 50
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir, soguk-yenir
+- patlican 400 | 2 adet
+- kabak-sakiz 400 | 2 adet
+- kirmizi-biber-kapya-dolmalik 200 | 2 adet
+- kuru-sogan 150 | 1 büyük
+- domates 500 | 4 adet
+- sarimsak 15 | 3 diş
+- zeytinyagi-sizma 50 | 4 yemek kaşığı
+- kekik-thyme-kuru 2
+- feslegen-taze 10
+- tuz 8
+1. Tüm sebzeleri 2 cm küp doğrayın.
+2. Patlıcan ve kabağı zeytinyağında ayrı ayrı hafifçe soteleyip alın.
+3. Aynı tencerede soğan, biber ve sarımsağı 8 dakika pişirin; domatesi ekleyip 10 dakika daha pişirin.
+4. Patlıcan, kabak, kekik ve tuzu ekleyip kısık ateşte 25 dakika pişirin; fesleğenle servis yapın.
+
+# Fransız Soğan Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 15 + 60
+porsiyon: 4
+alet: ocak, firin
+- kuru-sogan 800 | 6 orta boy
+- tereyagi-tuzsuz 40 | 2 yemek kaşığı
+- un-beyaz-cok-amacli 15 | 1 yemek kaşığı
+- et-bulyon-tablet 20 | 2 tablet
+- baget-ekmek 120 | 4 dilim
+- kasar-rendelenmis 100 | 1 su bardağı
+- kekik-thyme-kuru 1
+- tuz 2
+- karabiber-toz 1
+1. İnce dilimlenmiş soğanı tereyağında kısık ateşte, karamelize olana kadar 40 dakika pişirin.
+2. Unu ekleyip 1 dakika çevirin; bulyonu 1,2 litre sıcak suyla ekleyin, kekikle 15 dakika kaynatın.
+3. Çorbayı fırına dayanıklı kaselere paylaştırın, üzerine kızarmış ekmek ve peynir koyun.
+4. Fırın ızgarasında peynir eriyip kızarana kadar 4-5 dakika tutun.
+
+@mutfak orta-avrupa
+
+# Macar Gulaşı
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 120
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir
+- dana-kusbasi 700
+- kuru-sogan 300 | 2 büyük
+- kirmizi-biber-kapya-dolmalik 150 | 1 adet
+- patates 400 | 3 orta boy
+- domates-salcasi 30 | 2 yemek kaşığı
+- tatli-toz-kirmizi-biber 12 | 2 yemek kaşığı
+- kimyon 2
+- sarimsak 10 | 2 diş
+- aycicek-yagi 30 | 2 yemek kaşığı
+- tuz 9
+1. Soğanı yağda 10 dakika altın rengi olana kadar kavurun.
+2. Ocaktan alıp toz biberi karıştırın (yanmaması için), eti ekleyip tekrar ocağa alın ve 10 dakika kavurun.
+3. Salça, sarımsak, kimyon ve 1 litre sıcak suyu ekleyip kapağı kapalı 80 dakika pişirin.
+4. Küp patates ve biberi ekleyip 30 dakika daha pişirin; tuzlayın.
+
+@mutfak balkan
+
+# Ćevapi
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 15
+porsiyon: 4
+alet: izgara
+etiket: dondurulabilir
+- dana-kiyma-20-yagli 350
+- kuzu-kiyma 250
+- sarimsak 10 | 2 diş
+- pide-lavas-pita 240 | 4 adet
+- mor-sogan 100 | 1 adet
+- tuz 7
+- karabiber-toz 2
+1. Kıymaları sarımsak, tuz ve karabiberle 5 dakika yoğurup 1 saat buzdolabında dinlendirin.
+2. Parmak büyüklüğünde silindirler yapın.
+3. Kızgın ızgarada çevirerek 8-10 dakika pişirin.
+4. Isıtılmış pide ve doğranmış soğanla servis yapın.
+
+@mutfak kafkas
+
+# Lobio
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 90
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir
+- kirmizi-fasulye-barbunya-kuru 300 | 1,5 su bardağı
+- kuru-sogan 150 | 1 büyük
+- ceviz-ici 60 | yarım su bardağı
+- sarimsak 15 | 3 diş
+- kisnis-taze 30 | yarım demet
+- kisnis-tohumu 3
+- pul-biber 2
+- aycicek-yagi 30 | 2 yemek kaşığı
+- uzum-sirkesi 15 | 1 yemek kaşığı
+- tuz 8
+1. Fasulyeyi bir gece ıslatın, yumuşayana kadar 70-80 dakika haşlayın.
+2. Soğanı yağda kavurun; dövülmüş ceviz, sarımsak ve kişniş tohumunu ekleyin.
+3. Fasulyenin bir kısmını ezip tümünü soğanlı harçla karıştırın, 10 dakika pişirin.
+4. Sirke, pul biber, tuz ve kıyılmış kişnişle tatlandırın.

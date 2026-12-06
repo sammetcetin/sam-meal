@@ -21,7 +21,7 @@
 173806 | Yer fıstığı, kavrulmuş | 300
 174262 | Yer fıstığı, tuzlu | 300
 168599 | Karışık kuruyemiş | 600
-169428 | Karışık kuruyemiş (fıstıksız) | 750
+169428 | Karışık kuruyemiş (fıstıksız) | 750 | -yer-fistigi
 170575 | Kestane | 250
 170190 | Kestane, kavrulmuş | 350
 170167 | Kuru kestane | 500
@@ -35,7 +35,7 @@
 325524 | Ayçekirdeği, kavrulmuş tuzlu | 200
 170150 | Susam | 250
 170151 | Susam, kavrulmuş | 280
-~170150 | Siyah susam (çörek otu) | 400
+~170150 | Siyah susam (çörek otu) | 400 | -susam
 170554 | Chia tohumu | 500
 169414 | Keten tohumu | 150
 2262075 | Keten tohumu, öğütülmüş | 200
@@ -72,7 +72,7 @@
 2644281 | Kanellini fasulye | 200
 173745 | Kuru fasulye, horoz (navy) | 150
 175189 | Barbunya (kuru) | 150
-~173793 | Kırmızı fasulye (barbunya, kuru) | 150
+173744 | Kırmızı fasulye (barbunya, kuru) | 150
 173734 | Siyah fasulye | 200
 173748 | Pembe fasulye | 180
 173751 | Sarı fasulye | 200
@@ -87,8 +87,8 @@
 172423 | Acı bakla (termiye) | 200
 174270 | Soya fasulyesi (kuru) | 150
 172441 | Kavrulmuş soya | 300
-~173806 | Leblebi | 250
-~173806 | Leblebi, sarı | 250
+~173756 | Leblebi | 250
+~173756 | Leblebi, sarı | 250
 174288 | Nohut unu | 150
 174273 | Soya unu | 200
 174275 | Soya unu, yağsız | 200

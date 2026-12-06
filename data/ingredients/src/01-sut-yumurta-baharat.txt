@@ -75,7 +75,7 @@
 ~2346386 | Kaymak | 900
 2346387 | Ekşi krema | 300
 170860 | Sprey krema | 450
-170865 | Krem şanti tozu | 600
+170865 | Krem şanti tozu | 600 | +sut
 173430 | Tereyağı, tuzsuz | 850
 173410 | Tereyağı, tuzlu | 850
 171314 | Sade yağ (ghee) | 1100
@@ -90,7 +90,6 @@
 747997 | Yumurta beyazı | 150
 748236 | Yumurta sarısı | 180
 171287 | Yumurta, büyük boy | 140
-173424 | Haşlanmış yumurta | 130
 172191 | Bıldırcın yumurtası | 300
 172189 | Ördek yumurtası | 250
 329490 | Yumurta tozu | 900

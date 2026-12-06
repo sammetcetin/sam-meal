@@ -34,7 +34,10 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "build:ingredients": "node --no-warnings scripts/build-ingredients.ts",
+    "build:recipes": "node --no-warnings scripts/build-recipes.ts",
+    "find": "node --no-warnings scripts/find-ingredient.ts"
   },
   "private": true,
   "license": "MIT"

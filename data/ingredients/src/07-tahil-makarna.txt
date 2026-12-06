@@ -104,14 +104,14 @@
 ~169736 | Kannelloni / manikotti | 90
 ~169736 | Rigatoni | 55
 169737 | Makarna, haşlanmış | 0
-168916 | Tam buğday makarna | 70
+169738 | Tam buğday makarna | 70
 168937 | Protein makarna | 120
 168911 | Ispanaklı spagetti | 80
 168903 | Sebzeli makarna (renkli) | 70
 169727 | Taze makarna | 250
 169729 | Taze makarna, ıspanaklı | 270
 168899 | Glutensiz makarna (mısır) | 150
-~173265 | Glutensiz makarna (mısır-pirinç) | 150
+~168899 | Glutensiz makarna (mısır-pirinç) | 150
 ~169731 | Erişte | 120
 169731 | Yumurtalı noodle | 120
 169734 | Ispanaklı yumurtalı noodle (pişmiş) | 0

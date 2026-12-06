@@ -90,7 +90,7 @@
 ~172237 | Pirinç sirkesi | 150
 ~172240 | Siyah sirke (Chinkiang) | 200
 ~172241 | Sherry sirkesi | 400
-326698 | Dijon hardalı | 300
+~326698 | Dijon hardalı | 300
 ~326698 | Tane hardal | 350
 ~326698 | Ballı hardal | 300
 ~173471 | Gül suyu | 150
@@ -114,7 +114,7 @@
 ~2644282 | Chana dal (kırık nohut) | 160
 ~174256 | Moong dal (sarı maş) | 220
 ~174284 | Masoor dal | 110
-790085 | Atta (tam buğday unu, Hint) | 80
+~790085 | Atta (tam buğday unu, Hint) | 80
 ~168833 | Hurma şekeri / palm şekeri | 250
 ~168833 | Jaggery | 250
 ~168833 | Muscovado şeker | 250
@@ -133,7 +133,7 @@
 ~170578 | Kestane şekeri | 1500
 ~167996 | Kakaolu helva | 260
 ~167996 | Halka helva / irmik helvası (hazır) | 250
-~169603 | Salep (saf toz) | 8000
+~169603 | Salep (saf toz) | 8000 | -sut
 ~173916 | Kuskus irmiği (Mağrip) | 120
 
 @aisle et-tavuk-balik
@@ -190,12 +190,12 @@
 ~170471 | Dondurulmuş ızgara sebze | 180
 ~168947 | Dondurulmuş patates (baharatlı) | 140
 ~172105 | Dondurulmuş sigara böreği | 300
-~169779 | Dondurulmuş mantı | 350
+~169779 | Dondurulmuş mantı | 350 | -sut
 ~173334 | Dondurulmuş içli köfte | 400
-~168963 | Dondurulmuş börek (kıymalı) | 350
+~168963 | Dondurulmuş börek (kıymalı) | 350 | -sut
 ~172094 | Dondurulmuş ravioli | 400
-~170317 | Dondurulmuş lahmacun | 350
-~173334 | Dondurulmuş musakka | 350
+~170317 | Dondurulmuş lahmacun | 350 | -sut
+~173334 | Dondurulmuş musakka | 350 | -gluten +kirmizi-et
 ~171638 | Dondurulmuş Kasap köfte | 500
 ~172112 | Dondurulmuş schnitzel (tavuk) | 400
 ~169846 | Dondurulmuş balık kroket / fish finger | 400

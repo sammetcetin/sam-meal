@@ -11,7 +11,7 @@ marka (isim, kuş maskotu, görseller) **bize ait ve özgün** olacak.
 |---|---|---|
 | Uygulama | React Native + **Expo** (TypeScript) | MIT |
 | Ekranlar arası geçiş | expo-router | MIT |
-| Yerel veritabanı | expo-sqlite + Drizzle ORM | MIT / Apache-2.0 |
+| Yerel veritabanı | expo-sqlite + Drizzle ORM (yalnız kullanıcı verisi) | MIT / Apache-2.0 |
 | Durum yönetimi | Zustand | MIT |
 | İkonlar | lucide-react-native | ISC (MIT benzeri) |
 | Grafik | victory-native veya react-native-svg | MIT |
@@ -22,9 +22,9 @@ Hesap / aile paylaşımı sonraki bir aşama.
 
 ### Veri kaynakları
 - **Besin değerleri:** USDA FoodData Central (kamu malı) → Türkçe isimlerle
-  kendi küçük `ingredients.json` dosyamız. Barkod için ileride Open Food Facts
+  kendi `ingredients.json` dosyamız (~2000 malzeme). Barkod için ileride Open Food Facts
   (veri ODbL lisanslı, kodu değil; atıf gerekir).
-- **Tarifler:** Kendi yazdığımız 40–60 Türk/dünya tarifi (JSON, gram bazlı).
+- **Tarifler:** Kendi yazdığımız ~1000 Türk/dünya tarifi (~20 mutfak, JSON, gram bazlı).
 - **Market fiyatları:** BİM/A101 vb. için açık API yok. Başta malzeme başına
   tahmini TL fiyat + kullanıcının düzenleyebildiği fiyat. Sonra opsiyonel
   fiyat güncelleme.
@@ -46,12 +46,13 @@ Hesap / aile paylaşımı sonraki bir aşama.
   ortak bileşenler: `Button`, `OptionCard`, `Chip`, `ProgressDots`, `Stepper`.
 
 ### Adım 1 — Veri modeli + tohum veriler (devam ediyor, ayrıntılar: DEVAM.md)
-- Hedef güncellendi: ~2000 malzeme (✅ 2.016 seçildi), ~1000 tarif, ~20 mutfak.
+- ✅ Malzemeler: 2.014 malzeme, `src/data/types.ts` veri modeli, `npm run build:ingredients`
+  ile `src/data/ingredients.json` (besin değeri, reyon, alerjen, diyet etiketleri, tahmini fiyat).
+- ✅ Tarif biçimi + doğrulama betiği (`npm run build:recipes`) + 72 pilot tarif (20 mutfak).
+  Plan üretici kurulduktan sonra ~1000'e çıkarılır.
 - Fiyatlar: esnek `PriceProvider` altyapısı + TÜBİTAK izin başvurusu.
-- Tablolar: `profile`, `ingredient`, `recipe`, `recipe_ingredient`,
-  `meal_plan`, `planned_meal`, `shopping_item`, `price`.
-- `ingredients.json` (≈150 malzeme: kcal, protein, karb, yağ /100g, reyon,
-  alerjen, diyet etiketleri, tahmini fiyat) ve `recipes.json` (≈50 tarif).
+- Saklama (karar): malzeme ve tarifler JSON olarak uygulamaya gömülü; SQLite (expo-sqlite + Drizzle)
+  yalnız kullanıcı verisi için: `profile`, `meal_plan`, `planned_meal`, `shopping_item`, `price`.
 
 ### Adım 2 — Kalori motoru (saf TypeScript + testler)
 - BMR, TDEE, hedef kalori, protein alt sınırı, çocuk porsiyon katsayıları.

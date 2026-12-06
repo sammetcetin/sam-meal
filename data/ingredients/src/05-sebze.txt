@@ -191,12 +191,12 @@
 170054 | Domates sosu | 110
 170057 | Domates sosu, peynirli-baharatlı | 160
 168567 | Kurutulmuş domates | 400
-169096 | Kurutulmuş domates (yağda) | 500
+169384 | Kurutulmuş domates (yağda) | 500
 ~168570 | Kurutulmuş acı biber (pul) | 450
 169396 | Ancho biber, kuru | 900
 168579 | Pasilla biber, kuru | 900
 170409 | Mısır konservesi | 90
-169363 | Kremalı mısır konservesi | 120
+169363 | Kremalı mısır konservesi | 120 | -sut
 169254 | Mantar konservesi | 180
 170421 | Bezelye konservesi | 90
 170424 | Bezelye-havuç konservesi | 90
@@ -222,7 +222,7 @@
 ~169279 | Kimchi | 400
 169765 | Zencefil turşusu (gari) | 500
 168561 | Tatlı turşu sosu (relish) | 200
-169273 | Balkabağı püresi konservesi | 250
+168450 | Balkabağı püresi konservesi | 250
 169305 | Tatlı patates püresi konservesi | 250
 170003 | Soğan konservesi | 150
 170443 | Patates konservesi | 150

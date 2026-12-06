@@ -1,0 +1,677 @@
+// Biçim: scripts/build-recipes.ts dosyasının başındaki açıklamaya bakın.
+// Gramlar tüm tarif içindir; markette alınan hâliyle, yenilebilir kısım.
+@mutfak turk
+
+# Menemen
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 12
+porsiyon: 2
+alet: ocak
+- yumurta 200 | 4 adet
+- domates 300 | 2 orta boy
+- sivri-biber 100 | 4 adet
+- zeytinyagi-sizma 20 | 2 yemek kaşığı
+- tuz 3
+- pul-biber 1
+- karabiber-toz 0.5
+1. Biberleri ince doğrayın, domateslerin kabuğunu soyup küp küp kesin.
+2. Zeytinyağında biberleri 3-4 dakika yumuşayana kadar kavurun.
+3. Domatesleri ekleyip suyunu çekene kadar 5 dakika pişirin; tuzlayın.
+4. Yumurtaları kırın, hafifçe karıştırarak yarı katı kıvama gelince ocaktan alın.
+5. Pul biber ve karabiber serpip sıcak servis yapın.
+
+# Sucuklu Yumurta
+ogun: kahvalti
+tur: kahvaltilik
+sure: 2 + 8
+porsiyon: 2
+alet: ocak
+- sucuk-dana 100 | 10-12 dilim
+- yumurta 200 | 4 adet
+- tereyagi-tuzsuz 10 | 1 tatlı kaşığı
+1. Sucuğu ince dilimleyin, tereyağında iki yüzünü 2 dakika çevirin.
+2. Yumurtaları sucukların üzerine kırın.
+3. Kapağı kapalı, kısık ateşte beyazları pişene kadar 4-5 dakika pişirin.
+
+# Çılbır
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 10
+porsiyon: 2
+alet: ocak
+- yumurta 200 | 4 adet
+- suzme-yogurt-tam-yagli 200 | 1 su bardağı
+- sarimsak 5 | 1 diş
+- tereyagi-tuzsuz 20 | 1 yemek kaşığı
+- pul-biber 2 | 1 tatlı kaşığı
+- beyaz-sirke 10 | 1 yemek kaşığı
+- tuz 2
+1. Yoğurdu ezilmiş sarımsak ve tuzla çırpıp oda sıcaklığında bekletin.
+2. Kaynayan suya sirkeyi ekleyin, yumurtaları tek tek kırıp 3 dakika poşe edin.
+3. Tereyağını eritip pul biberi ekleyin, köpürünce ocaktan alın.
+4. Yoğurdu tabaklara yayın, yumurtaları koyun, üzerine biberli yağı gezdirin.
+
+# Kahvaltı Tabağı
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 10
+porsiyon: 1
+alet: ocak
+- yumurta 50 | 1 adet
+- beyaz-peynir-inek-tam-yagli 50 | 1 dilim
+- domates 100 | 1 küçük
+- salatalik 80 | yarım
+- siyah-zeytin 30 | 8-10 adet
+- ekmek-koy-ekmegi-eksi-mayali 60 | 2 ince dilim
+- bal 10 | 1 tatlı kaşığı
+1. Yumurtayı kaynar suda 8-9 dakika haşlayıp soğuk suya alın.
+2. Domates ve salatalığı dilimleyin.
+3. Peynir, zeytin, bal ve ekmekle birlikte tabağa dizin.
+
+# Muzlu Yulaf Lapası
+ogun: kahvalti
+tur: kahvaltilik
+sure: 2 + 6
+porsiyon: 1
+alet: ocak
+- yulaf-ezmesi 50 | 5 yemek kaşığı
+- sut-yarim-yagli-1-5 200 | 1 su bardağı
+- muz 100 | 1 orta boy
+- ceviz-ici 10 | 2-3 adet
+- bal 10 | 1 tatlı kaşığı
+- tarcin-toz 1 | 1 çay kaşığı
+1. Yulafı sütle birlikte orta ateşte karıştırarak 5-6 dakika koyulaşana kadar pişirin.
+2. Kaseye alıp dilimlenmiş muz, kırılmış ceviz, bal ve tarçınla servis yapın.
+
+# Peynirli Gözleme
+ogun: kahvalti, ogle
+tur: kahvaltilik
+sure: 10 + 10
+porsiyon: 2
+alet: ocak
+- yufka-taze 150 | 1 adet sac yufka
+- beyaz-peynir-inek-tam-yagli 100 | 1 kibrit kutusu
+- maydanoz 15 | yarım demet
+- tereyagi-tuzsuz 20 | 1 yemek kaşığı
+1. Peyniri ezip ince kıyılmış maydanozla karıştırın.
+2. Yufkayı dörde bölün; her parçanın yarısına harç koyup kapatın.
+3. Yağsız tavada iki yüzünü 2-3 dakika kızartın, sıcakken tereyağı sürün.
+
+# Mercimek Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 10 + 30
+porsiyon: 4
+alet: ocak, blender
+etiket: toplu-pisirme, dondurulabilir
+- kirmizi-mercimek 200 | 1 su bardağı
+- kuru-sogan 100 | 1 orta boy
+- havuc 80 | 1 adet
+- patates 100 | 1 küçük
+- tereyagi-tuzsuz 20 | 1 yemek kaşığı
+- zeytinyagi-sizma 10 | 1 yemek kaşığı
+- domates-salcasi 15 | 1 yemek kaşığı
+- kimyon 2 | 1 çay kaşığı
+- pul-biber 2 | 1 çay kaşığı
+- tuz 8 | 1,5 tatlı kaşığı
+- limon 60 | yarım (servis)
+1. Soğan, havuç ve patatesi doğrayın; zeytinyağında 5 dakika kavurun.
+2. Salçayı ekleyip kokusu çıkana kadar çevirin.
+3. Yıkanmış mercimeği ve 1,5 litre sıcak suyu ekleyin; mercimek dağılana kadar 25 dakika pişirin.
+4. Blenderdan geçirin, tuz ve kimyonu ekleyip bir taşım kaynatın.
+5. Tereyağında pul biberi kızdırıp çorbanın üzerine gezdirin; limonla servis yapın.
+
+# Ezogelin Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 10 + 35
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir
+- kirmizi-mercimek 150 | 3/4 su bardağı
+- bulgur-koftelik-ince 40 | 3 yemek kaşığı
+- pirinc-baldo 30 | 2 yemek kaşığı
+- kuru-sogan 100 | 1 orta boy
+- domates-salcasi 20 | 1 yemek kaşığı
+- biber-salcasi-tatli 15 | 1 tatlı kaşığı
+- tereyagi-tuzsuz 25 | 1 yemek kaşığı
+- nane-kuru 3 | 1 yemek kaşığı
+- pul-biber 2 | 1 çay kaşığı
+- tuz 8
+1. Soğanı tereyağında pembeleşene kadar kavurun, salçaları ekleyip 1 dakika çevirin.
+2. Mercimek, bulgur, pirinç ve 1,5 litre sıcak suyu ekleyin.
+3. Kısık ateşte ara sıra karıştırarak 30-35 dakika pişirin.
+4. Nane, pul biber ve tuzu ekleyip 2 dakika daha kaynatın.
+
+# Yayla Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 5 + 25
+porsiyon: 4
+alet: ocak
+- yogurt-tam-yagli 400 | 2 su bardağı
+- pirinc-baldo 60 | 4 yemek kaşığı
+- yumurta-sarisi 20 | 1 adet
+- un-beyaz-cok-amacli 20 | 1 yemek kaşığı
+- tereyagi-tuzsuz 20 | 1 yemek kaşığı
+- nane-kuru 3 | 1 yemek kaşığı
+- tuz 7
+1. Pirinci 1 litre suda yumuşayana kadar 15 dakika haşlayın.
+2. Yoğurt, yumurta sarısı ve unu pürüzsüz olana kadar çırpın.
+3. Pirinçli sudan bir kepçe alıp yoğurda ekleyerek ılıştırın, sonra karıştırarak tencereye dökün.
+4. Sürekli karıştırarak kaynamaya getirin, tuzlayın.
+5. Tereyağında naneyi kızdırıp çorbaya gezdirin.
+
+# Domates Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 10 + 25
+porsiyon: 4
+alet: ocak, blender
+etiket: toplu-pisirme
+- domates 800 | 6 orta boy
+- kuru-sogan 80 | 1 küçük
+- un-beyaz-cok-amacli 25 | 2 yemek kaşığı
+- tereyagi-tuzsuz 25 | 1 yemek kaşığı
+- sut-tam-yagli-3 200 | 1 su bardağı
+- kasar-rendelenmis 40 | 4 yemek kaşığı (servis)
+- tuz 7
+- karabiber-toz 1
+1. Domatesleri rendeleyin, soğanı ince doğrayın.
+2. Tereyağında soğanı kavurun, unu ekleyip 1 dakika çevirin.
+3. Domatesleri ve 500 ml suyu ekleyip 20 dakika pişirin, blenderdan geçirin.
+4. Sütü ekleyip karıştırarak bir taşım kaynatın; tuz ve karabiberle tatlandırın.
+5. Üzerine rendelenmiş kaşar serperek servis yapın.
+
+# Tavuk Şehriye Çorbası
+ogun: ogle, aksam
+tur: corba
+sure: 10 + 35
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme
+- tavuk-gogsu-derisiz-kemiksiz 200 | 1 küçük göğüs
+- tel-sehriye 60 | yarım su bardağı
+- havuc 80 | 1 adet
+- tereyagi-tuzsuz 15 | 1 tatlı kaşığı
+- limon-suyu 30 | 2 yemek kaşığı
+- maydanoz 10 | birkaç dal
+- tuz 8
+- karabiber-toz 1
+1. Tavuğu 1,5 litre suda 20 dakika haşlayın, çıkarıp didikleyin; suyunu süzün.
+2. Rendelenmiş havucu tereyağında 2 dakika çevirin, şehriyeyi ekleyip 1 dakika kavurun.
+3. Tavuk suyunu ve didiklenmiş tavuğu ekleyin, şehriye yumuşayana kadar 10 dakika pişirin.
+4. Tuz, karabiber ve limon suyunu ekleyin; kıyılmış maydanozla servis yapın.
+
+# Etli Kuru Fasulye
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 90
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir
+- kuru-fasulye-beyaz 300 | 1,5 su bardağı
+- dana-kusbasi 200
+- kuru-sogan 120 | 1 büyük
+- domates-salcasi 30 | 2 yemek kaşığı
+- biber-salcasi-tatli 15 | 1 tatlı kaşığı
+- aycicek-yagi 30 | 2 yemek kaşığı
+- pul-biber 2
+- tuz 9
+1. Fasulyeyi bir gece önceden bol suda ıslatın; ertesi gün 10 dakika haşlayıp süzün.
+2. Etleri yağda suyunu salıp çekene kadar kavurun, doğranmış soğanı ekleyip pembeleştirin.
+3. Salçaları ekleyip 1 dakika çevirin; fasulyeyi ve üzerini 2 parmak geçecek kadar sıcak su ekleyin.
+4. Kapağı kapalı, kısık ateşte fasulyeler yumuşayana kadar 70-80 dakika pişirin; son 10 dakikada tuzlayın.
+
+# Nohut Yemeği
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 10 + 75
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, dondurulabilir
+- nohut 250 | 1,5 su bardağı
+- kuru-sogan 120 | 1 büyük
+- domates 200 | 2 adet
+- domates-salcasi 30 | 2 yemek kaşığı
+- zeytinyagi-sizma 40 | 3 yemek kaşığı
+- kimyon 2
+- pul-biber 2
+- tuz 8
+1. Nohudu bir gece önceden ıslatın; süzüp 45 dakika (düdüklüde 15 dakika) haşlayın.
+2. Soğanı zeytinyağında kavurun, salçayı ve rendelenmiş domatesi ekleyip 5 dakika pişirin.
+3. Haşlanmış nohudu ve 2 su bardağı haşlama suyunu ekleyin.
+4. Baharatları ve tuzu ekleyip kısık ateşte 20 dakika pişirin.
+
+# Karnıyarık
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 45
+porsiyon: 4
+alet: ocak, firin
+- patlican 800 | 4 adet kemer patlıcan
+- dana-kiyma-20-yagli 250
+- kuru-sogan 100 | 1 orta boy
+- domates 200 | 2 adet
+- sivri-biber 80 | 4 adet
+- sarimsak 10 | 2 diş
+- domates-salcasi 20 | 1 yemek kaşığı
+- aycicek-yagi 60 | kızartmak için (emilen miktar)
+- maydanoz 10
+- tuz 8
+- karabiber-toz 1
+1. Patlıcanları alacalı soyup tuzlu suda 15 dakika bekletin, kurulayıp yağda çevirerek kızartın.
+2. Soğan ve kıymayı kavurun; yarım domates, sarımsak, maydanoz, tuz ve karabiberi ekleyip 5 dakika pişirin.
+3. Patlıcanları fırın kabına dizin, ortalarını yarıp iç harcı doldurun; üzerine domates ve biber koyun.
+4. Salçayı 1 su bardağı sıcak suyla açıp kaba dökün.
+5. 180 derece fırında 25-30 dakika pişirin.
+
+# İzmir Köfte
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 25 + 40
+porsiyon: 4
+alet: firin
+etiket: toplu-pisirme, dondurulabilir
+- dana-kiyma-20-yagli 400
+- ekmek-beyaz-somun 40 | 1 dilim bayat ekmek içi
+- yumurta 50 | 1 adet
+- kuru-sogan 60 | yarım
+- sarimsak 5 | 1 diş
+- kimyon 2
+- patates 400 | 3 orta boy
+- domates 200 | 2 adet
+- sivri-biber 100 | 5 adet
+- domates-salcasi 20 | 1 yemek kaşığı
+- aycicek-yagi 20 | 1 yemek kaşığı
+- tuz 7
+- karabiber-toz 1
+1. Kıyma, ıslatılıp sıkılmış ekmek, yumurta, rendelenmiş soğan, sarımsak, kimyon, tuz ve karabiberi yoğurun.
+2. Harçtan parmak köfteler yapın; patatesleri elma dilim kesin.
+3. Köfte, patates, domates ve biberleri fırın kabına sırayla dizin.
+4. Salçayı yağ ve 1,5 su bardağı sıcak suyla açıp üzerine dökün.
+5. 200 derece fırında patatesler yumuşayana kadar 35-40 dakika pişirin.
+
+# Tavuk Sote
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 10 + 25
+porsiyon: 4
+alet: ocak
+- tavuk-gogsu-derisiz-kemiksiz 500
+- kuru-sogan 100 | 1 orta boy
+- kirmizi-biber-kapya-dolmalik 150 | 1 adet
+- sivri-biber 80 | 3-4 adet
+- mantar-kultur-beyaz 150 | 8-10 adet
+- domates 200 | 2 adet
+- domates-salcasi 15 | 1 tatlı kaşığı
+- aycicek-yagi 25 | 2 yemek kaşığı
+- kekik-kuru 1
+- tuz 6
+- karabiber-toz 1
+1. Tavuğu kuşbaşı doğrayıp kızgın yağda suyunu salıp çekene kadar soteleyin.
+2. Soğan, biberler ve mantarı ekleyip 5 dakika çevirin.
+3. Salçayı ve küp doğranmış domatesi ekleyin, kapağı kapalı 10 dakika pişirin.
+4. Kekik, tuz ve karabiberle tatlandırın.
+
+# Fırında Tavuk But ve Patates
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 45
+porsiyon: 4
+alet: firin
+etiket: toplu-pisirme
+- tavuk-but-derisiz-kemiksiz-pirzola-but 700
+- patates 600 | 4 orta boy
+- kuru-sogan 100 | 1 orta boy
+- sarimsak 10 | 2 diş
+- zeytinyagi-sizma 30 | 2 yemek kaşığı
+- domates-salcasi 15 | 1 tatlı kaşığı
+- tatli-toz-kirmizi-biber 3 | 1 tatlı kaşığı
+- kekik-kuru 2
+- tuz 8
+- karabiber-toz 1
+1. Zeytinyağı, salça, sarımsak, baharatlar ve tuzu karıştırıp sos yapın.
+2. Tavuk butları ve iri doğranmış patates ile soğanı sosla harmanlayın.
+3. Fırın kabına yayıp 1 çay bardağı su ekleyin.
+4. 200 derece fırında, yarısında bir kez çevirerek 45 dakika pişirin.
+
+# Zeytinyağlı Taze Fasulye
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 45
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, soguk-yenir
+- taze-fasulye 750
+- kuru-sogan 120 | 1 büyük
+- domates 300 | 3 adet
+- zeytinyagi-sizma 60 | 4 yemek kaşığı
+- toz-seker 5 | 1 tatlı kaşığı
+- tuz 8
+1. Fasulyelerin uçlarını ayıklayıp ikiye bölün.
+2. Soğanı zeytinyağında 3 dakika çevirin, fasulyeleri ekleyip 5 dakika kavurun.
+3. Rendelenmiş domates, şeker, tuz ve yarım su bardağı sıcak suyu ekleyin.
+4. Kapağı kapalı, kısık ateşte 35-40 dakika pişirin; soğuyunca servis yapın.
+
+# İmam Bayıldı
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 50
+porsiyon: 4
+alet: ocak, firin
+etiket: soguk-yenir
+- patlican 800 | 4 adet
+- kuru-sogan 250 | 2 büyük
+- domates 300 | 3 adet
+- sarimsak 15 | 3 diş
+- sivri-biber 60 | 3 adet
+- zeytinyagi-sizma 80 | 6 yemek kaşığı
+- maydanoz 15
+- toz-seker 5
+- tuz 8
+1. Patlıcanları alacalı soyun, tuzlu suda bekletip kurulayın; zeytinyağında çevirerek hafifçe kızartın.
+2. Yarım ay doğranmış soğanı kalan yağda 10 dakika kavurun; sarımsak, domatesin yarısı, şeker ve tuzu ekleyip 5 dakika pişirin.
+3. Patlıcanların ortasını yarıp harcı doldurun; üzerine domates ve biber dilimleri koyun.
+4. Yarım su bardağı su ekleyip 180 derece fırında 35 dakika pişirin; maydanozla soğuk servis yapın.
+
+# Kıymalı Ispanak
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 30
+porsiyon: 4
+alet: ocak
+- ispanak 1000 | 1 kg (ayıklanmış)
+- dana-kiyma-az-yagli-10 200
+- kuru-sogan 100 | 1 orta boy
+- pirinc-baldo 40 | 3 yemek kaşığı
+- domates-salcasi 20 | 1 yemek kaşığı
+- aycicek-yagi 20 | 1,5 yemek kaşığı
+- pul-biber 2
+- tuz 8
+1. Ispanağı yıkayıp iri doğrayın.
+2. Soğan ve kıymayı yağda kavurun, salçayı ekleyip 1 dakika çevirin.
+3. Ispanağı ve pirinci ekleyin, 1 su bardağı sıcak su ilave edin.
+4. Kapağı kapalı, pirinç yumuşayana kadar 20 dakika pişirin; tuz ve pul biberle tatlandırın.
+
+# Zeytinyağlı Pırasa
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 35
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, soguk-yenir
+- pirasa 800 | 4 kalın sap
+- havuc 150 | 2 adet
+- pirinc-baldo 40 | 3 yemek kaşığı
+- zeytinyagi-sizma 60 | 4 yemek kaşığı
+- limon-suyu 30 | 2 yemek kaşığı
+- toz-seker 5
+- tuz 8
+1. Pırasaları 2 cm, havuçları halka doğrayın.
+2. Havucu zeytinyağında 3 dakika çevirin, pırasayı ekleyip 5 dakika kavurun.
+3. Pirinç, şeker, tuz ve 1,5 su bardağı sıcak suyu ekleyin.
+4. Kısık ateşte 25 dakika pişirin; limon suyunu ekleyip soğumaya bırakın.
+
+# Hamsi Tava
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 10
+porsiyon: 3
+alet: ocak
+- hamsi-ayiklanmis 500
+- misir-unu 60 | yarım su bardağı
+- aycicek-yagi 60 | kızartmak için (emilen miktar)
+- tuz 6
+- limon 60 | yarım
+1. Ayıklanmış hamsileri yıkayıp süzün, tuzlayın.
+2. Mısır ununa bulayıp fazlasını silkeleyin.
+3. Kızgın yağda iki yüzünü 2-3 dakika kızartın; limonla servis yapın.
+
+# Kabak Mücveri
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 20 + 20
+porsiyon: 4
+alet: ocak
+- kabak-sakiz 600 | 3 adet
+- yumurta 150 | 3 adet
+- un-beyaz-cok-amacli 60 | 5 yemek kaşığı
+- beyaz-peynir-inek-tam-yagli 100
+- dereotu-taze 20 | yarım demet
+- yesil-sogan-demet 40 | 3 dal
+- aycicek-yagi 40 | kızartmak için (emilen miktar)
+- tuz 5
+- karabiber-toz 1
+1. Kabakları rendeleyip tuzlayın, 10 dakika bekletip suyunu iyice sıkın.
+2. Yumurta, un, ufalanmış peynir, kıyılmış dereotu ve yeşil soğanı ekleyip karıştırın.
+3. Kızgın yağa kaşıkla döküp iki yüzünü 3'er dakika kızartın.
+
+# Mercimek Köftesi
+ogun: ogle, aksam, ara
+tur: meze
+sure: 20 + 20
+porsiyon: 6
+alet: ocak
+etiket: toplu-pisirme, soguk-yenir
+- kirmizi-mercimek 200 | 1 su bardağı
+- bulgur-koftelik-ince 200 | 1 su bardağı
+- kuru-sogan 120 | 1 büyük
+- yesil-sogan-demet 60 | 4-5 dal
+- maydanoz 40 | 1 demet
+- domates-salcasi 30 | 2 yemek kaşığı
+- biber-salcasi-tatli 30 | 2 yemek kaşığı
+- zeytinyagi-sizma 50 | 4 yemek kaşığı
+- kimyon 3
+- isot-urfa-biberi 5
+- nar-eksisi 20 | 1 yemek kaşığı
+- marul 150 | servis için
+- tuz 8
+1. Mercimeği 2,5 su bardağı suyla dağılana kadar 15 dakika pişirin.
+2. Ocaktan alıp bulguru ekleyin, kapağı kapalı 20 dakika demlendirin.
+3. Soğanı zeytinyağında kavurup salçaları ekleyin, mercimekli harca katın.
+4. Baharatlar, nar ekşisi, tuz, kıyılmış yeşillikleri ekleyip yoğurun.
+5. Elinizle şekil verip marul yapraklarıyla servis yapın.
+
+# Pirinç Pilavı
+ogun: ogle, aksam
+tur: yan-yemek
+sure: 5 + 20
+porsiyon: 4
+alet: ocak
+- pirinc-baldo 300 | 1,5 su bardağı
+- arpa-sehriye 30 | 2 yemek kaşığı
+- tereyagi-tuzsuz 30 | 2 yemek kaşığı
+- tuz 6
+1. Pirinci ılık tuzlu suda 20 dakika bekletip süzün.
+2. Şehriyeyi tereyağında kızarana kadar kavurun, pirinci ekleyip 2 dakika çevirin.
+3. 2,25 su bardağı sıcak su ve tuzu ekleyin; suyunu çekene kadar kısık ateşte 15 dakika pişirin.
+4. Ocaktan alıp 10 dakika demlendirin.
+
+# Bulgur Pilavı
+ogun: ogle, aksam
+tur: yan-yemek
+sure: 10 + 20
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme
+- bulgur-pilavlik 250 | 1,5 su bardağı
+- kuru-sogan 80 | 1 küçük
+- sivri-biber 50 | 2 adet
+- domates-salcasi 15 | 1 tatlı kaşığı
+- tereyagi-tuzsuz 20 | 1 yemek kaşığı
+- aycicek-yagi 10 | 1 tatlı kaşığı
+- tuz 6
+1. Soğan ve biberi yağlarda 3 dakika kavurun, salçayı ekleyip çevirin.
+2. Bulguru ekleyip 2 dakika kavurun.
+3. 3 su bardağı sıcak su ve tuzu ekleyin, suyunu çekene kadar 15 dakika pişirin; 10 dakika demlendirin.
+
+# Çoban Salatası
+ogun: ogle, aksam
+tur: salata
+sure: 15 + 0
+porsiyon: 4
+etiket: pisirmesiz, soguk-yenir
+- domates 400 | 3 adet
+- salatalik 300 | 2 adet
+- sivri-biber 80 | 3-4 adet
+- mor-sogan 80 | 1 küçük
+- maydanoz 30 | yarım demet
+- zeytinyagi-sizma 30 | 2 yemek kaşığı
+- limon-suyu 30 | 2 yemek kaşığı
+- tuz 4
+1. Domates, salatalık, biber ve soğanı küçük küp doğrayın.
+2. Kıyılmış maydanozu ekleyin.
+3. Zeytinyağı, limon suyu ve tuzla harmanlayıp hemen servis yapın.
+
+# Piyaz
+ogun: ogle, aksam
+tur: salata
+sure: 15 + 60
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme, soguk-yenir
+- kuru-fasulye-beyaz 200 | 1 su bardağı
+- mor-sogan 100 | 1 orta boy
+- domates 150 | 1 adet
+- maydanoz 30 | yarım demet
+- yumurta 100 | 2 adet
+- zeytinyagi-sizma 40 | 3 yemek kaşığı
+- limon-suyu 30 | 2 yemek kaşığı
+- sumak 3 | 1 tatlı kaşığı
+- tuz 5
+1. Fasulyeyi bir gece ıslatıp yumuşayana kadar 50-60 dakika haşlayın, süzüp soğutun.
+2. Yumurtaları 9 dakika haşlayıp dilimleyin.
+3. Soğanı piyazlık doğrayıp sumak ve tuzla ovun.
+4. Fasulye, soğan, kıyılmış maydanoz ve domatesi zeytinyağı ve limonla karıştırın; yumurtayla süsleyin.
+
+# Haydari
+ogun: ogle, aksam, ara
+tur: meze
+sure: 10 + 0
+porsiyon: 4
+etiket: pisirmesiz, soguk-yenir
+- suzme-yogurt-tam-yagli 300 | 1,5 su bardağı
+- beyaz-peynir-inek-tam-yagli 60 | 1 dilim
+- sarimsak 5 | 1 diş
+- dereotu-taze 10 | birkaç dal
+- nane-kuru 2 | 1 tatlı kaşığı
+- zeytinyagi-sizma 15 | 1 yemek kaşığı
+- tuz 2
+1. Peyniri çatalla ezip yoğurtla karıştırın.
+2. Ezilmiş sarımsak, kıyılmış dereotu, nane ve tuzu ekleyin.
+3. Kaseye alıp üzerine zeytinyağı gezdirin.
+
+# Kısır
+ogun: ogle, aksam, ara
+tur: meze
+sure: 25 + 0
+porsiyon: 6
+etiket: pisirmesiz, soguk-yenir, toplu-pisirme
+- bulgur-koftelik-ince 250 | 1,5 su bardağı
+- domates-salcasi 20 | 1 yemek kaşığı
+- biber-salcasi-tatli 30 | 2 yemek kaşığı
+- yesil-sogan-demet 60 | 4-5 dal
+- maydanoz 60 | 1 demet
+- nane-taze 15 | birkaç dal
+- domates 150 | 1 adet
+- salatalik 100 | 1 küçük
+- zeytinyagi-sizma 60 | 4 yemek kaşığı
+- nar-eksisi 30 | 2 yemek kaşığı
+- limon-suyu 30 | 2 yemek kaşığı
+- isot-urfa-biberi 3
+- marul 100 | servis için
+- tuz 6
+1. Bulgurun üzerine 1,5 su bardağı kaynar su döküp kapağı kapalı 15 dakika şişirin.
+2. Salçalar ve zeytinyağını ekleyip elinizle iyice yoğurun.
+3. İnce kıyılmış yeşillikler, domates ve salatalığı ekleyin.
+4. Nar ekşisi, limon, isot ve tuzla tatlandırıp marul yapraklarıyla servis yapın.
+
+# Sütlaç
+ogun: ara
+tur: tatli
+sure: 5 + 45
+porsiyon: 6
+alet: ocak
+etiket: soguk-yenir
+- sut-tam-yagli-3 1000 | 5 su bardağı
+- pirinc-baldo 80 | yarım su bardağı
+- toz-seker 150 | 3/4 su bardağı
+- pirinc-unu 30 | 2 yemek kaşığı
+- tarcin-toz 2 | servis için
+1. Pirinci 1 su bardağı suda suyunu çekene kadar haşlayın.
+2. Sütü ekleyip kaynayınca kısık ateşte 20 dakika pişirin.
+3. Pirinç ununu yarım su bardağı soğuk suyla açıp ekleyin, şekeri ilave edin.
+4. Sürekli karıştırarak 10 dakika koyulaştırın; kaselere paylaştırıp soğutun, tarçınla servis yapın.
+
+# İrmik Helvası
+ogun: ara
+tur: tatli
+sure: 5 + 30
+porsiyon: 8
+alet: ocak
+- irmik-kaba 250 | 1,5 su bardağı
+- tereyagi-tuzsuz 100 | 1 paketin yarısı
+- toz-seker 200 | 1 su bardağı
+- sut-tam-yagli-3 500 | 2,5 su bardağı
+- cam-fistigi 30 | 2 yemek kaşığı
+1. Şekerle sütü ısıtıp şeker eriyene kadar karıştırın.
+2. Tereyağında çam fıstığı ve irmiği, kısık ateşte sürekli karıştırarak 20 dakika kızarana kadar kavurun.
+3. Sıcak sütü yavaşça ekleyip kapağı kapalı suyunu çekene kadar pişirin; 10 dakika demlendirin.
+
+# Kıymalı Makarna
+ogun: ogle, aksam
+tur: tek-kap
+sure: 10 + 25
+porsiyon: 4
+alet: ocak
+- makarna-spagetti-penne-burgu 400 | 1 paket
+- dana-kiyma-20-yagli 250
+- kuru-sogan 100 | 1 orta boy
+- domates 200 | 2 adet
+- domates-salcasi 20 | 1 yemek kaşığı
+- aycicek-yagi 15 | 1 yemek kaşığı
+- yogurt-tam-yagli 300 | servis için
+- pul-biber 2
+- tuz 8
+- karabiber-toz 1
+1. Makarnayı tuzlu suda paketteki süre kadar haşlayıp süzün.
+2. Soğan ve kıymayı yağda kavurun, salça ve rendelenmiş domatesi ekleyip 10 dakika pişirin.
+3. Sosu makarnayla karıştırın; yoğurt ve pul biberle servis yapın.
+
+# Tavuk Dürüm
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 15
+porsiyon: 2
+alet: ocak
+etiket: soguk-yenir
+- tavuk-gogsu-derisiz-kemiksiz 300
+- durum-lavasi 140 | 2 adet
+- domates 100 | 1 adet
+- marul 60 | birkaç yaprak
+- mor-sogan 40 | yarım
+- yogurt-tam-yagli 80 | 4 yemek kaşığı
+- sarimsak 3 | yarım diş
+- aycicek-yagi 10 | 1 tatlı kaşığı
+- tatli-toz-kirmizi-biber 2
+- kimyon 1
+- tuz 3
+1. Tavuğu ince şeritler hâlinde kesip baharat, tuz ve yağla harmanlayın.
+2. Kızgın tavada 8-10 dakika pişirin.
+3. Yoğurdu ezilmiş sarımsakla karıştırın.
+4. Lavaşlara sos, tavuk, marul, domates ve soğanı koyup sıkıca sarın.
+
+# Meyveli Yoğurt Kasesi
+ogun: kahvalti, ara
+tur: atistirmalik
+sure: 5 + 0
+porsiyon: 1
+etiket: pisirmesiz, soguk-yenir
+- suzme-yogurt-az-yagli 200 | 1 su bardağı
+- cilek 100 | 6-7 adet
+- ceviz-ici 15 | 3-4 adet
+- bal 10 | 1 tatlı kaşığı
+1. Yoğurdu kaseye alın.
+2. Doğranmış çilek, kırılmış ceviz ve balla servis yapın.

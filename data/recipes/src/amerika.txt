@@ -1,0 +1,132 @@
+// Meksika, Latin Amerika ve Amerikan mutfakları.
+
+@mutfak meksika
+
+# Tavuklu Burrito Kasesi
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 25
+porsiyon: 4
+alet: ocak
+etiket: soguk-yenir
+- pirinc-uzun-taneli 250 | 1,25 su bardağı
+- tavuk-gogsu-derisiz-kemiksiz 500
+- haslanmis-siyah-fasulye-konserve 400 | 1 kutu (süzülmüş)
+- misir-konservesi 200 | 1 kutu (süzülmüş)
+- domates 200 | 2 adet
+- mor-sogan 60 | yarım
+- avokado 200 | 1 adet
+- misket-limonu-lime 40 | 1 adet
+- kisnis-taze 15
+- kimyon 3
+- tatli-toz-kirmizi-biber 4
+- aycicek-yagi 20 | 1,5 yemek kaşığı
+- eksi-krema 100 | 4 yemek kaşığı
+- tuz 7
+1. Pirinci haşlayın; yarım lime suyu ve kıyılmış kişnişin yarısıyla karıştırın.
+2. Tavuğu kimyon, toz biber, tuz ve yağla harmanlayıp tavada 10-12 dakika pişirin, dilimleyin.
+3. Domates, soğan, kalan kişniş ve lime ile salsa hazırlayın; fasulye ve mısırı ısıtın.
+4. Kaselere pirinç, fasulye, mısır, tavuk, salsa, avokado dilimleri ve ekşi krema koyun.
+
+# Guacamole
+ogun: ogle, aksam, ara
+tur: meze
+sure: 10 + 0
+porsiyon: 4
+etiket: pisirmesiz
+- avokado 400 | 2 büyük
+- domates 120 | 1 adet
+- mor-sogan 50 | yarım küçük
+- misket-limonu-lime 40 | 1 adet
+- kisnis-taze 10
+- jalapeno 15 | 1 adet
+- tuz 3
+1. Avokadoları çatalla iri ezin, hemen lime suyunu ekleyin.
+2. Çekirdeksiz domates, soğan, jalapeno ve kişnişi çok ince doğrayıp karıştırın.
+3. Tuzlayıp hemen servis yapın.
+
+@mutfak latin-amerika
+
+# Arroz con Pollo
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 40
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme
+- tavuk-but-derisiz-kemiksiz-pirzola-but 600
+- pirinc-uzun-taneli 300 | 1,5 su bardağı
+- kuru-sogan 120 | 1 büyük
+- kirmizi-biber-kapya-dolmalik 150 | 1 adet
+- sarimsak 10 | 2 diş
+- dondurulmus-bezelye 150 | 1 su bardağı
+- domates-salcasi 20 | 1 yemek kaşığı
+- kimyon 2
+- zerdecal 2
+- tavuk-bulyon-tablet 10 | 1 tablet
+- zeytinyagi-sizma 30 | 2 yemek kaşığı
+- kisnis-taze 15
+- tuz 5
+1. Tavukları tuzlayıp zeytinyağında iki yüzünü kızartın ve alın.
+2. Soğan, biber ve sarımsağı 5 dakika pişirin; salça, kimyon ve zerdeçalı ekleyin.
+3. Pirinci ekleyip 2 dakika çevirin; bulyonu 3 su bardağı sıcak suyla ekleyin, tavukları geri koyun.
+4. Kapağı kapalı kısık ateşte 20 dakika pişirin; bezelyeyi ekleyip 5 dakika daha pişirin, kişnişle servis yapın.
+
+@mutfak amerikan
+
+# Yaban Mersinli Pankek
+ogun: kahvalti
+tur: kahvaltilik
+sure: 10 + 20
+porsiyon: 4
+alet: ocak
+- un-beyaz-cok-amacli 200 | 1,5 su bardağı
+- sut-yarim-yagli-1-5 300 | 1,5 su bardağı
+- yumurta 100 | 2 adet
+- toz-seker 25 | 2 yemek kaşığı
+- kabartma-tozu 10 | 2 tatlı kaşığı
+- tereyagi-tuzsuz 30 | 2 yemek kaşığı (eritilmiş)
+- yaban-mersini 150 | 1 su bardağı
+- bal 40 | 2 yemek kaşığı (servis)
+- tuz 2
+1. Un, şeker, kabartma tozu ve tuzu karıştırın.
+2. Süt, yumurta ve eritilmiş tereyağını çırpıp una ekleyin; topak kalmayacak kadar karıştırın.
+3. Yağsız tavaya birer kepçe döküp üzerine yaban mersini serpin; kabarcıklar çıkınca çevirin.
+4. Bal ile servis yapın.
+
+# Gece Yulafı
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 0
+porsiyon: 1
+etiket: pisirmesiz, soguk-yenir
+- yulaf-ezmesi 50 | 5 yemek kaşığı
+- sut-yarim-yagli-1-5 150 | 3/4 su bardağı
+- suzme-yogurt-az-yagli 100 | yarım su bardağı
+- chia-tohumu 10 | 1 yemek kaşığı
+- yaban-mersini 80 | yarım su bardağı
+- bal 10 | 1 tatlı kaşığı
+1. Yulaf, süt, yoğurt, chia ve balı kavanozda karıştırın.
+2. Kapağını kapatıp bir gece buzdolabında bekletin.
+3. Sabah yaban mersiniyle servis yapın.
+
+# Tavuklu Sezar Salata
+ogun: ogle, aksam
+tur: salata
+sure: 15 + 15
+porsiyon: 2
+alet: ocak
+etiket: soguk-yenir
+- gobek-marul-romaine 300 | 1 baş
+- tavuk-gogsu-derisiz-kemiksiz 300
+- parmesan-rendelenmis 30 | 3 yemek kaşığı
+- kruton 40 | bir avuç
+- mayonez 40 | 2 yemek kaşığı
+- dijon-hardali 5 | 1 tatlı kaşığı
+- limon-suyu 15 | 1 yemek kaşığı
+- sarimsak 3 | yarım diş
+- zeytinyagi-sizma 10 | 1 tatlı kaşığı
+- tuz 2
+1. Tavuğu tuz ve zeytinyağıyla tavada iki yüzünü 6'şar dakika pişirip dilimleyin.
+2. Mayonez, hardal, limon, ezilmiş sarımsak ve parmesanın yarısını çırpıp sos yapın.
+3. Doğranmış marulu sosla harmanlayın; tavuk, kruton ve kalan parmesanla servis yapın.

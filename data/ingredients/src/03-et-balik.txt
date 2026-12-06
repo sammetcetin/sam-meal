@@ -41,7 +41,7 @@
 175299 | Manda eti | 900
 2727571 | Bizon kıyma | 1400
 173855 | Geyik eti | 1500
-172521 | Tavşan eti | 700
+172521 | Tavşan eti | 700 | -kirmizi-et +et
 175297 | Yaban domuzu eti | 900 | +domuz
 169451 | Dana ciğeri | 380
 169449 | Dana böbreği | 250
