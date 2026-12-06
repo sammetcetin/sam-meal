@@ -124,5 +124,14 @@
       "disclaimer": "These are estimates, not medical advice.",
       "cta": "Go to my plan"
     }
+  },
+  "profile": {
+    "recalculate": "Recalculate my targets",
+    "dailyKcal": "Daily target",
+    "goal": "Goal",
+    "activity": "Activity",
+    "body": "Body",
+    "bodyValue": "{{age}} yrs · {{height}} cm · {{weight}} kg",
+    "empty": "You haven't calculated your targets yet."
   }
 }

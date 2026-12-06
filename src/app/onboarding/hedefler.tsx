@@ -12,6 +12,7 @@ export default function TargetsStep() {
   const router = useRouter();
   const { t } = useTranslation();
   const draft = useProfileStore((s) => s.draft);
+  const finishOnboarding = useProfileStore((s) => s.finishOnboarding);
   const profile = completeProfile(draft);
   const targets = profile ? calculateTargets(profile) : null;
 
@@ -21,7 +22,13 @@ export default function TargetsStep() {
   const sexConst = b.sexConstant < 0 ? `− ${Math.abs(b.sexConstant)}` : `+ ${b.sexConstant}`;
 
   return (
-    <Screen footer={<Button title={t('onboarding.targets.cta')} onPress={() => router.replace('/plan')} />}>
+    <Screen footer={<Button
+          title={t('onboarding.targets.cta')}
+          onPress={() => {
+            finishOnboarding();
+            router.replace('/plan');
+          }}
+        />}>
       <OnboardingHeader step={4} title={t('onboarding.targets.title')} />
 
       <View style={styles.hero}>

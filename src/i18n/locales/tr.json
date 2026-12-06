@@ -124,5 +124,14 @@
       "disclaimer": "Bu değerler tahmindir, tıbbi tavsiye değildir.",
       "cta": "Planıma geç"
     }
+  },
+  "profile": {
+    "recalculate": "Hedeflerimi yeniden hesapla",
+    "dailyKcal": "Günlük hedef",
+    "goal": "Hedef",
+    "activity": "Hareket",
+    "body": "Beden",
+    "bodyValue": "{{age}} yaş · {{height}} cm · {{weight}} kg",
+    "empty": "Henüz hedeflerini hesaplamadın."
   }
 }

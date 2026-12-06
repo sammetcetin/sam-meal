@@ -1,29 +1,57 @@
+import { useSyncExternalStore } from 'react';
 import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import Storage from 'expo-sqlite/kv-store';
 import type { ActivityLevel, Goal, Profile, Sex } from '@/core/calories';
 
 /**
- * Onboarding boyunca doldurulan profil taslağı.
- * Şimdilik yalnız bellekte; kalıcı kayıt (expo-sqlite) sonraki adımda eklenecek.
+ * Kullanıcının profili: onboarding boyunca doldurulur, cihazda kalıcı saklanır.
+ * Depolama: expo-sqlite'ın anahtar-değer deposu (telefonda SQLite dosyası, web'de wa-sqlite).
+ * Plan ve alışveriş listesi gibi tablolu veriler için ileride Drizzle eklenecek.
  */
 type ProfileDraft = Partial<Profile>;
 
 type ProfileState = {
   draft: ProfileDraft;
+  /** Onboarding sonunda hedefler onaylandı mı? true ise uygulama doğrudan plana açılır. */
+  onboarded: boolean;
   setGoal: (goal: Goal) => void;
   setSex: (sex: Sex) => void;
   setBody: (body: Partial<Pick<Profile, 'ageYears' | 'heightCm' | 'weightKg'>>) => void;
   setActivity: (activity: ActivityLevel) => void;
+  finishOnboarding: () => void;
   reset: () => void;
 };
 
-export const useProfileStore = create<ProfileState>()((set) => ({
-  draft: {},
-  setGoal: (goal) => set((s) => ({ draft: { ...s.draft, goal } })),
-  setSex: (sex) => set((s) => ({ draft: { ...s.draft, sex } })),
-  setBody: (body) => set((s) => ({ draft: { ...s.draft, ...body } })),
-  setActivity: (activity) => set((s) => ({ draft: { ...s.draft, activity } })),
-  reset: () => set({ draft: {} }),
-}));
+export const useProfileStore = create<ProfileState>()(
+  persist(
+    (set) => ({
+      draft: {},
+      onboarded: false,
+      setGoal: (goal) => set((s) => ({ draft: { ...s.draft, goal } })),
+      setSex: (sex) => set((s) => ({ draft: { ...s.draft, sex } })),
+      setBody: (body) => set((s) => ({ draft: { ...s.draft, ...body } })),
+      setActivity: (activity) => set((s) => ({ draft: { ...s.draft, activity } })),
+      finishOnboarding: () => set({ onboarded: true }),
+      reset: () => set({ draft: {}, onboarded: false }),
+    }),
+    {
+      name: 'profile',
+      version: 1,
+      storage: createJSONStorage(() => Storage),
+      partialize: (s) => ({ draft: s.draft, onboarded: s.onboarded }),
+    },
+  ),
+);
+
+/** Kayıtlı profil depodan okunana kadar false; ilk ekran buna göre karar verir. */
+export function useProfileHydrated(): boolean {
+  return useSyncExternalStore(
+    (onChange) => useProfileStore.persist.onFinishHydration(onChange),
+    () => useProfileStore.persist.hasHydrated(),
+    () => false,
+  );
+}
 
 /** Taslak tüm alanları içeriyorsa tam profil, yoksa null. */
 export function completeProfile(d: ProfileDraft): Profile | null {

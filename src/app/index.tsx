@@ -1,19 +1,26 @@
 import { StyleSheet, Text, View } from 'react-native';
-import { useRouter } from 'expo-router';
+import { Redirect, useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { CalendarCheck, Repeat, Salad, ShoppingBasket } from 'lucide-react-native';
 import { Button, Screen } from '@/components';
+import { useProfileHydrated, useProfileStore } from '@/store/profile';
 import { colors, font, radius, spacing } from '@/theme';
 
 export default function Welcome() {
   const router = useRouter();
   const { t } = useTranslation();
+  const hydrated = useProfileHydrated();
+  const onboarded = useProfileStore((s) => s.onboarded);
 
   const features = [
     { icon: CalendarCheck, text: t('welcome.features.plan') },
     { icon: ShoppingBasket, text: t('welcome.features.market') },
     { icon: Repeat, text: t('welcome.features.swap') },
   ];
+
+  // Kayıtlı profil okunana kadar boş zemin; onboarding bitmişse doğrudan plana.
+  if (!hydrated) return <View style={styles.blank} />;
+  if (onboarded) return <Redirect href="/plan" />;
 
   return (
     <Screen
@@ -54,6 +61,7 @@ export default function Welcome() {
 }
 
 const styles = StyleSheet.create({
+  blank: { flex: 1, backgroundColor: colors.background },
   hero: { alignItems: 'center', gap: spacing.lg, marginTop: spacing.xxl * 2 },
   badge: {
     ...font.caption,
