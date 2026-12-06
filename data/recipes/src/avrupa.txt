@@ -275,3 +275,30 @@ etiket: toplu-pisirme, dondurulabilir
 2. Soğanı yağda kavurun; dövülmüş ceviz, sarımsak ve kişniş tohumunu ekleyin.
 3. Fasulyenin bir kısmını ezip tümünü soğanlı harçla karıştırın, 10 dakika pişirin.
 4. Sirke, pul biber, tuz ve kıyılmış kişnişle tatlandırın.
+
+// --- Proteini yüksek vegan (2026-12-06) ---
+
+# Soya Kıymalı Bolonez
+mutfak: italyan
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 40
+porsiyon: 4
+alet: ocak
+etiket: dondurulabilir
+- penne 360
+- soya-kiymasi-tvp 120 | 1,5 su bardağı
+- kirmizi-mercimek 80 | yarım su bardağı
+- kuru-sogan 100 | 1 orta boy
+- havuc 80 | 1 adet
+- sap-kereviz 60 | 1 sap
+- sarimsak 10 | 2 diş
+- kup-dogranmis-domates-konservesi 400 | 1 kutu
+- domates-salcasi 20 | 1 yemek kaşığı
+- zeytinyagi-sizma 25 | 2 yemek kaşığı
+- kekik-kuru 1
+- tuz 8
+1. Soya kıymasını sıcak suda 10 dakika bekletip sıkın.
+2. Soğan, havuç ve kerevizi çok ince doğrayıp zeytinyağında 8 dakika yumuşatın; sarımsak ve soya kıymasını ekleyip 5 dakika kavurun.
+3. Salça, domates, mercimek, kekik ve 1,5 su bardağı sıcak suyu ekleyin; mercimek dağılana kadar 20 dakika pişirin.
+4. Makarnayı tuzlu suda haşlayıp süzün, sosla karıştırarak servis yapın.

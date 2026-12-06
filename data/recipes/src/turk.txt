@@ -723,3 +723,81 @@ etiket: pisirmesiz, soguk-yenir
 - bal 10 | 1 tatlı kaşığı
 1. Yoğurdu kaseye alın.
 2. Doğranmış çilek, kırılmış ceviz ve balla servis yapın.
+
+// --- Glutensiz / vegan açıklarını kapatan tarifler (2026-12-06) ---
+
+# Nohutlu Patates Kavurması
+ogun: kahvalti
+tur: kahvaltilik
+sure: 10 + 20
+porsiyon: 2
+alet: ocak
+- patates 300 | 2 orta boy
+- haslanmis-nohut-konserve 200 | yarım kutu (süzülmüş)
+- kirmizi-biber-kapya-dolmalik 100 | 1 küçük
+- kuru-sogan 60 | yarım
+- zeytinyagi-sizma 20 | 1,5 yemek kaşığı
+- tatli-toz-kirmizi-biber 2
+- kimyon 1
+- maydanoz 10
+- tuz 3
+1. Patatesleri küçük küp doğrayıp zeytinyağında kapağı kapalı, ara sıra karıştırarak 12 dakika pişirin.
+2. Doğranmış soğan ve biberi ekleyip 5 dakika daha kavurun.
+3. Nohut, baharatlar ve tuzu ekleyip 3 dakika çevirin; maydanozla servis yapın.
+
+# Humuslu Vegan Kahvaltı Tabağı
+ogun: kahvalti
+tur: kahvaltilik
+sure: 10 + 0
+porsiyon: 1
+etiket: pisirmesiz, soguk-yenir
+- haslanmis-nohut-konserve 120 | yarım su bardağı
+- tahin 20 | 1 yemek kaşığı
+- limon-suyu 10 | 2 tatlı kaşığı
+- domates 100 | 1 küçük
+- salatalik 80 | yarım
+- siyah-zeytin 30 | 8-10 adet
+- ceviz-ici 15 | 3-4 adet
+- pirinc-patlagi-galeta 30 | 3 adet
+- maydanoz 5
+- tuz 1
+1. Nohudu tahin, limon suyu, tuz ve 1-2 yemek kaşığı suyla çatalla ezerek hızlı bir humus yapın.
+2. Domates ve salatalığı dilimleyin.
+3. Humus, zeytin, ceviz ve pirinç patlağıyla tabağa alıp maydanoz serpin.
+
+# Sebzeli Omlet
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 8
+porsiyon: 1
+alet: ocak
+- yumurta 150 | 3 adet
+- ispanak 60 | bir avuç
+- kirmizi-biber-kapya-dolmalik 50 | yarım
+- mantar-kultur-beyaz 50 | 3 adet
+- zeytinyagi-sizma 10 | 2 tatlı kaşığı
+- tuz 2
+- karabiber-toz 0.5
+1. Biber ve mantarı doğrayıp zeytinyağında 3 dakika soteleyin, ıspanağı ekleyip söndürün.
+2. Yumurtaları tuz ve karabiberle çırpıp sebzelerin üzerine dökün.
+3. Kısık ateşte alt yüzü pişince ikiye katlayıp 1 dakika daha pişirin.
+
+# Soya Kıymalı Ispanak
+ogun: ogle, aksam
+tur: ana-yemek
+sure: 15 + 30
+porsiyon: 4
+alet: ocak
+etiket: toplu-pisirme
+- ispanak 1000 | 1 kg (ayıklanmış)
+- soya-kiymasi-tvp 100 | 1 su bardağı
+- kuru-sogan 100 | 1 orta boy
+- pirinc-baldo 40 | 3 yemek kaşığı
+- domates-salcasi 20 | 1 yemek kaşığı
+- zeytinyagi-sizma 30 | 2 yemek kaşığı
+- pul-biber 2
+- tuz 8
+1. Soya kıymasını sıcak suda 10 dakika bekletip iyice sıkın.
+2. Soğanı zeytinyağında kavurun, soya kıymasını ekleyip 5 dakika çevirin; salçayı ekleyin.
+3. İri doğranmış ıspanak, pirinç ve 1 su bardağı sıcak suyu ekleyin.
+4. Kapağı kapalı, pirinç yumuşayana kadar 20 dakika pişirin; tuz ve pul biberle tatlandırın.

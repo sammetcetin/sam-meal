@@ -93,13 +93,26 @@ describe('generateWeekPlan', () => {
   });
 
   it('az tarif kalınca hata vermez, tekrar sınırını gevşetip bildirir', () => {
-    // Pilot sette gluten ve sütsüz yalnız 2 kahvaltılık var: 7 güne 2 tekrarla yetmez.
-    const plan = generateWeekPlan(recipes, targets, { seed: 1, excludeAllergens: ['gluten', 'sut'] });
+    // Yalnız 2 kahvaltılık bırakılmış set: 7 güne 2 tekrarla yetmez.
+    const twoBreakfasts = new Set(['menemen', 'tofu-menemen']);
+    const sparse = recipes.filter((r) => r.kind !== 'kahvaltilik' || twoBreakfasts.has(r.id));
+    const plan = generateWeekPlan(sparse, targets, { seed: 1 });
     assert.equal(plan.days.length, 7);
-    assert.ok(plan.repeatLimitUsed > 2);
-    for (const d of dishes(plan)) {
-      const a = byId.get(d.recipeId)!.allergens;
-      assert.ok(!a.includes('gluten') && !a.includes('sut'), d.recipeId);
+    assert.ok(plan.repeatLimitUsed > 2, `sınır ${plan.repeatLimitUsed}`);
+    for (const day of plan.days) assert.ok(twoBreakfasts.has(day.meals[0].dishes[0].recipeId));
+  });
+
+  it('veri açıkları kapalı: kısıtlı diyetlerde de tekrar sınırı gevşemez', () => {
+    // Tarif setinden bir kahvaltı silinirse ya da etiketler değişirse bu test uyarır.
+    const filters = [
+      { diets: ['vegan' as const] },
+      { diets: ['vegan' as const, 'helal' as const], excludeAllergens: ['gluten' as const] },
+      { excludeAllergens: ['gluten' as const, 'sut' as const] },
+    ];
+    for (const f of filters) {
+      const plan = generateWeekPlan(recipes, targets, { seed: 1, ...f });
+      assert.equal(plan.repeatLimitUsed, 2, JSON.stringify(f));
+      assert.equal(plan.days.filter((d) => d.kcalOk).length, 7, JSON.stringify(f));
     }
   });
 

@@ -201,6 +201,31 @@ function buildDay(
     items[bestIdx].servings += bestStep;
   }
 
+  // Protein ayarı: protein hedefin altındaysa, günlük kalori aralığını bozmadan proteini yoğun bir
+  // tabağı bir adım artırıp proteini zayıf bir tabağı bir adım azalt; en çok protein kazandıran
+  // değişimi seç, kazanç kalmayana kadar tekrarla.
+  const sum = (key: 'kcal' | 'protein') =>
+    items.reduce((s, it) => s + it.recipe.perServing[key] * it.servings, 0);
+  for (let i = 0; i < 12 && sum('protein') < targets.proteinG; i++) {
+    const kcalNow = sum('kcal');
+    let best: { up: number; down: number; gain: number } | null = null;
+    items.forEach((up, u) => {
+      if (up.servings + SERVING_STEP > SERVING_MAX) return;
+      items.forEach((down, d) => {
+        if (u === d || down.servings - SERVING_STEP < SERVING_MIN) return;
+        const kcalNext =
+          kcalNow + (up.recipe.perServing.kcal - down.recipe.perServing.kcal) * SERVING_STEP;
+        if (kcalNext < targets.kcalRange[0] || kcalNext > targets.kcalRange[1]) return;
+        const gain = (up.recipe.perServing.protein - down.recipe.perServing.protein) * SERVING_STEP;
+        if (gain > 0.5 && (!best || gain > best.gain)) best = { up: u, down: d, gain };
+      });
+    });
+    if (!best) break;
+    const { up, down } = best as { up: number; down: number; gain: number };
+    items[up].servings += SERVING_STEP;
+    items[down].servings -= SERVING_STEP;
+  }
+
   let kcal = 0;
   let protein = 0;
   let k = 0;

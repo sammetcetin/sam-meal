@@ -161,3 +161,97 @@ etiket: soguk-yenir
 1. Tavuğu tuz ve zeytinyağıyla tavada iki yüzünü 6'şar dakika pişirip dilimleyin.
 2. Mayonez, hardal, limon, ezilmiş sarımsak ve parmesanın yarısını çırpıp sos yapın.
 3. Doğranmış marulu sosla harmanlayın; tavuk, kruton ve kalan parmesanla servis yapın.
+
+// --- Glutensiz / vegan açıklarını kapatan tarifler (2026-12-06) ---
+
+# Meyveli Chia Puding
+mutfak: amerikan
+ogun: kahvalti, ara
+tur: kahvaltilik
+sure: 5 + 0
+porsiyon: 1
+etiket: pisirmesiz, soguk-yenir
+- badem-sutu-sekersiz 200 | 1 su bardağı
+- chia-tohumu 30 | 2 yemek kaşığı
+- yaban-mersini 80 | yarım su bardağı
+- muz 60 | yarım
+- pekmez-uzum-dut 10 | 2 tatlı kaşığı
+1. Chia tohumunu badem sütü ve pekmezle karıştırın; 10 dakika sonra bir kez daha karıştırın.
+2. Bir gece (en az 2 saat) buzdolabında bekletin.
+3. Muz ve yaban mersiniyle servis yapın.
+
+# Soya Yoğurtlu Smoothie Kasesi
+mutfak: amerikan
+ogun: kahvalti, ara
+tur: kahvaltilik
+sure: 5 + 0
+porsiyon: 1
+alet: blender
+etiket: pisirmesiz
+- soya-yogurdu 200 | 1 su bardağı
+- dondurulmus-cilek 100 | 1 su bardağı
+- muz 100 | 1 orta boy
+- kabak-cekirdegi-ici 15 | 1 yemek kaşığı
+- keten-tohumu-ogutulmus 10 | 1 yemek kaşığı
+1. Soya yoğurdu, çilek ve muzun yarısını blenderda koyu bir kıvam alana kadar çekin.
+2. Kaseye alıp kalan muz dilimleri, kabak çekirdeği ve keten tohumuyla servis yapın.
+
+# Yumurtalı Avokado Tabağı
+mutfak: amerikan
+ogun: kahvalti
+tur: kahvaltilik
+sure: 5 + 9
+porsiyon: 1
+alet: ocak
+- yumurta 100 | 2 adet
+- avokado 100 | yarım büyük
+- ceri-domates 100 | 6-7 adet
+- kabak-cekirdegi-ici 10 | 1 yemek kaşığı
+- pul-biber 0.5
+- tuz 1
+1. Yumurtaları kaynar suda 8-9 dakika haşlayıp soğuk suya alın.
+2. Avokadoyu dilimleyip tuz ve pul biber serpin; domatesleri ikiye kesin.
+3. Yumurtaları dilimleyip kabak çekirdeğiyle birlikte tabağa dizin.
+
+# Tofulu Siyah Fasulyeli Burrito Kasesi
+mutfak: meksika
+ogun: ogle, aksam
+tur: tek-kap
+sure: 15 + 25
+porsiyon: 4
+alet: ocak
+etiket: soguk-yenir
+- pirinc-uzun-taneli 250 | 1,25 su bardağı
+- tofu-sert 400 | 1,5 paket
+- haslanmis-siyah-fasulye-konserve 400 | 1 kutu (süzülmüş)
+- misir-konservesi 200 | 1 kutu (süzülmüş)
+- domates 200 | 2 adet
+- mor-sogan 60 | yarım
+- avokado 150 | 1 küçük
+- misket-limonu-lime 40 | 1 adet
+- kisnis-taze 15
+- kimyon 3
+- tatli-toz-kirmizi-biber 4
+- aycicek-yagi 20 | 1,5 yemek kaşığı
+- tuz 7
+1. Pirinci haşlayın; yarım lime suyu ve kıyılmış kişnişin yarısıyla karıştırın.
+2. Tofuyu elle ufalayıp kimyon, toz biber, tuz ve yağla tavada 8-10 dakika kızarana kadar pişirin.
+3. Domates, soğan, kalan kişniş ve lime ile salsa hazırlayın; fasulye ve mısırı ısıtın.
+4. Kaselere pirinç, fasulye, mısır, tofu, salsa ve avokado dilimleri koyun.
+
+# Elmalı Tarçınlı Kinoa Lapası
+mutfak: latin-amerika
+ogun: kahvalti
+tur: kahvaltilik
+sure: 2 + 20
+porsiyon: 1
+alet: ocak
+- kinoa 60 | 4 yemek kaşığı
+- badem-sutu-sekersiz 250 | 1 büyük su bardağı
+- elma-gala 120 | 1 orta boy
+- ceviz-ici 15 | 3-4 adet
+- pekmez-uzum-dut 10 | 2 tatlı kaşığı
+- tarcin-toz 1
+1. Kinoayı iyice yıkayıp badem sütüyle kaynatın; kısık ateşte 15 dakika yumuşayana kadar pişirin.
+2. Rendelenmiş elmanın yarısını ve tarçını ekleyip 3 dakika daha pişirin.
+3. Kalan elma, ceviz ve pekmezle servis yapın.
