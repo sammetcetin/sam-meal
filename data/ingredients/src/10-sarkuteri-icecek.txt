@@ -1,0 +1,110 @@
+@aisle sarkuteri
+~170606 | Sucuk (dana) | 900
+~170606 | Kangal sucuk | 900
+~174618 | Fermente sucuk (ısıl işlem görmemiş) | 950
+170604 | Pastırma | 2200
+170204 | Dana pastrami | 1300
+~172935 | Dana salam | 500
+~172937 | Hindi salam | 400
+172935 | Salam (sığır) | 500
+323121 | Sosis (dana) | 400
+171624 | Tavuk sosis | 300
+171625 | Hindi sosis | 320
+~172968 | Kokteyl sosis | 400
+~171621 | Ciğer sosis | 400
+168092 | Hindi jambon | 450
+172941 | Hindi füme (dilim) | 550
+172963 | Tavuk göğüs füme (dilim) | 550
+174570 | Dana rosto (dilim) | 1200
+174592 | Hindi bacon | 600
+~170602 | Kavurma (konserve dana) | 1100
+170602 | Konserve dana eti (corned beef) | 700
+172928 | Tavuk ciğer ezmesi (pate) | 500
+172929 | Kaz ciğeri pate | 2500
+171638 | Dondurulmuş köfte | 450
+~171638 | İnegöl köfte (dondurulmuş) | 500
+~174618 | Merguez / kuzu sosis | 800
+332397 | Jambon (domuz, dilim) | 600 | +domuz
+174575 | Pepperoni | 900 | +domuz
+174573 | Mortadella | 600 | +domuz
+332864 | Chorizo | 900 | +domuz
+174603 | İtalyan salamı | 1000 | +domuz
+172934 | Domuz sosis (taze) | 600 | +domuz
+~167812 | Pancetta | 1000 | +domuz
+~174584 | Bacon (domuz pastırması) | 800 | +domuz
+~174603 | Prosciutto | 1800 | +domuz
+171618 | Kan sosisi | 600 | +domuz
+174577 | Polonya sosisi (kielbasa) | 600 | +domuz
+171622 | Bratwurst | 600 | +domuz
+
+@aisle icecek
+173647 | Su | 0
+174158 | Su, şişe | 8
+174842 | Maden suyu / soda | 25
+171869 | Tonik | 50
+174846 | Ginger ale | 50
+174852 | Kola | 35
+174853 | Kola, şekeri azaltılmış | 35
+175099 | Kola, diyet / zero | 35
+173205 | Gazoz (limonlu) | 30
+174854 | Portakallı gazoz | 30
+171871 | Kök birası (root beer) | 60
+174821 | Enerji içeceği | 150
+174822 | Enerji içeceği, şekersiz | 150
+174859 | Limonata | 50
+~174859 | Ev yapımı limonata | 40
+173214 | Kızılcık suyu kokteyli | 80
+171914 | Meyveli içecek (meyve suyu %25 altı) | 40
+171947 | Meyve nektarı karışımı | 50
+174175 | Meyve-sebze suyu karışımı | 80
+174144 | Hazır soğuk çay (ice tea) | 35
+171890 | Filtre kahve (demlenmiş) | 0
+171891 | Espresso | 0
+~171891 | Türk kahvesi (pişmiş) | 0
+~171890 | Türk kahvesi (öğütülmüş, kuru) | 900
+~171890 | Filtre kahve (öğütülmüş, kuru) | 900
+~171890 | Kahve çekirdeği | 1000
+174133 | Hazır kahve (granül) | 1500
+171897 | Hindiba katkılı hazır kahve | 1200
+174135 | Hazır kahve, mocha (şekerli) | 800
+171880 | Hazır soğuk kahve (sütlü, şekerli) | 150
+174138 | Tahıl kahvesi | 500
+174155 | Çay, siyah (demlenmiş) | 0
+~174155 | Siyah çay (kuru, dökme) | 450
+171910 | Yeşil çay (demlenmiş) | 0
+~171910 | Yeşil çay (kuru) | 800
+174120 | Oolong çayı (demlenmiş) | 0
+174156 | Papatya çayı (demlenmiş) | 0
+173232 | Bitki çayı (demlenmiş: ıhlamur, adaçayı, kuşburnu...) | 0
+~173232 | Bitki çayı (kuru) | 800
+171946 | Hibiskus çayı (demlenmiş) | 0
+174122 | Kakaolu içecek tozu | 300
+174159 | Süte katılan kakao tozu (vitaminli) | 350
+173220 | Malt içecek tozu | 400
+~174122 | Salep tozu (hazır, şekerli) | 900
+2257045 | Badem sütü, şekersiz | 130
+168751 | Badem sütü, vanilyalı (şekerli) | 130
+174820 | Badem sütü, kakaolu | 140
+2257046 | Yulaf sütü, şekersiz | 110
+171942 | Pirinç sütü | 120
+174116 | Hindistan cevizi sütü (içecek) | 140
+174831 | Hindistan cevizi suyu | 200
+173180 | Protein tozu (whey) | 1800
+173181 | Protein tozu (soya) | 1500
+173177 | Whey izolat | 2200
+174181 | Protein shake tozu | 1500
+174863 | Alkolsüz bira / malt içeceği | 60
+171941 | Horchata | 150
+168746 | Bira | 120 | +alkol
+168749 | Bira, light | 120 | +alkol
+173190 | Kırmızı şarap | 400 | +alkol
+174837 | Beyaz şarap | 400 | +alkol
+171908 | Roze şarap | 400 | +alkol
+169070 | Pişirmelik şarap | 250 | +alkol
+175112 | Tatlı / likör şarabı (marsala, porto) | 600 | +alkol
+167723 | Sake | 900 | +alkol
+~174818 | Rakı | 1300 | +alkol
+174818 | Votka | 1100 | +alkol
+174817 | Rom | 1300 | +alkol
+174819 | Viski | 1800 | +alkol
+175097 | Kahve likörü | 1500 | +alkol

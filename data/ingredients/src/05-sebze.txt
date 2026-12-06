@@ -1,0 +1,243 @@
+@aisle meyve-sebze
+170457 | Domates | 45
+1750354 | Domates, roma (salçalık) | 45
+321360 | Çeri domates | 100
+170456 | Yeşil domates | 45
+170096 | Sarı domates | 90
+2346406 | Salatalık | 40
+169225 | Salatalık, soyulmuş | 40
+2258588 | Yeşil dolmalık biber | 70
+2258590 | Kırmızı biber (kapya / dolmalık) | 90
+2258589 | Sarı dolmalık biber | 120
+2258591 | Turuncu dolmalık biber | 120
+~169394 | Sivri biber | 70
+~168578 | Çarliston biber | 70
+~170497 | Acı sivri biber | 80
+170106 | Acı kırmızı biber, taze | 90
+168576 | Jalapeno | 250
+169395 | Serrano biber | 300
+2685577 | Patlıcan | 45
+~2685577 | Kemer patlıcan | 50
+2685568 | Kabak (sakız) | 40
+2685569 | Sarı kabak | 50
+168565 | Bebek kabak | 120
+2685570 | Balkabağı (butternut) | 40
+168448 | Bal kabağı | 35
+2685571 | Kestane kabağı (acorn) | 60
+169298 | Spagetti kabağı | 80
+170000 | Kuru soğan | 25
+790646 | Sarı soğan | 25
+790577 | Mor soğan | 35
+1104962 | Beyaz soğan | 30
+170005 | Taze soğan | 80
+170499 | Arpacık soğan (şalot) | 120
+1104647 | Sarımsak | 220
+169246 | Pırasa | 40
+170026 | Patates | 28
+2346401 | Patates, unluk (russet) | 30
+2346403 | Patates, sarı (gold) | 30
+170029 | Patates, kırmızı kabuklu | 40
+2346404 | Tatlı patates | 120
+170393 | Havuç | 30
+2258587 | Bebek havuç | 90
+2685576 | Pancar | 40
+170465 | Şalgam | 40
+168454 | İsveç şalgamı | 60
+170417 | Yaban havucu | 120
+170400 | Kereviz (kök) | 45
+2346405 | Sap kereviz | 90
+169385 | Rezene (kök) | 150
+168424 | Alabaş | 60
+169276 | Turp (kırmızı) | 50
+168451 | Turp (beyaz / daikon) | 50
+~169276 | Siyah turp | 45
+169231 | Taze zencefil | 400
+168583 | Vasabi kökü | 1500
+169236 | Yer elması | 120
+169985 | Manyok (cassava) | 200
+169308 | Taro / gölevez | 200
+170071 | Yam | 250
+170073 | Jikama | 250
+169250 | Lotus kökü | 400
+169974 | Dulavratotu kökü (gobo) | 400
+2346407 | Lahana (beyaz) | 25
+2346408 | Kırmızı lahana | 35
+170388 | Savoy lahanası | 60
+~2346407 | Kara lahana | 50
+2685574 | Kara lahana (collard) | 50
+323505 | Kale (kıvırcık lahana) | 150
+169979 | Çin lahanası | 80
+2685572 | Pak choi | 150
+2685575 | Brüksel lahanası | 150
+321900 | Brokoli | 80
+170381 | Brokoli rabe | 150
+169404 | Çin brokolisi (gai lan) | 150
+2685573 | Karnabahar | 45
+169389 | Yeşil karnabahar | 90
+1750353 | Ispanak | 60
+1750352 | Bebek ıspanak | 150
+169991 | Pazı | 60
+170375 | Pancar yaprağı | 60
+169274 | Semizotu | 60
+169226 | Karahindiba | 80
+169992 | Hindiba (yeşil) | 80
+170404 | Hindiba (witloof / endive) | 250
+168412 | Kıvırcık hindiba (frisée) | 150
+168564 | Radika (radicchio) | 200
+169387 | Roka | 120
+2710822 | Bebek roka | 200
+2346389 | Marul | 50
+327923 | Göbek marul (romaine) | 60
+2346388 | Aysberg | 60
+2346391 | Kıvırcık marul (yeşil) | 60
+2346390 | Lolorosso (kırmızı yaprak) | 80
+168429 | Tereyağlı marul | 90
+169219 | Kuzu kulağı / mâş salatası | 250
+170068 | Su teresi | 150
+168407 | Tere | 120
+170416 | Maydanoz | 80
+169997 | Kişniş (taze) | 150
+169994 | Frenk soğanı | 300
+170481 | Hodan | 100
+170076 | Labada | 80
+169244 | Sirken | 80
+168385 | Amarant yaprağı | 120
+168575 | Asma yaprağı, taze | 120
+168573 | Limon otu | 400
+169398 | Epazot | 400
+2346400 | Taze fasulye | 70
+~2346400 | Barbunya fasulye (taze, kabuklu) | 80
+169320 | Sarı çalı fasulyesi | 90
+168574 | Bakla (kabuklu) | 60
+170377 | Bakla içi (taze) | 120
+170419 | Bezelye (taze, iç) | 120
+170010 | Şeker bezelye (kar bezelyesi) | 250
+169260 | Bamya | 180
+169220 | Börülce (taze) | 120
+169222 | Uzun börülce (yardlong) | 150
+168396 | Lima fasulyesi (taze) | 200
+169282 | Edamame (taze soya) | 300
+169998 | Mısır (koçan, taze) | 50
+169205 | Enginar | 120
+2710823 | Kuşkonmaz | 400
+169210 | Bambu filizi | 300
+169957 | Fasulye filizi (maş) | 200
+168384 | Yonca filizi | 300
+168427 | Mercimek filizi | 250
+170402 | Chayote | 200
+168393 | Kudret narı (acı kavun) | 250
+169232 | Su kabağı (calabash) | 100
+168566 | Tomatillo | 300
+168571 | Nopal (kaktüs yaprağı) | 300
+170066 | Su kestanesi | 300
+167714 | Palmiye kalbi | 400
+1750347 | Mantar, kültür (beyaz) | 140
+2003601 | Mantar, kestane (crimini) | 200
+2003598 | Mantar, portobello | 300
+1750346 | Mantar, shiitake | 450
+1750345 | Mantar, istiridye | 250
+2003599 | Mantar, kral istiridye | 450
+2003600 | Mantar, enoki | 450
+2003603 | Mantar, beech | 450
+2003602 | Mantar, maitake | 700
+1750344 | Mantar, aslan yelesi | 800
+168422 | Mantar, chanterelle (sarıkız) | 900
+168423 | Mantar, kuzugöbeği (morel) | 2500
+168436 | Kuru shiitake | 2000
+168581 | Kuru kulak mantarı | 1500
+
+@aisle dondurulmus
+169287 | Dondurulmuş ıspanak | 90
+169962 | Dondurulmuş taze fasulye | 100
+170016 | Dondurulmuş bezelye | 100
+169968 | Dondurulmuş brokoli | 120
+170398 | Dondurulmuş karnabahar | 110
+169972 | Dondurulmuş Brüksel lahanası | 160
+746764 | Dondurulmuş havuç | 90
+170425 | Dondurulmuş bezelye-havuç | 100
+170471 | Dondurulmuş karışık sebze | 100
+168400 | Dondurulmuş mısır | 110
+169262 | Dondurulmuş bamya | 200
+168387 | Dondurulmuş enginar | 250
+169208 | Dondurulmuş kuşkonmaz | 400
+168410 | Dondurulmuş edamame | 300
+170410 | Dondurulmuş doğranmış soğan | 90
+170022 | Dondurulmuş yeşil biber | 120
+168547 | Dondurulmuş kırmızı biber | 140
+168469 | Dondurulmuş kabak | 100
+168473 | Dondurulmuş balkabağı | 100
+169239 | Dondurulmuş kale | 180
+170523 | Dondurulmuş patates kızartmalık | 110
+168946 | Dondurulmuş elma dilim patates | 130
+168945 | Dondurulmuş rendelenmiş patates (hash brown) | 150
+168015 | Dondurulmuş tatlı patates kızartmalık | 200
+171710 | Dondurulmuş böğürtlen | 300
+168209 | Dondurulmuş ahududu | 350
+~2263889 | Dondurulmuş yaban mersini | 350
+~327699 | Dondurulmuş çilek | 200
+~169910 | Dondurulmuş mango | 250
+~173955 | Dondurulmuş vişne | 200
+~169946 | Dondurulmuş ananas | 250
+169912 | Dondurulmuş kavun topları | 250
+
+@aisle konserve
+170459 | Domates salçası | 130
+~170459 | Biber salçası, tatlı | 160
+~170459 | Biber salçası, acı | 160
+2685582 | Domates püresi (passata) | 90
+2685581 | Ezilmiş domates konservesi | 90
+333281 | Küp doğranmış domates konservesi | 90
+170051 | Soyulmuş domates konservesi | 90
+170054 | Domates sosu | 110
+170057 | Domates sosu, peynirli-baharatlı | 160
+168567 | Kurutulmuş domates | 400
+169096 | Kurutulmuş domates (yağda) | 500
+~168570 | Kurutulmuş acı biber (pul) | 450
+169396 | Ancho biber, kuru | 900
+168579 | Pasilla biber, kuru | 900
+170409 | Mısır konservesi | 90
+169363 | Kremalı mısır konservesi | 120
+169254 | Mantar konservesi | 180
+170421 | Bezelye konservesi | 90
+170424 | Bezelye-havuç konservesi | 90
+170064 | Garnitür konservesi | 100
+169206 | Kuşkonmaz konservesi | 400
+168502 | Taze fasulye konservesi | 100
+168507 | Pancar konservesi | 90
+170480 | Pancar turşusu | 100
+169393 | Asma yaprağı salamura | 220
+168569 | Palmiye kalbi konservesi | 500
+170067 | Su kestanesi konservesi | 350
+168559 | Közlenmiş kırmızı biber (kavanoz) | 180
+170429 | Yeşil biber konservesi | 150
+168577 | Yeşil şili biber konservesi | 250
+170080 | Jalapeno turşusu | 300
+169766 | Acı biber turşusu | 120
+324653 | Salatalık turşusu | 110
+169379 | Salatalık turşusu, ekşi | 110
+169378 | Salatalık turşusu, tatlı (kornişon) | 150
+~324653 | Karışık turşu | 110
+~169279 | Lahana turşusu | 90
+169279 | Lahana turşusu (sauerkraut) | 120
+~169279 | Kimchi | 400
+169765 | Zencefil turşusu (gari) | 500
+168561 | Tatlı turşu sosu (relish) | 200
+169273 | Balkabağı püresi konservesi | 250
+169305 | Tatlı patates püresi konservesi | 250
+170003 | Soğan konservesi | 150
+170443 | Patates konservesi | 150
+170491 | Havuç suyu | 120
+2003596 | Domates suyu | 90
+170063 | Sebze suyu kokteyli | 100
+~2003596 | Şalgam suyu | 50
+
+@aisle saglikli-yasam
+170495 | Spirulina, toz | 1500
+170090 | Agar agar | 2500
+168458 | Nori (kurutulmuş yosun) | 2000
+170496 | Wakame | 1500
+168457 | Kelp (kombu) | 1200
+2512377 | Manyok unu | 200
+2261422 | Patates unu (nişasta) | 120
+170486 | Kurutulmuş maydanoz (dondurarak) | 1500
+170075 | Kurutulmuş frenk soğanı | 2000

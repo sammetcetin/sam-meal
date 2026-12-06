@@ -1,0 +1,137 @@
+@aisle meyve-sebze
+1105781 | Elma, gala | 55
+1105664 | Elma, granny smith (yeşil) | 60
+1105430 | Elma, starking (kırmızı) | 55
+168202 | Elma, golden | 55
+1105897 | Elma, fuji | 65
+1105547 | Elma, honeycrisp | 80
+171689 | Elma, soyulmuş | 55
+173944 | Muz | 85
+~173944 | Muz, yerli (Anamur) | 95
+790774 | Muz, olgun | 70
+2710832 | Mandalina | 40
+168195 | Klementin | 50
+169097 | Portakal | 40
+746771 | Portakal, washington | 45
+~169097 | Kan portakalı | 60
+173033 | Greyfurt | 45
+167754 | Pomelo | 70
+167746 | Limon | 50
+168155 | Misket limonu (lime) | 120
+168154 | Kumkuat | 200
+2710836 | Armut, ankara | 70
+169118 | Armut | 65
+746773 | Armut, deveci | 70
+168177 | Asya armudu (nashi) | 150
+168163 | Ayva | 60
+171697 | Kayısı | 90
+325430 | Şeftali | 75
+327357 | Nektarin | 80
+169949 | Erik | 80
+~169949 | Can erik | 150
+2710837 | Siyah erik | 85
+2346399 | Kiraz | 140
+173954 | Vişne | 100
+2263891 | Üzüm, çekirdeksiz yeşil (sultani) | 70
+2263890 | Üzüm, çekirdeksiz kırmızı | 80
+174683 | Üzüm (karışık) | 70
+173021 | İncir | 140
+327699 | Çilek | 120
+2263888 | Ahududu | 450
+2263889 | Yaban mersini | 500
+173946 | Böğürtlen | 400
+169913 | Dut | 250
+173963 | Frenk üzümü, siyah | 400
+173964 | Frenk üzümü, kırmızı | 400
+173030 | Bektaşi üzümü | 400
+171722 | Kızılcık | 200
+173043 | Altın çilek (physalis) | 600
+169134 | Nar | 60
+167765 | Karpuz | 20
+327198 | Kavun (cantaloupe) | 35
+2710816 | Kavun (kırkağaç / honeydew) | 35
+169093 | Kavun (casaba) | 35
+2346398 | Ananas | 150
+2710831 | Kivi | 90
+169910 | Mango | 250
+2710824 | Avokado | 200
+169926 | Papaya | 300
+169108 | Çarkıfelek meyvesi | 600
+169941 | Trabzon hurması | 70
+171715 | Yıldız meyvesi | 500
+173044 | Guava | 400
+169086 | Liçi | 500
+174687 | Jackfruit | 300
+168192 | Durian | 800
+168151 | Hünnap | 150
+167750 | Kaktüs inciri (frenk inciri) | 150
+169908 | Yenidünya | 120
+167758 | Ravent | 200
+168215 | Muz (plantain, yeşil) | 200
+169130 | Muz (plantain, sarı) | 200
+167763 | Demirhindi | 400
+168176 | Feijoa | 400
+173953 | Cherimoya | 600
+167749 | Limon kabuğu | 50
+169103 | Portakal kabuğu | 40
+
+@aisle kuru-meyve-kuruyemis
+168165 | Kuru üzüm, siyah | 220
+168164 | Kuru üzüm, sarı (sultani) | 200
+168166 | Kuru üzüm, çekirdekli | 180
+171724 | Kuş üzümü | 350
+173941 | Kuru kayısı | 450
+174665 | Kuru incir | 450
+168162 | Kuru erik | 350
+171726 | Hurma | 300
+168191 | Hurma, medjool | 700
+171691 | Kuru elma | 450
+169121 | Kuru armut | 450
+169934 | Kuru şeftali | 450
+171723 | Kuru kızılcık (şekerli) | 600
+168158 | Kuru yaban mersini | 900
+173032 | Goji berry | 900
+169091 | Kuru mango (şekerli) | 700
+169942 | Kuru Trabzon hurması | 600
+169087 | Kuru liçi | 800
+~171724 | Kuru dut | 500
+~171724 | Kuru vişne | 600
+
+@aisle konserve
+173937 | Kayısı konservesi (meyve suyunda) | 150
+169930 | Şeftali konservesi | 140
+169936 | Armut konservesi | 150
+169126 | Ananas konservesi | 180
+173958 | Kiraz konservesi | 200
+173955 | Vişne konservesi | 180
+174668 | Meyve kokteyli konservesi | 160
+169106 | Mandalina konservesi | 160
+2263892 | Elma püresi, şekersiz | 150
+173961 | Kızılcık sosu | 300
+169096 | Yeşil zeytin | 220
+332791 | Yeşil zeytin, biber dolgulu | 300
+169094 | Siyah zeytin | 260
+~169095 | Siyah zeytin, gemlik (iri) | 320
+~169096 | Kırma zeytin | 220
+
+@aisle icecek
+169100 | Portakal suyu | 90
+2003597 | Portakal suyu, taze sıkım | 150
+173933 | Elma suyu | 70
+173042 | Üzüm suyu | 80
+168117 | Kızılcık suyu | 150
+167787 | Nar suyu | 160
+169947 | Ananas suyu | 100
+173039 | Greyfurt suyu | 120
+167807 | Vişne suyu | 80
+169117 | Şeftali nektarı | 60
+171704 | Kayısı nektarı | 60
+168186 | Armut nektarı | 60
+167785 | Mango nektarı | 80
+167753 | Kuru erik suyu | 150
+167747 | Limon suyu | 100
+167748 | Limon suyu (şişe, konsantre) | 90
+168156 | Misket limonu suyu | 300
+169925 | Mandalina suyu | 120
+169109 | Çarkıfelek suyu | 300
+173947 | Böğürtlen suyu | 250

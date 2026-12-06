@@ -1,0 +1,168 @@
+# Biçim: usdaFdcId | Türkçe ad | tahmini fiyat (TL/kg veya TL/L) | etiketler (opsiyonel)
+# "~" ile başlayan id: Türkiye ürününün besin değeri bu USDA kaydına yakın kabul edildi (yaklaşık eşleşme).
+# Fiyatlar 2026-12 tahminidir; kullanıcı düzeltebilir, fiyat kaynakları bunları ezer.
+
+@aisle sut-kahvaltilik
+322892 | Süt, tam yağlı (%3) | 55
+321359 | Süt, yarım yağlı (%1,5) | 55
+322228 | Süt, az yağlı (%1) | 58
+322559 | Süt, yağsız | 60
+171278 | Keçi sütü | 120
+170882 | Koyun sütü | 110
+171280 | Manda sütü | 140
+170874 | Ayran | 60
+~172225 | Kefir, sade | 110
+171275 | Şekerli yoğunlaştırılmış süt | 260
+172194 | Evaporasyon sütü (konserve) | 180
+170876 | Süt tozu, tam yağlı | 650
+172195 | Süt tozu, yağsız | 600
+171277 | Sıcak çikolata (sütlü, ev yapımı) | 90
+170881 | Kakaolu süt, az yağlı | 90
+2259793 | Yoğurt, tam yağlı | 95
+170886 | Yoğurt, az yağlı | 95
+2647437 | Yoğurt, yağsız | 100
+2259794 | Süzme yoğurt, tam yağlı | 190
+170903 | Süzme yoğurt, az yağlı | 190
+330137 | Süzme yoğurt, yağsız (protein yoğurt) | 230
+170905 | Meyveli yoğurt (süzme) | 210
+170889 | Meyveli yoğurt, az yağlı | 160
+170888 | Vanilyalı yoğurt | 160
+~2259794 | Koyun yoğurdu | 180
+~2259794 | Manda yoğurdu | 220
+~173420 | Beyaz peynir, inek, tam yağlı | 360
+~173420 | Beyaz peynir, koyun | 520
+~173420 | Beyaz peynir, keçi | 520
+~173439 | Beyaz peynir, light | 380
+173420 | Feta peyniri | 450
+~173419 | Kaşar peyniri, taze | 520
+~171242 | Kaşar peyniri, eski | 720
+~173439 | Kaşar peyniri, light | 560
+~171249 | Tulum peyniri | 600
+~170845 | Hellim peyniri | 650
+~170846 | Örgü peyniri | 520
+~170846 | Çeçil (dil) peyniri | 500
+~172223 | Ezine peyniri | 620
+~328841 | Lor peyniri | 160
+~173417 | Çökelek | 150
+~169079 | Labne | 340
+~173418 | Krem peynir | 380
+~169079 | Krem peynir, light | 380
+2346384 | Süzme peynir (cottage) | 330
+170845 | Mozzarella, tam yağlı | 520
+170847 | Mozzarella, yarım yağlı | 520
+323444 | Ricotta | 520
+170848 | Parmesan | 1400
+325036 | Parmesan, rendelenmiş | 1500
+171249 | Romano peyniri | 1300
+328637 | Çedar peyniri | 650
+171241 | Gouda | 700
+173419 | Edam | 650
+171242 | Gravyer | 900
+172177 | Brie | 1000
+172178 | Camembert | 1000
+172175 | Rokfor (küflü peynir) | 1100
+170850 | Provolone | 900
+170843 | Fontina | 1000
+173433 | Keçi peyniri, yumuşak | 900
+172197 | Keçi peyniri, sert | 950
+2647441 | Oaxaca peyniri | 800
+170898 | Cotija peyniri | 800
+171288 | Rendelenmiş peynir karışımı | 520
+~171254 | Üçgen peynir (sürülebilir) | 420
+171255 | Süt kreması (light) | 220
+2346386 | Krema (pişirme / çırpma, %35) | 280
+170858 | Sıvı krema (%30) | 260
+~2346386 | Kaymak | 900
+2346387 | Ekşi krema | 300
+170860 | Sprey krema | 450
+170865 | Krem şanti tozu | 600
+173430 | Tereyağı, tuzsuz | 850
+173410 | Tereyağı, tuzlu | 850
+171314 | Sade yağ (ghee) | 1100
+173412 | Tereyağı yağı (sadeyağ, susuz) | 1100
+173461 | Dulce de leche (süt reçeli) | 500
+171283 | Peynir altı suyu tozu | 700
+173459 | Protein tozu (süt bazlı) | 1600
+~173459 | Whey protein tozu | 1800
+
+@aisle yumurta
+748967 | Yumurta | 130
+747997 | Yumurta beyazı | 150
+748236 | Yumurta sarısı | 180
+171287 | Yumurta, büyük boy | 140
+173424 | Haşlanmış yumurta | 130
+172191 | Bıldırcın yumurtası | 300
+172189 | Ördek yumurtası | 250
+329490 | Yumurta tozu | 900
+323793 | Yumurta beyazı tozu | 1100
+323697 | Sıvı yumurta beyazı (pastörize) | 160
+
+@aisle baharat-sos
+173468 | Tuz | 25
+~173468 | Kaya tuzu | 60
+~173468 | Deniz tuzu | 50
+170931 | Karabiber, toz | 900
+170933 | Beyaz biber | 1400
+170932 | Acı kırmızı toz biber (cayenne) | 700
+~170932 | Pul biber | 450
+~170932 | İsot (Urfa biberi) | 600
+~171329 | Tatlı toz kırmızı biber | 450
+171329 | Paprika (tütsülenmiş) | 800
+171319 | Chili baharatı | 700
+170923 | Kimyon | 600
+170922 | Kişniş tohumu | 450
+170921 | Kişniş yaprağı, kuru | 800
+171320 | Tarçın, toz | 700
+171321 | Karanfil | 1600
+171315 | Yenibahar | 1200
+170926 | Zencefil, toz | 800
+172231 | Zerdeçal | 600
+170924 | Köri | 800
+171326 | Muskat | 2000
+170919 | Kakule | 3500
+170934 | Safran | 150000
+171316 | Anason | 800
+171323 | Rezene tohumu | 700
+171324 | Çemen otu tohumu | 500
+170929 | Hardal tohumu, toz | 600
+170918 | Kimyon tohumu (karaway) | 800
+171330 | Haşhaş tohumu | 600
+171328 | Kekik, kuru | 500
+170938 | Kekik (thyme), kuru | 700
+172239 | Nane, kuru | 500
+171317 | Fesleğen, kuru | 900
+171333 | Biberiye, kuru | 800
+170928 | Mercanköşk, kuru | 900
+170935 | Adaçayı, toz | 800
+170937 | Tarhun, kuru | 1500
+170930 | Maydanoz, kuru | 900
+171322 | Dereotu, kuru | 900
+170917 | Defne yaprağı | 900
+171325 | Sarımsak tozu | 700
+171327 | Soğan tozu | 600
+~170932 | Sumak | 450
+~171320 | Yedi türlü baharat | 800
+~171320 | Köfte baharatı | 600
+171331 | Tavuk baharatı | 600
+~171332 | Kek baharatı | 900
+172243 | Taco baharatı | 900
+172242 | Sazon baharat karışımı | 900
+~170924 | Garam masala | 1000
+~170923 | Ras el hanout | 1200
+~170923 | Zahter | 600
+173471 | Vanilya özütü | 3000
+~173471 | Vanilin (toz) | 1500
+172232 | Fesleğen, taze | 400
+172233 | Dereotu, taze | 120
+173474 | Nane, taze | 120
+173475 | Nane (yarpuz), taze | 120
+173473 | Biberiye, taze | 400
+173470 | Kekik, taze | 400
+172238 | Kapari | 600
+326698 | Hardal | 200
+173472 | Bayır turpu sosu (horseradish) | 500
+172241 | Balzamik sirke | 250
+173469 | Elma sirkesi | 70
+172237 | Beyaz sirke | 40
+172240 | Kırmızı şarap sirkesi | 90
+~173469 | Üzüm sirkesi | 60

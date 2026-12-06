@@ -1,0 +1,185 @@
+@aisle konserve
+334194 | Ton balığı (suda) | 650
+173708 | Ton balığı (yağda) | 650
+175158 | Beyaz ton balığı (suda) | 900
+175157 | Beyaz ton balığı (yağda) | 900
+175139 | Sardalya konservesi (yağda) | 500
+175140 | Sardalya konservesi (domates soslu) | 500
+174183 | Ançüez (yağda) | 1800
+175121 | Uskumru konservesi | 500
+175175 | Somon konservesi | 800
+173693 | Kırmızı somon konservesi | 1000
+171966 | Yengeç eti konservesi | 1500
+171976 | Kum midyesi konservesi | 900
+171981 | İstiridye konservesi | 1500
+175118 | Ringa turşusu | 700
+~174183 | Hamsi buğulama konservesi | 600
+~174216 | Midye (salamura / konserve) | 600
+
+@aisle balik-deniz
+171985 | Füme somon | 1800
+173687 | Füme somon (sıcak tütsü) | 1800
+173668 | Füme ringa (kipper) | 900
+~171985 | Füme alabalık | 1200
+~175132 | Tarama (balık yumurtası ezmesi) | 900
+~172802 | Surimi (yengeç çubuğu) | 400
+
+@aisle pismis
+171477 | Tavuk göğsü, fırında / ızgara (derisiz) | 0
+171075 | Tavuk göğsü, fırında (derili) | 0
+171078 | Tavuk göğsü, kızartma | 0
+171478 | Tavuk göğsü, haşlanmış | 0
+172388 | Tavuk but, fırında (derisiz) | 0
+173625 | Tavuk but, fırında (derili) | 0
+172387 | Tavuk but, kızartma | 0
+172389 | Tavuk but, haşlanmış | 0
+173612 | Tavuk baget, fırında | 0
+172375 | Tavuk baget, kızartma | 0
+173630 | Tavuk kanat, fırında | 0
+172391 | Tavuk kanat, kızartma | 0
+171496 | Hindi göğsü, fırında | 0
+172851 | Hindi kıyma, pişmiş | 0
+171799 | Dana kıyma (%20), kavrulmuş | 0
+171794 | Dana kıyma (%10), kavrulmuş | 0
+174755 | Dana kıyma (%7), kavrulmuş | 0
+171797 | Köfte / burger köftesi (%20), ızgara | 0
+174031 | Köfte (%10), ızgara | 0
+172544 | Kuzu kıyma, ızgara | 0
+175168 | Somon, fırında / ızgara | 0
+171956 | Morina, pişmiş | 0
+175177 | Tilapya, pişmiş | 0
+173694 | Levrek, ızgara | 0
+173718 | Alabalık, ızgara | 0
+175120 | Uskumru, ızgara | 0
+171971 | Karides, haşlanmış | 0
+173424 | Haşlanmış yumurta | 0
+173423 | Yumurta, sahanda (yağda) | 0
+172187 | Çırpılmış yumurta (scrambled) | 0
+172185 | Omlet (sade) | 0
+172186 | Poşe yumurta | 0
+170093 | Fırında patates (kabuklu) | 0
+170438 | Haşlanmış patates | 0
+168555 | Patates püresi (sütlü-tereyağlı) | 0
+168483 | Fırında tatlı patates | 0
+169967 | Haşlanmış brokoli | 0
+170394 | Haşlanmış havuç | 0
+170397 | Haşlanmış karnabahar | 0
+168463 | Haşlanmış ıspanak | 0
+169141 | Haşlanmış taze fasulye | 0
+170488 | Haşlanmış kabak | 0
+170420 | Haşlanmış bezelye | 0
+169976 | Haşlanmış lahana | 0
+169971 | Haşlanmış Brüksel lahanası | 0
+169229 | Haşlanmış patlıcan | 0
+169999 | Haşlanmış mısır | 0
+172421 | Haşlanmış mercimek | 0
+173757 | Haşlanmış nohut | 0
+173740 | Haşlanmış barbunya | 0
+175203 | Haşlanmış kuru fasulye | 0
+175200 | Haşlanmış pinto fasulye | 0
+173746 | Haşlanmış horoz fasulye | 0
+174257 | Haşlanmış maş fasulyesi | 0
+172429 | Haşlanmış kırık bezelye | 0
+169704 | Esmer pirinç, pişmiş | 0
+
+@aisle hazir-yemek
+170317 | Pizza, peynirli (dondurulmuş, pişmiş) | 300
+~172096 | Pizza, sucuklu (dondurulmuş, pişmiş) | 320
+170715 | Pizza, karışık (dondurulmuş, pişmiş) | 320
+173292 | Pizza, peynirli (restoran, normal hamur) | 0
+173294 | Pizza, peynirli (restoran, ince hamur) | 0
+173295 | Pizza, pepperonili (restoran) | 0 | +domuz
+172055 | Pizza, karışık (restoran) | 0
+170694 | Hamburger (fast food) | 0
+170710 | Hamburger, büyük (fast food) | 0
+170691 | Cheeseburger (fast food) | 0
+173319 | Double cheeseburger (fast food) | 0
+170295 | Tavuk burger (fast food) | 0
+170318 | Çıtır tavuk burger | 0
+170368 | Izgara tavuk sandviç | 0
+170296 | Balık burger | 0
+170698 | Patates kızartması (fast food) | 0
+170697 | Soğan halkası | 0
+173321 | Tavuk parçaları (tenders) | 0
+170718 | Çıtır tavuk (kemiksiz) | 0
+170756 | Kızarmış tavuk göğüs (panelenmiş) | 0
+170757 | Kızarmış tavuk baget (panelenmiş) | 0
+170360 | Kızarmış tavuk kanat (panelenmiş) | 0
+172112 | Tavuk nugget (dondurulmuş) | 350
+173346 | Panelenmiş tavuk (dondurulmuş, pişmiş) | 350
+172037 | Kızarmış karides (panelenmiş) | 0
+170291 | Nachos (peynirli) | 0
+170689 | Taco (dana, sert kabuk) | 0
+170763 | Taco (dana, yumuşak) | 0
+170764 | Taco (tavuk) | 0
+172039 | Burrito (fasulye-peynir) | 0
+173278 | Burrito (fasulye-peynir-dana) | 0
+170765 | Quesadilla (tavuklu) | 0
+169035 | Quesadilla (peynirli) | 0
+169855 | Enchilada (peynirli) | 0
+170696 | Sandviç, karışık şarküteri (sub) | 0
+170309 | Sandviç, tavuklu (sub) | 0
+170299 | Sandviç, ton balıklı (sub) | 0
+170706 | Sandviç, hindi füme (sub) | 0
+170311 | Sandviç, etli-peynirli (steak & cheese) | 0
+170709 | Sandviç, köfteli (marinara) | 0
+170300 | Coleslaw salatası | 0
+173343 | Patates salatası (yumurtalı) | 0
+170699 | Patates püresi (fast food) | 0
+173273 | Hash brown (fast food) | 0
+170775 | Smoothie (çilek-muz, yoğurtlu) | 0
+170355 | Yoğurtlu parfe (meyve-granola) | 0
+173275 | Sundae, karamelli | 0
+173276 | Sundae, çikolatalı | 0
+173274 | Külah dondurma (yumuşak) | 0
+173334 | Lazanya, kıymalı (hazır) | 350
+173333 | Lazanya, peynirli (hazır) | 350
+172106 | Lazanya, sebzeli (hazır) | 350
+172089 | Spagetti, kıymalı sos (hazır) | 0
+169029 | Spagetti ve köfte (restoran) | 0
+169033 | Spagetti, domates soslu (restoran) | 0
+169038 | Ravioli, peynirli (marinara soslu) | 0
+172094 | Tortellini, peynirli (taze) | 500
+173328 | Ravioli konservesi, peynirli | 250
+169770 | Makarna-peynir (mac & cheese) | 0
+173340 | Mac & cheese kutu (pişmemiş) | 300
+172097 | Chili con carne (fasulyeli) | 300
+173330 | Dana güveç (konserve) | 300
+173331 | Tavuklu börek-turta (pot pie) | 300
+168062 | Tavuk parmesan | 0
+169016 | Biftek (sirloin, restoran) | 0
+169846 | Kızarmış balık fileto (panelenmiş) | 0
+169015 | Mozzarella çubukları (kızarmış) | 0
+~169773 | Gyoza / mantı (dondurulmuş, tavuklu) | 450
+172105 | Sebzeli spring roll (dondurulmuş) | 400
+172104 | Tavuklu spring roll | 400
+169779 | Pierogi / patatesli hamur köftesi (dondurulmuş) | 400
+168952 | Şehriyeli pirinç pilavı (hazır) | 0
+168951 | Şehriyeli pilav karışımı (kuru) | 200
+169777 | İspanyol pilavı (domatesli) | 0
+168956 | Sarı pilav karışımı (baharatlı, kuru) | 250
+173339 | Pilav üstü tavuk (hazır, teriyaki/tatlı-ekşi) | 0
+168072 | Çin usulü sebzeli dana | 0
+167678 | Çin usulü sebzeli tavuk | 0
+168083 | Tavuklu chow mein | 0
+167668 | Kızarmış pilav (Çin usulü) | 0
+167675 | General Tso tavuk | 0
+167676 | Kung pao tavuk | 0
+167679 | Portakallı tavuk (Çin) | 0
+168087 | Susamlı tavuk | 0
+168081 | Tatlı-ekşi soslu tavuk | 0
+168080 | Sebzeli karides (Çin) | 0
+167677 | Sebzeli lo mein | 0
+167667 | Spring roll (restoran) | 0
+174807 | Yumurtalı çorba (egg drop) | 0
+174808 | Ekşi-acı çorba (hot and sour) | 0
+171821 | Wonton çorbası | 0
+168064 | Siyah fasulyeli pilav (Latin) | 0
+168065 | Kırmızı fasulyeli pilav (Latin) | 0
+168063 | Sütlaç (arroz con leche) | 0
+167660 | Etli empanada | 0
+168070 | Arepa | 0
+167664 | Tamale (mısır) | 0
+167659 | Tavuklu pilav (Latin usulü) | 0
+167665 | İspanyol pilavı (Meksika usulü) | 0
+167666 | Ezilmiş fasulye (Meksika restoran) | 0

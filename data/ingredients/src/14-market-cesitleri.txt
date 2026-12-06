@@ -1,0 +1,169 @@
+# Türkiye marketlerinde ayrı ürün olarak satılan çeşitler (fiyat eşleştirme için ayrı tutulur).
+
+@aisle sut-kahvaltilik
+~322892 | Laktozsuz süt, tam yağlı | 70
+~321359 | Laktozsuz süt, yarım yağlı | 70
+~322892 | Organik süt | 90
+~322892 | Günlük pastörize süt (şişe) | 65
+~322892 | Köy sütü (çiğ, kaynatılacak) | 45
+~170881 | Çikolatalı süt | 90
+~170881 | Çilekli süt | 90
+~170881 | Muzlu süt | 90
+~171880 | Sütlü kahve içeceği (soğuk) | 150
+~330137 | Proteinli yoğurt (aromalı) | 280
+~330137 | Proteinli süt içeceği | 200
+~168778 | Proteinli puding | 300
+~2259793 | Laktozsuz yoğurt | 130
+~2259793 | Organik yoğurt | 140
+~2259793 | Kaymaklı yoğurt (kova) | 100
+~2259793 | Probiyotik yoğurt | 130
+~170889 | Yoğurtlu içecek (meyveli) | 120
+~173420 | Beyaz peynir, olgunlaştırılmış (tenekeli) | 450
+~173420 | Beyaz peynir, yarım yağlı | 380
+~173420 | Beyaz peynir, laktozsuz | 420
+~173420 | Beyaz peynir, keçi-koyun karışık | 500
+~173419 | Kaşar, dilimli | 560
+~173419 | Kaşar, rendelenmiş | 560
+~171242 | Kaşar, eski (Kars) | 800
+~170846 | Pizza peyniri (rendelenmiş mozzarella) | 520
+~171254 | Sürülebilir peynir (kase) | 400
+~169079 | Labne, light | 340
+~173417 | Lor, tuzsuz | 150
+~173430 | Tereyağı, köy | 950
+~173430 | Tereyağı, organik | 1100
+~171314 | Sade yağ (Urfa) | 1300
+
+@aisle yumurta
+~748967 | Yumurta, organik | 220
+~748967 | Yumurta, gezen tavuk (serbest) | 180
+~748967 | Yumurta, omega-3 | 180
+~748967 | Yumurta, köy | 200
+~748967 | Yumurta, orta boy (M) | 125
+~748967 | Yumurta, büyük boy (L) | 135
+
+@aisle meyve-sebze
+~170457 | Domates, salkım | 60
+~170457 | Domates, pembe | 70
+~170457 | Domates, köy | 70
+~321360 | Kokteyl domates | 90
+~2346406 | Salatalık, Çengelköy | 50
+~2346406 | Salatalık, Silor | 45
+~2346406 | Mini salatalık (kornişon) | 70
+~2258590 | Kapya biber | 85
+~169394 | Sivri biber (tatlı) | 70
+~2258588 | Dolmalık biber | 70
+~2685577 | Bostan patlıcan | 45
+~2685568 | Kabak, sakız (bebek) | 60
+~170026 | Patates, taze (turfanda) | 40
+~170026 | Patates, Niğde | 30
+~170000 | Kuru soğan, file | 22
+~170000 | Kuru soğan, arpacık | 50
+~1104647 | Sarımsak, Taşköprü | 350
+~1104647 | Sarımsak, Çin (ithal) | 180
+~1104647 | Sarımsak, soyulmuş | 300
+~170393 | Havuç, paket | 35
+~1750353 | Ispanak, temizlenmiş (paket) | 120
+~2346389 | Marul, paket salata | 150
+~2346389 | Karışık yeşillik (hazır salata) | 200
+~169387 | Roka, paket | 150
+~170416 | Maydanoz (demet) | 80
+~172233 | Dereotu (demet) | 120
+~170005 | Yeşil soğan (demet) | 80
+~1750347 | Mantar, kültür (paket 400 g) | 150
+~1750347 | Mantar, dilimli | 170
+~2685572 | Mini pak choi | 200
+~321900 | Brokoli, paket (temizlenmiş) | 120
+~169205 | Enginar kalbi (temizlenmiş) | 300
+~2346400 | Taze fasulye, ayıklanmış | 100
+~170419 | Bezelye, ayıklanmış | 160
+~168574 | Bakla, ayıklanmış | 140
+~1105430 | Elma, Amasya | 60
+~1105430 | Elma, Arapkızı | 60
+~1105430 | Elma, Pink Lady | 90
+~2710836 | Armut, Santa Maria | 80
+~173944 | Muz, ithal | 85
+~169097 | Portakal, Finike | 40
+~169097 | Portakal, sıkmalık | 30
+~2710832 | Mandalina, satsuma | 35
+~2710832 | Mandalina, murcott | 50
+~2710832 | Mandalina, Bodrum | 60
+~167746 | Limon, Lamas | 50
+~2263891 | Üzüm, Yuvarlak çekirdeksiz | 70
+~2263891 | Üzüm, Hatun parmağı | 90
+~2263890 | Üzüm, Kara üzüm | 70
+~173021 | İncir, siyah (Bursa) | 160
+~173021 | İncir, sarılop (Aydın) | 150
+~2346399 | Kiraz, Napolyon | 150
+~2346399 | Kiraz, 0900 Ziraat | 170
+~171697 | Kayısı, Malatya (taze) | 90
+~325430 | Şeftali, Bursa | 80
+~325430 | Şeftali, tüylü / yayla | 75
+~327357 | Nektarin, sarı | 80
+~327699 | Çilek, Silifke | 120
+~327699 | Çilek, köy | 150
+~169134 | Nar, Hicaz | 60
+~167765 | Karpuz, Diyarbakır | 20
+~167765 | Mini karpuz | 30
+~327198 | Kavun, Kırkağaç | 40
+~327198 | Kavun, Hasanbey | 40
+~2710816 | Kavun, Kışlık (Kırkağaç) | 40
+~169949 | Erik, Can (yeşil) | 150
+~169949 | Erik, Papaz | 80
+~169949 | Erik, Mürdüm | 70
+~2710824 | Avokado, yerli (Alanya) | 180
+~2710831 | Kivi, yerli | 80
+~169941 | Hurma, yerli (Trabzon) | 70
+~171726 | Hurma, Medine | 600
+~171726 | Hurma, Kudüs (iri) | 500
+
+@aisle kuru-meyve-kuruyemis
+~173941 | Gün kurusu kayısı | 550
+~173941 | Kuru kayısı, Malatya (sülfürsüz) | 500
+~174665 | Kuru incir, Aydın | 450
+~168165 | Kuru üzüm, Manisa (çekirdeksiz) | 220
+~168165 | Kuru üzüm, Siyah Besni | 300
+~2515375 | Fındık içi, Giresun | 750
+~2346394 | Ceviz içi, yerli | 800
+~2346394 | Ceviz içi, Şili (ithal) | 650
+~2346393 | Badem, Datça | 1100
+~2515379 | Antep fıstığı, Siirt | 1700
+~173806 | Leblebi, çifte kavrulmuş | 250
+~173806 | Leblebi, tuzlu | 250
+~170557 | Kabak çekirdeği, Nevşehir (kavrulmuş) | 350
+~325524 | Ayçekirdeği, Çerezlik siyah | 180
+
+@aisle bakliyat
+~172420 | Mercimek, yeşil (iri) | 120
+~174284 | Mercimek, kırmızı (kırık) | 95
+~2644282 | Nohut, Koçbaşı | 160
+~175202 | Kuru fasulye, Ispir (şeker) | 300
+~175202 | Kuru fasulye, İnebolu | 280
+~175189 | Barbunya, çıtırık | 180
+
+@aisle temel-gida
+~2512381 | Pirinç, Tosya | 140
+~168879 | Pirinç, Karacadağ (kırmızı) | 300
+~168879 | Pirinç, Gönen baldo | 140
+~170688 | Bulgur, Karacadağ | 80
+~789890 | Un, Tip 550 (ekmeklik) | 35
+~789890 | Un, Tip 650 (böreklik) | 38
+~790085 | Un, kepekli | 45
+~171413 | Zeytinyağı, Ayvalık (erken hasat) | 750
+~171413 | Zeytinyağı, Kilis | 600
+~171413 | Zeytinyağı, teneke (5 L) | 480
+~172338 | Ayçiçek yağı, teneke (5 L) | 100
+~170459 | Domates salçası, Tat tipi (teneke) | 120
+~170459 | Domates salçası, ev yapımı (güneş) | 200
+~170459 | Biber salçası, ev yapımı (güneş) | 250
+
+@aisle et-tavuk-balik
+~2646170 | Tavuk göğsü, organik | 450
+~171447 | Bütün tavuk, köy (serbest gezen) | 250
+~2646170 | Tavuk göğsü, bonfile (fileto) | 330
+~2646171 | Tavuk but, şinitzellik | 280
+~2727568 | Tavuk kanat, ayıklanmış | 210
+~2514744 | Dana kıyma, kasap (%15-20) | 780
+~171206 | Dana kuşbaşı, kasap | 880
+~2727570 | Kuzu kıyma, kasap | 880
+~174372 | Kuzu but, kemikli | 850
+~174414 | Kuzu pirzola, kafes | 1300

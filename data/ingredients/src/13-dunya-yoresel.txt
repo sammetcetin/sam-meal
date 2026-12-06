@@ -1,0 +1,246 @@
+# Dünya mutfakları ve yöresel ürünler. Çoğu yaklaşık eşleşme (~): USDA'da birebir kaydı yok.
+
+@aisle sut-kahvaltilik
+~171249 | Pecorino | 1300
+~173418 | Mascarpone | 700
+~172175 | Gorgonzola | 1000
+~170845 | Burrata | 1100
+326135 | Emmental | 900
+~171242 | Comté | 1100
+~171242 | Kars gravyeri | 900
+~171249 | Mihaliç peyniri | 650
+~173420 | Van otlu peyniri | 600
+~173420 | Divle tulum peyniri | 800
+~172224 | Paneer | 450
+172223 | Queso fresco | 600
+172224 | Queso blanco | 600
+~2346386 | Krem fraiche | 450
+~2346387 | Krema mexicana | 400
+~173430 | Yayık tereyağı | 1000
+~2259794 | Kaymaklı yoğurt | 160
+~170874 | Yayık altı (buttermilk) | 70
+~171275 | Sütlü tatlı kreması (hazır) | 250
+
+@aisle meyve-sebze
+169270 | Kabak çiçeği | 300
+~170076 | Kuzu kulağı (otu) | 120
+~169274 | Ebegümeci | 80
+~168385 | Isırgan otu | 120
+170061 | Şalgam yaprağı / turp otu | 60
+169256 | Hardal yaprağı | 100
+~169981 | Şevketibostan / kenger | 200
+169981 | Kardon (deve dikeni) | 200
+~169274 | Deniz börülcesi | 300
+~2710823 | Yabani kuşkonmaz | 500
+~170419 | Taze nohut | 200
+~2346400 | Ayşe kadın fasulye | 75
+~2346400 | Çalı fasulyesi | 70
+~170497 | Kıl biber (acı) | 90
+~169394 | Köy biberi | 80
+~2685577 | Köz patlıcan (hazır) | 150
+~169908 | Muşmula | 150
+~171721 | Alıç | 150
+~171686 | Kuşburnu (taze) | 200
+~169913 | Karadut | 300
+~169913 | Beyaz dut | 250
+~171726 | Taze hurma | 250
+~167746 | Bergamot | 80
+~169231 | Galangal | 500
+~168573 | Kafir limonu yaprağı | 2000
+~169997 | Köri yaprağı | 1000
+~172232 | Tay fesleğeni | 600
+~169997 | Vietnam kişnişi | 600
+~172232 | Mor fesleğen (reyhan) | 300
+~173474 | Melisa (oğul otu) | 300
+~170416 | Çörek otu filizi / mikro yeşillik | 800
+~2346389 | Mikro yeşillik karışımı | 600
+
+@aisle baharat-sos
+~170922 | Mahlep | 1200
+~171316 | Damla sakızı | 15000
+~171316 | Yıldız anason | 1200
+~171320 | Tarçın çubuk | 800
+~171321 | Karanfil (bütün) | 1600
+~171320 | Çin beş baharatı | 1000
+~170931 | Sichuan biberi | 1500
+~170932 | Gochugaru (Kore pul biberi) | 800
+~171327 | Asafoetida (hing) | 2000
+~171324 | Kasuri methi (kuru çemen yaprağı) | 800
+~170938 | Provence otları | 900
+~171328 | İtalyan otları karışımı | 800
+~171328 | Meksika kekiği | 900
+~171329 | Cajun baharatı | 800
+~172243 | Fajita baharatı | 900
+~170924 | Tandır baharatı | 900
+~170924 | Kırmızı köri ezmesi (Tay) | 700
+~170924 | Yeşil köri ezmesi (Tay) | 700
+~170924 | Massaman köri ezmesi | 750
+~170924 | Japon köri bloğu | 600
+~171604 | Doubanjiang (acı fasulye ezmesi) | 600
+~172442 | Doenjang (Kore soya ezmesi) | 600
+~174531 | Karides ezmesi (belacan) | 900
+~171604 | Chipotle (adobo soslu) | 900
+~169396 | Guajillo biber, kuru | 900
+~170150 | Furikake | 1200
+~171562 | Dashi tozu | 1500
+~173468 | MSG (çeşni) | 300
+~173468 | Füme tuz | 300
+~173468 | Himalaya tuzu | 120
+~169398 | Kuru kapari yaprağı | 900
+~172237 | Pirinç sirkesi | 150
+~172240 | Siyah sirke (Chinkiang) | 200
+~172241 | Sherry sirkesi | 400
+326698 | Dijon hardalı | 300
+~326698 | Tane hardal | 350
+~326698 | Ballı hardal | 300
+~173471 | Gül suyu | 150
+~173471 | Portakal çiçeği suyu | 200
+~171016 | Acı biber yağı (chili oil) | 600
+~171413 | Trüf yağı | 3000
+~167763 | Demirhindi ezmesi | 500
+~169641 | Mango chutney | 400
+~169641 | Domates reçeli / chutney | 350
+~170150 | Dukkah | 900
+~167746 | Limon turşusu (tuzlanmış limon) | 400
+
+@aisle temel-gida
+~169070 | Mirin | 400 | +alkol
+~169070 | Shaoxing pirinç şarabı | 400 | +alkol
+~174928 | Panko | 250
+~169711 | Tteok (Kore pirinç keki) | 400
+~169742 | Güllaç yaprağı | 400
+~169779 | Gnocchi | 250
+~169727 | Taze tagliatelle | 300
+~2644282 | Chana dal (kırık nohut) | 160
+~174256 | Moong dal (sarı maş) | 220
+~174284 | Masoor dal | 110
+790085 | Atta (tam buğday unu, Hint) | 80
+~168833 | Hurma şekeri / palm şekeri | 250
+~168833 | Jaggery | 250
+~168833 | Muscovado şeker | 250
+173230 | Matcha (toz yeşil çay) | 3000
+~168436 | Kuru porçini | 3000
+~170688 | Tarhana (kuru) | 250
+~168570 | Kuru patlıcan (dolmalık) | 800
+~168570 | Kuru biber (dolmalık) | 800
+~169721 | Keşkeklik buğday | 70
+~170578 | Hindistan cevizi cipsi | 600
+~170658 | Cezerye | 450
+170658 | Meyveli-kuruyemişli bar (doğal) | 500
+~174953 | Hazır kurabiye hamuru | 400
+~325871 | Hazır pizza hamuru | 150
+~172790 | Hazır tart hamuru | 200
+~170578 | Kestane şekeri | 1500
+~167996 | Kakaolu helva | 260
+~167996 | Halka helva / irmik helvası (hazır) | 250
+~169603 | Salep (saf toz) | 8000
+~173916 | Kuskus irmiği (Mağrip) | 120
+
+@aisle et-tavuk-balik
+~167812 | Guanciale | 1500 | +domuz
+~170606 | Sucuk (kuzu) | 1000
+~2727570 | Kuzu kıyma, yağlı (döner/köfte) | 850
+~171206 | Döner eti (çiğ, dana) | 900
+~171116 | Döner eti (çiğ, tavuk) | 400
+~171206 | Kavurmalık dana | 850
+~172545 | Kavurmalık kuzu | 900
+~168625 | Kokoreç (çiğ, bağırsak) | 600
+~172531 | Arnavut ciğeri (dana/kuzu) | 450
+~171206 | Tandırlık kuzu (gerdan) | 750
+~2514743 | Tavuk göğüs kıyma | 300
+~172850 | Hindi göğüs kıyma | 380
+~2646170 | Tavuk şinitzel (çiğ) | 300
+~2646170 | Tavuk şiş (çiğ, marine) | 320
+~2646171 | Tavuk çöp şiş (çiğ) | 300
+~2514744 | Adana kıyması | 800
+~171206 | Dana şiş (çiğ, marine) | 900
+~2727570 | Kuzu şiş (çiğ) | 950
+~170599 | Paça (kelle-paça) | 300
+~2727573 | Dana bonfile (madalyon) | 1700
+~173402 | Dana tomahawk / dry-aged | 1800
+~2727572 | Dana striploin (dry-aged) | 1700
+~171206 | Wagyu (kuşbaşı) | 4000
+
+@aisle balik-deniz
+~175142 | Levrek fileto | 650
+~175141 | Çipura fileto | 650
+~2684441 | Somon fileto | 1100
+~173717 | Alabalık fileto | 450
+~173713 | Mezgit fileto | 350
+~174182 | Hamsi (ayıklanmış) | 400
+~174223 | Kalamar halkası (dondurulmuş) | 450
+~175179 | Karides (ayıklanmış, dondurulmuş) | 800
+~174216 | Midye içi (dondurulmuş) | 500
+~174218 | Ahtapot (haşlanmış, vakumlu) | 1500
+~171976 | Deniz mahsulleri karışımı (dondurulmuş) | 500
+~173706 | Ton balığı biftek | 1300
+~171959 | Akya | 700
+~175119 | Kolyoz | 250
+~173672 | Kraça | 300
+~174182 | Gümüş balığı | 250
+~174196 | Kalkan fileto | 1500
+~171953 | İnci kefali | 300
+~175123 | Lagos fileto | 1600
+~171952 | Tatlı su levreği | 350
+
+@aisle dondurulmus
+~169287 | Dondurulmuş semizotu | 120
+~170471 | Dondurulmuş Asya sebze karışımı (wok) | 150
+~170471 | Dondurulmuş Meksika sebze karışımı | 150
+~170471 | Dondurulmuş ızgara sebze | 180
+~168947 | Dondurulmuş patates (baharatlı) | 140
+~172105 | Dondurulmuş sigara böreği | 300
+~169779 | Dondurulmuş mantı | 350
+~173334 | Dondurulmuş içli köfte | 400
+~168963 | Dondurulmuş börek (kıymalı) | 350
+~172094 | Dondurulmuş ravioli | 400
+~170317 | Dondurulmuş lahmacun | 350
+~173334 | Dondurulmuş musakka | 350
+~171638 | Dondurulmuş Kasap köfte | 500
+~172112 | Dondurulmuş schnitzel (tavuk) | 400
+~169846 | Dondurulmuş balık kroket / fish finger | 400
+~172037 | Dondurulmuş panelenmiş karides | 600
+
+@aisle firin
+~175037 | Dürüm lavaşı | 120
+~174915 | Pide hamuru / tırnaklı pide | 90
+~172791 | Börek yufkası (sac yufka) | 110
+~172791 | Su böreği yufkası | 120
+~174987 | Pain au chocolat | 450
+~172673 | Brioche | 250
+~172673 | Challah / örgülü çörek | 200
+~174987 | Kahvaltılık çörek (paskalya) | 250
+~172675 | Ekşi mayalı ekmek (sourdough) | 150
+~174917 | Keto ekmek | 450
+~174076 | Gözleme hamuru (hazır) | 200
+~171845 | Tandır ekmeği | 120
+~174915 | Kete | 250
+~174987 | Pişi / hamur kızartması (hazır) | 200
+~174915 | Arap pidesi (Lübnan ekmeği) | 140
+~171844 | Tortilla wrap (ıspanaklı) | 220
+~174081 | Tortilla wrap (tam tahıllı) | 230
+~172800 | Taco kabuğu (mısır, sert) | 400
+~168107 | Mısır galetası | 300
+~172739 | Knäckebröd | 300
+
+@aisle icecek
+~174155 | Rize çayı (kuru) | 450
+~173232 | Ihlamur (kuru) | 1500
+~173232 | Adaçayı (kuru, çaylık) | 800
+~173232 | Kuşburnu çayı (kuru) | 600
+~173232 | Rooibos | 1200
+~174155 | Earl Grey (kuru) | 900
+~171910 | Beyaz çay (kuru) | 2000
+~171891 | Kapsül kahve (tek) | 0
+~171890 | Soğuk demleme kahve (cold brew) | 200
+~174116 | Kokteyl / milkshake (hazır) | 150
+~168751 | Fındık sütü | 180
+~2257045 | Kaju sütü | 180
+~2257046 | Yulaf sütü (barista) | 120
+~174863 | Boza | 100
+~170874 | Kefir içecek (meyveli) | 130
+~174859 | Şerbet (Osmanlı) | 150
+~174842 | Meyveli soda | 30
+~174852 | Gazlı meyve içeceği | 35
+~175109 | Sporcu içeceği | 80
+~173647 | Kaynak suyu (damacana) | 3

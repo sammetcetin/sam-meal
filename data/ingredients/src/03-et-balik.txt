@@ -1,0 +1,125 @@
+@aisle et-tavuk-balik
+2514744 | Dana kıyma (%20 yağlı) | 760
+2514743 | Dana kıyma, az yağlı (%10) | 840
+171790 | Dana kıyma, yağsız (%5) | 900
+168652 | Dana kıyma, yağlı (%30) | 700
+174037 | Köftelik kıyma (%25 yağlı) | 740
+168608 | Dana kıyma, mera (grass-fed) | 950
+171206 | Dana kuşbaşı | 860
+2727573 | Dana bonfile | 1600
+173402 | Dana antrikot | 1350
+2727572 | Dana kontrfile | 1300
+2727574 | Dana biftek (sirloin) | 1100
+168714 | Dana döş | 800
+~172648 | Dana incik | 650
+171745 | Dana nuar | 950
+171743 | Dana but (tranç) | 950
+173349 | Dana kol | 880
+172169 | Dana kaburga | 700
+169563 | Dana bavet (flank) | 1000
+172158 | Dana etek (skirt) | 1000
+168734 | Dana tri-tip | 1000
+170826 | Dana kaburga, kemiksiz (short rib) | 900
+171231 | Dana sokum (chuck eye) | 900
+170199 | Dana tuzlu döş (corned beef, çiğ) | 900
+168605 | Dana yağı (iç yağ) | 150
+175290 | Dana (buzağı) kıyma | 850
+172643 | Dana şinitzellik | 1100
+175275 | Dana pirzola | 1200
+173823 | Dana fileto (buzağı) | 1200
+175277 | Dana kol (buzağı) | 900
+2727570 | Kuzu kıyma | 860
+174372 | Kuzu but | 920
+~172590 | Kuzu kol | 850
+~174414 | Kuzu pirzola | 1250
+172547 | Kuzu incik | 800
+172545 | Kuzu kuşbaşı | 900
+~172631 | Kuzu kaburga / döş | 650
+172660 | Kuzu bonfile | 1500
+172551 | Kuzu fileto (sırt) | 1200
+175303 | Oğlak / keçi eti | 800
+175299 | Manda eti | 900
+2727571 | Bizon kıyma | 1400
+173855 | Geyik eti | 1500
+172521 | Tavşan eti | 700
+175297 | Yaban domuzu eti | 900 | +domuz
+169451 | Dana ciğeri | 380
+169449 | Dana böbreği | 250
+168625 | Dana yüreği | 300
+170196 | Dana dili | 700
+170599 | İşkembe | 250
+168622 | Dana beyni | 350
+170194 | Uykuluk | 700
+169454 | Dana dalağı | 200
+172531 | Kuzu ciğeri | 450
+174354 | Kuzu böbreği | 300
+172527 | Kuzu yüreği | 300
+174366 | Kuzu dili | 600
+172525 | Kuzu beyni | 300
+2727575 | Domuz pirzola | 600 | +domuz
+2514745 | Domuz kıyma | 500 | +domuz
+2646169 | Domuz bonfile | 800 | +domuz
+2646168 | Domuz fileto | 650 | +domuz
+2727576 | Domuz göğüs (pork belly) | 550 | +domuz
+167853 | Domuz kaburga | 550 | +domuz
+167849 | Domuz omuz | 500 | +domuz
+167862 | Domuz ciğeri | 300 | +domuz
+168287 | Tuzlanmış domuz yağı (salt pork) | 500 | +domuz
+
+@aisle balik-deniz
+174182 | Hamsi | 220
+~175141 | Çipura | 420
+175142 | Levrek | 420
+171949 | Lüfer | 650
+~173673 | Palamut | 350
+175119 | Uskumru | 300
+173672 | İstavrit | 220
+~175116 | Sardalya | 250
+173713 | Mezgit | 250
+~175123 | Barbun (tekir) | 600
+175123 | Kefal | 250
+173710 | Kalkan | 1100
+174196 | Dil balığı | 800
+~174196 | Pisi balığı | 450
+2684441 | Somon, çiftlik | 950
+2684440 | Somon, yabani (sockeye) | 1400
+173717 | Alabalık | 330
+171952 | Sazan | 200
+2684445 | Yayın balığı | 300
+~175165 | Pangasius fileto (dondurulmuş) | 350
+2684444 | Morina | 900
+2684442 | Tilapya | 350
+173706 | Ton balığı, taze | 1100
+173703 | Kılıç balığı | 1000
+171959 | Mahi mahi | 900
+173676 | Fener balığı | 900
+171962 | Orfoz / lagos | 1300
+173698 | Mercan | 1000
+175128 | Sudak | 400
+173680 | Turna balığı | 350
+173701 | Mersin balığı | 1500
+174193 | Yılan balığı | 1200
+175132 | Balık yumurtası (havyar, çiğ) | 2500
+173725 | Alaska mezgiti (pollock) | 350
+175116 | Ringa balığı | 400
+174200 | Halibut | 1200
+333374 | Haddock | 700
+171948 | Çizgili levrek | 700
+171953 | Göl balığı (cisco) | 300
+173696 | Tirsi | 300
+173711 | Beyaz balık (whitefish) | 500
+175179 | Karides | 750
+2684443 | Karides, çiftlik | 650
+174208 | Istakoz | 3000
+174204 | Yengeç | 1200
+175164 | Kral yengeç | 3500
+175169 | Kerevit | 900
+174216 | Midye | 300
+174218 | Ahtapot | 900
+174223 | Kalamar | 600
+174215 | Mürekkep balığı | 550
+174219 | İstiridye | 2000
+174220 | Deniz tarağı | 2000
+174214 | Kum midyesi (clam) | 800
+167744 | Salyangoz | 900
+168148 | Kurbağa bacağı | 1000

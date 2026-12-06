@@ -1,0 +1,134 @@
+@aisle baharat-sos
+747693 | Ketçap | 200
+~747693 | Acı ketçap | 200
+174523 | Barbekü sosu | 300
+171610 | Worcestershire sosu | 600
+171186 | Sriracha | 500
+174527 | Acı sos (tabasco tipi) | 600
+171604 | Acı kırmızı biber sosu | 400
+~171604 | Harissa | 600
+~171604 | Gochujang (Kore biber ezmesi) | 700
+~171186 | Sambal oelek | 600
+~171186 | Tatlı chili sos | 350
+174531 | Balık sosu | 600
+174529 | İstiridye sosu | 500
+172886 | Hoisin sos | 500
+171167 | Teriyaki sos | 450
+174066 | Tatlı-ekşi sos | 350
+172879 | Erik sosu | 400
+171823 | Ördek sosu | 400
+174070 | Fıstık sosu (satay) | 600
+171826 | Tartar sos | 350
+174067 | Kokteyl sos | 350
+171833 | Bayır turpu kremalı sos | 450
+171831 | Vasabi (tüp) | 1500
+332282 | Makarna sosu (marinara) | 200
+~332282 | Domatesli fesleğenli makarna sosu | 220
+172880 | Pizza sosu | 220
+171579 | Pesto (soğuk zincir) | 900
+171580 | Pesto (kavanoz) | 700
+~171580 | Kırmızı pesto | 700
+171191 | Peynir sosu | 400
+171603 | Alfredo sos karışımı (toz) | 800
+324038 | Salsa sos | 350
+171824 | Salsa verde | 400
+174074 | Enchilada sosu | 400
+171174 | Sofrito | 400
+171825 | Steak sosu | 400
+174525 | Beşamel sos (ev yapımı) | 100
+~171826 | Aioli | 450
+~171826 | Cacık sos / yoğurtlu sos | 200
+171832 | Fasulye dip sos | 350
+174068 | Salsa con queso | 500
+170173 | Hindistan cevizi sütü (konserve) | 250
+170580 | Hindistan cevizi kreması | 350
+170171 | Hindistan cevizi kreması, şekerli | 400
+~171604 | Acılı biber ezmesi (Antakya) | 300
+~174531 | Ançüez ezmesi | 1500
+
+@aisle temel-gida
+172884 | Tavuk suyu (ev yapımı) | 0
+172883 | Et suyu (ev yapımı) | 0
+172885 | Balık suyu (ev yapımı) | 0
+174536 | Tavuk suyu (hazır, paket) | 90
+174557 | Et suyu (hazır) | 90
+171583 | Sebze suyu (hazır) | 90
+171563 | Tavuk bulyon (tablet) | 400
+171561 | Et bulyon (tablet) | 400
+~171563 | Sebze bulyon (tablet) | 400
+171562 | Tavuk bulyon (granül) | 400
+171560 | Et bulyon (granül) | 400
+171613 | Az tuzlu bulyon | 500
+171177 | Hazır noodle (paket ramen) | 250
+171165 | Hazır soğan çorbası (toz) | 400
+171166 | Hazır sebze çorbası (toz) | 400
+~174569 | Hazır domates çorbası (toz) | 400
+~171166 | Hazır mercimek çorbası (toz) | 400
+~171166 | Hazır ezogelin çorbası (toz) | 400
+~171166 | Hazır tarhana (toz) | 300
+~171608 | Hazır patates püresi (toz) | 300
+171565 | Hazır sos karışımı, kahverengi (gravy) | 400
+171171 | Mantar sosu karışımı (toz) | 400
+171584 | Peynir sosu karışımı (toz) | 500
+
+@aisle konserve
+172882 | Domates çorbası (konserve, yoğun) | 150
+171155 | Mantar çorbası (konserve, yoğun) | 150
+171146 | Kremalı tavuk çorbası (konserve) | 150
+171153 | Minestrone (konserve) | 150
+171543 | Tavuk şehriye çorbası (konserve) | 150
+171161 | Sebze çorbası (konserve) | 150
+171547 | İstiridye çorbası (clam chowder) | 250
+171554 | Bezelye çorbası (konserve) | 150
+
+@aisle atistirmalik
+169677 | Patates cipsi | 300
+174805 | Patates cipsi, az tuzlu | 300
+167962 | Patates cipsi, barbekü | 300
+167963 | Patates cipsi, ekşi krema-soğan | 300
+169683 | Patates cipsi, az yağlı | 300
+169046 | Fırın cipsi (patates) | 350
+168854 | Çubuk patates cipsi | 350
+167558 | Mısır cipsi (tortilla) | 300
+167559 | Mısır cipsi, peynirli (nacho) | 300
+168137 | Mısır cipsi, fırında | 330
+167949 | Mısır çerezi (peynirli) | 300
+167959 | Patlamış mısır (havada patlatılmış) | 200
+170247 | Patlamış mısır (yağlı, tuzlu) | 250
+173141 | Mikrodalga patlamış mısır | 300
+167552 | Karamelli patlamış mısır | 400
+170249 | Pretzel (sert, kraker) | 300
+169064 | Pretzel (yumuşak) | 300
+173147 | Pita cipsi | 400
+173150 | Bagel cipsi | 400
+168107 | Pirinç patlağı (galeta) | 300
+170250 | Esmer pirinç patlağı | 330
+168857 | Mısır patlağı (galeta) | 300
+173161 | Pirinç krakeri | 400
+167958 | Pirinç çerezi karışımı | 400
+173160 | Karides krakeri | 400
+168849 | Muz cipsi | 400
+173142 | Plantain cipsi | 400
+174783 | Tatlı patates cipsi | 450
+174796 | Sebze cipsi | 500
+173152 | Manyok cipsi | 450
+168865 | Taro cipsi | 450
+173140 | Soya cipsi | 500
+168856 | Susamlı çubuk (çerez) | 300
+173157 | Wasabili bezelye | 500
+169672 | Kavrulmuş mısır (corn nuts) | 400
+167561 | Karışık çerez (trail mix) | 600
+167969 | Çikolatalı karışık çerez | 600
+167968 | Tropikal karışık çerez | 600
+167542 | Granola bar | 500
+167952 | Damla çikolatalı granola bar | 500
+169681 | Fıstık ezmeli granola bar | 500
+167543 | Bademli granola bar | 550
+169063 | Kahvaltı barı (yulaf, kuru üzüm) | 450
+173149 | Lifli yulaf barı (çikolatalı) | 500
+173006 | Pirinç-buğday tahıl barı | 450
+174650 | Sütlü tahıl barı | 450
+174803 | Meyveli bar | 500
+167536 | Kurutulmuş et (beef jerky) | 2500
+168850 | Füme et çubuğu | 1800
+167961 | Domuz derisi cipsi | 800 | +domuz

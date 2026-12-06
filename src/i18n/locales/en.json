@@ -1,0 +1,30 @@
+{
+  "common": {
+    "continue": "Continue",
+    "start": "Get started",
+    "back": "Back"
+  },
+  "welcome": {
+    "badge": "Welcome",
+    "tagline": "Every meal of your week, planned around your budget and goals",
+    "features": {
+      "plan": "A weekly plan that hits your calorie and protein targets every day",
+      "market": "A shopping list built from your plan, within budget",
+      "swap": "Swap any meal you don't like in one tap"
+    },
+    "openSource": "Open source · MIT licensed"
+  },
+  "tabs": {
+    "plan": "Plan",
+    "calories": "Calories",
+    "market": "Groceries",
+    "profile": "Profile"
+  },
+  "placeholder": {
+    "plan": "Your weekly meal plan will live here.",
+    "calories": "Your daily calorie and protein tracking will live here.",
+    "market": "Your shopping list will live here.",
+    "profile": "Your targets and settings will live here.",
+    "comingSoon": "Coming soon"
+  }
+}

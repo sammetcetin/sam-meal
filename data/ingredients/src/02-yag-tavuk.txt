@@ -1,0 +1,87 @@
+@aisle temel-gida
+171413 | Zeytinyağı, sızma | 520
+~171413 | Zeytinyağı, riviera | 450
+~171413 | Pirina yağı | 300
+172338 | Ayçiçek yağı | 110
+171029 | Mısırözü yağı | 140
+172336 | Kanola yağı | 150
+171411 | Soya yağı | 130
+171410 | Fıstık yağı | 450
+171016 | Susam yağı | 700
+330458 | Hindistan cevizi yağı | 700
+173573 | Avokado yağı | 1200
+171028 | Üzüm çekirdeği yağı | 500
+171030 | Ceviz yağı | 1500
+171031 | Badem yağı | 1500
+171427 | Fındık yağı | 900
+167702 | Keten tohumu yağı | 900
+171015 | Palm yağı | 200
+171013 | Pirinç kepeği yağı | 400
+171421 | Kakao yağı | 1500
+172337 | Hardal yağı | 600
+173577 | Balık yağı (morina karaciğeri) | 2500
+172343 | Balık yağı (somon) | 2000
+173587 | Margarin, kalıp | 250
+171431 | Margarin, kase | 280
+173589 | Margarin, light | 300
+173580 | Tereyağlı margarin karışımı | 400
+171401 | İç yağı / domuz yağı (lard) | 300 | +domuz
+171400 | Sığır iç yağı | 250
+173564 | Tavuk yağı | 300
+173572 | Kaz yağı | 900
+173584 | Bitkisel katı yağ (shortening) | 200
+171009 | Mayonez | 220
+173594 | Mayonez, light | 230
+167695 | Vegan mayonez (tofu bazlı) | 400
+171019 | İtalyan salata sosu | 300
+169055 | Sezar sos | 350
+173592 | Ranch sos | 350
+171402 | Thousand island sos | 300
+171043 | Ballı hardal sos | 350
+171414 | Fransız salata sosu | 300
+173562 | Rokforlu sos | 400
+171006 | Susamlı salata sosu | 350
+171417 | Zeytinyağı-sirke sosu (vinaigrette) | 300
+
+@aisle et-tavuk-balik
+2646170 | Tavuk göğsü, derisiz kemiksiz | 290
+2727569 | Tavuk göğsü, derili | 230
+2646171 | Tavuk but, derisiz kemiksiz (pirzola but) | 260
+2727567 | Tavuk but, derili | 170
+2727566 | Tavuk baget | 150
+2727568 | Tavuk kanat | 190
+172378 | Tavuk bütün but | 150
+171447 | Bütün tavuk | 140
+171052 | Tavuk eti, derisiz (karışık) | 260
+171116 | Tavuk kıyma | 260
+171060 | Tavuk ciğeri | 110
+171456 | Tavuk taşlık | 140
+171458 | Tavuk kalbi | 160
+171452 | Tavuk derisi | 60
+171057 | Tavuk sakatatı (karışık) | 120
+172402 | Tavuk eti, haşlamalık (yaşlı tavuk) | 160
+171507 | Cornish piliç | 300
+171098 | Hindi göğsü | 360
+171093 | Hindi göğsü, derili | 330
+171531 | Hindi but | 280
+171533 | Hindi but, derili | 260
+171134 | Hindi baget | 220
+171132 | Hindi kanat | 220
+172850 | Hindi kıyma (%7 yağ) | 360
+174493 | Hindi kıyma (%15 yağ) | 330
+172847 | Hindi kıyma, yağsız | 380
+171081 | Bütün hindi | 230
+171486 | Hindi ciğeri | 140
+172408 | Ördek eti, derili | 600
+172410 | Ördek eti, derisiz | 700
+174467 | Ördek ciğeri | 400
+174470 | Kaz eti, derili | 700
+172413 | Kaz eti, derisiz | 800
+172415 | Kaz ciğeri | 600
+172418 | Bıldırcın | 600
+172419 | Bıldırcın eti, derisiz | 700
+174472 | Sülün | 800
+172416 | Beç tavuğu | 600
+174475 | Güvercin | 700
+174481 | Devekuşu kıyma | 900
+172845 | Devekuşu bonfile | 1200

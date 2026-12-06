@@ -1,0 +1,116 @@
+@aisle firin
+325871 | Ekmek, beyaz (somun) | 60
+~325871 | Ekmek, francala | 60
+~172675 | Ekmek, köy ekmeği (ekşi mayalı) | 90
+172675 | Baget ekmek | 80
+174913 | İtalyan ekmeği (ciabatta) | 120
+335240 | Tam buğday ekmeği | 90
+168013 | Tahıllı ekmek | 110
+172684 | Çavdar ekmeği | 110
+174918 | Pumpernickel (siyah çavdar) | 200
+172678 | Yulaflı ekmek | 110
+171850 | Filizlenmiş buğday ekmeği | 200
+174917 | Protein ekmeği | 200
+174922 | Diyet ekmek (light) | 120
+174100 | Glutensiz ekmek | 350
+172673 | Yumurtalı ekmek (brioche benzeri) | 150
+172680 | Üzümlü ekmek | 150
+174915 | Pide (lavaş / pita) | 90
+174916 | Tam buğday pita | 110
+~174915 | Ramazan pidesi | 90
+~174915 | Bazlama | 100
+~171844 | Lavaş | 90
+~171844 | Yufka (taze) | 100
+171844 | Chapati / roti | 200
+171845 | Naan | 250
+174076 | Paratha | 300
+167945 | Focaccia | 200
+175037 | Tortilla, buğday | 200
+174081 | Tortilla, tam buğday | 230
+175036 | Tortilla, mısır | 250
+172800 | Taco kabuğu | 400
+167525 | Tostada | 400
+~174915 | Simit | 140
+174899 | Bagel | 200
+172793 | Sandviç ekmeği / sandviç ruloları | 120
+172796 | Hamburger ekmeği | 120
+174089 | Tam buğday hamburger ekmeği | 140
+175031 | Kaiser ekmek / sert sandviç ekmeği | 120
+172795 | Fransız rulo ekmek | 120
+~172793 | Poğaça (sade) | 200
+174987 | Kruvasan | 350
+~174987 | Açma | 220
+174929 | Grissini | 250
+174928 | Galeta unu (ekmek kırıntısı) | 120
+172751 | Kruton | 300
+~174981 | Peksimet | 150
+174981 | Galeta (rusk) | 150
+172739 | Çavdar gevrek (crispbread) | 300
+172740 | Matzo | 300
+174977 | Melba tost | 300
+~172740 | Pirinç patlağı (galeta) | 300
+172791 | Yufka / filo hamuru (baklavalık) | 160
+172790 | Milföy hamuru | 180
+172802 | Wonton / spring roll yaprağı | 300
+~172791 | Kadayıf (tel) | 200
+~172802 | Gyoza yaprağı | 350
+
+@aisle temel-gida
+175043 | Kuru maya | 400
+175042 | Yaş maya | 150
+172804 | Kabartma tozu | 300
+175040 | Karbonat | 100
+175041 | Krem tartar | 600
+~169698 | Puding nişastası | 100
+
+@aisle atistirmalik
+174950 | Tereyağlı bisküvi | 250
+171867 | Marie bisküvi (petibör) | 150
+168014 | Çay bisküvisi | 150
+174957 | Graham kraker | 300
+172716 | Damla çikolatalı kurabiye | 350
+172725 | Yulaflı kurabiye | 300
+174963 | Kuru üzümlü yulaflı kurabiye | 320
+172727 | Fıstık ezmeli kurabiye | 350
+174967 | Un kurabiyesi (shortbread) | 350
+174971 | Şekerli kurabiye | 300
+172718 | Kremalı çikolatalı bisküvi | 300
+172737 | Kremalı vanilyalı bisküvi | 280
+172736 | Gofret | 300
+174088 | Çikolata kaplı gofret | 350
+171866 | Çikolata kaplı çubuk bisküvi | 400
+172723 | Marshmallow'lu çikolatalı bisküvi | 350
+174974 | Vanilyalı bisküvi (wafer) | 280
+172821 | Kedi dili (ladyfinger) | 350
+174956 | Zencefilli kurabiye | 350
+172721 | İncirli bar bisküvi | 350
+171847 | Hindistan cevizli kurabiye (makaron) | 400
+172722 | Şans kurabiyesi | 500
+172713 | Brownie | 400
+172746 | Kraker (tuzlu, saltine) | 200
+174982 | Kraker (çubuk / çerezlik) | 250
+174975 | Peynirli kraker | 300
+171838 | Tahıllı kraker | 300
+172744 | Çavdar kraker | 300
+174098 | Balık kraker | 300
+172706 | Pandispanya (sünger kek) | 250
+172704 | Tereyağlı kek | 300
+174940 | Kek (sade, paket) | 250
+174945 | Vanilyalı kremalı kek | 350
+174934 | Çikolatalı yaş pasta | 500
+172711 | Cheesecake | 600
+172694 | Melek keki (angel food) | 350
+174939 | Meyveli kek | 350
+172700 | Tarçınlı kek (crumb) | 350
+174943 | Kremalı paket kek | 300
+174942 | Çikolatalı kremalı paket kek | 300
+175032 | Elmalı strudel | 400
+167534 | Ekler / profiterol | 500
+174986 | Profiterol hamuru (pişmiş) | 400
+175000 | Külah (dondurma) | 400
+
+@aisle dondurulmus
+175038 | Waffle (dondurulmuş) | 300
+172771 | Pankek (dondurulmuş) | 300
+172763 | French toast (dondurulmuş) | 300
+167939 | Sarımsaklı ekmek (dondurulmuş) | 250

@@ -1,0 +1,143 @@
+@aisle kuru-meyve-kuruyemis
+2515375 | Fındık içi, çiğ | 650
+170583 | Fındık içi, kavrulmuş | 700
+170582 | Fındık, beyaz (kabuksuz) | 750
+2346393 | Badem, çiğ | 800
+170568 | Badem, beyaz (soyulmuş) | 900
+170158 | Badem, kavrulmuş | 850
+2346394 | Ceviz içi | 700
+170186 | Siyah ceviz | 1200
+2515379 | Antep fıstığı, çiğ | 1500
+170185 | Antep fıstığı, kavrulmuş | 1500
+169426 | Antep fıstığı, tuzlu | 1400
+~2515379 | Boz iç fıstık (Antep, tatlılık) | 2000
+2515374 | Kaju, çiğ | 900
+170571 | Kaju, kavrulmuş | 950
+2346392 | Çam fıstığı | 4500
+2346395 | Pekan cevizi | 1200
+2515378 | Makademya | 1500
+2515373 | Brezilya cevizi | 1200
+2515376 | Yer fıstığı, çiğ | 250
+173806 | Yer fıstığı, kavrulmuş | 300
+174262 | Yer fıstığı, tuzlu | 300
+168599 | Karışık kuruyemiş | 600
+169428 | Karışık kuruyemiş (fıstıksız) | 750
+170575 | Kestane | 250
+170190 | Kestane, kavrulmuş | 350
+170167 | Kuru kestane | 500
+170169 | Hindistan cevizi, taze | 200
+170170 | Hindistan cevizi, rende (şekersiz) | 400
+170578 | Hindistan cevizi, rende (şekerli) | 400
+2515380 | Kabak çekirdeği içi | 800
+170557 | Kabak çekirdeği içi, kavrulmuş | 850
+168601 | Kabak çekirdeği, tuzlu (kabuklu) | 350
+2515381 | Ayçekirdeği içi | 300
+325524 | Ayçekirdeği, kavrulmuş tuzlu | 200
+170150 | Susam | 250
+170151 | Susam, kavrulmuş | 280
+~170150 | Siyah susam (çörek otu) | 400
+170554 | Chia tohumu | 500
+169414 | Keten tohumu | 150
+2262075 | Keten tohumu, öğütülmüş | 200
+170148 | Kenevir tohumu (kabuksuz) | 1500
+169407 | Karpuz çekirdeği içi | 500
+168591 | Lotus tohumu | 1200
+170584 | Ginkgo cevizi | 1500
+
+@aisle kahvaltilik
+2262072 | Fıstık ezmesi | 300
+174265 | Fıstık ezmesi, parçacıklı | 320
+172470 | Fıstık ezmesi, tuzsuz | 350
+172458 | Fıstık ezmesi, light | 350
+2262074 | Badem ezmesi | 1200
+170163 | Kaju ezmesi | 1200
+170155 | Ayçekirdeği ezmesi | 500
+~2262074 | Fındık ezmesi (sade) | 900
+170189 | Tahin | 300
+~170189 | Bozkır tahini (kepekli) | 350
+~170189 | Siyah tahin | 600
+170160 | Badem ezmesi (marzipan hamuru) | 900
+
+@aisle bakliyat
+172420 | Yeşil mercimek | 110
+174284 | Kırmızı mercimek | 100
+2644283 | Mercimek (karışık) | 100
+~172420 | Siyah mercimek (beluga) | 250
+~172420 | Sarı mercimek | 120
+2644282 | Nohut | 110
+~2644282 | Nohut, iri | 140
+175202 | Kuru fasulye (beyaz) | 140
+173749 | Kuru fasulye, dermason | 160
+~173749 | Kuru fasulye, Şeker fasulye | 220
+2644281 | Kanellini fasulye | 200
+173745 | Kuru fasulye, horoz (navy) | 150
+175189 | Barbunya (kuru) | 150
+~173793 | Kırmızı fasulye (barbunya, kuru) | 150
+173734 | Siyah fasulye | 200
+173748 | Pembe fasulye | 180
+173751 | Sarı fasulye | 200
+2644284 | Börülce (kuru) | 120
+174252 | Lima fasulyesi (kuru, iri) | 200
+175205 | Kuru bakla | 120
+174256 | Maş fasulyesi | 200
+174259 | Siyah maş (urad) | 250
+173727 | Adzuki fasulyesi | 300
+172428 | Bezelye (kuru, kırık) | 150
+172436 | Güvercin bezelyesi (toor dal) | 250
+172423 | Acı bakla (termiye) | 200
+174270 | Soya fasulyesi (kuru) | 150
+172441 | Kavrulmuş soya | 300
+~173806 | Leblebi | 250
+~173806 | Leblebi, sarı | 250
+174288 | Nohut unu | 150
+174273 | Soya unu | 200
+174275 | Soya unu, yağsız | 200
+174267 | Fıstık unu (yağsız) | 400
+173755 | Keçiboynuzu unu | 250
+
+@aisle konserve
+2644288 | Haşlanmış nohut (konserve) | 140
+2644285 | Haşlanmış siyah fasulye (konserve) | 160
+2644287 | Haşlanmış kanellini (konserve) | 170
+2644294 | Haşlanmış beyaz fasulye (konserve) | 150
+174285 | Haşlanmış barbunya / kırmızı fasulye (konserve) | 150
+2644292 | Haşlanmış pinto fasulye (konserve) | 160
+2644293 | Haşlanmış börülce (konserve) | 150
+173754 | Bakla konservesi | 180
+174254 | Lima fasulyesi konservesi | 180
+175182 | Fırın fasulye (baked beans) | 150
+172438 | Ezilmiş fasulye (refried beans) | 250
+175207 | Fasulyeli chili konservesi | 250
+175257 | Haşlanmış kırmızı mercimek | 140
+175254 | Haşlanmış yeşil mercimek | 140
+
+@aisle saglikli-yasam
+172475 | Tofu, sert | 400
+174290 | Tofu, ekstra sert | 450
+172449 | Tofu, yumuşak (ipeksi) | 400
+172451 | Tofu, kızarmış | 500
+174272 | Tempeh | 600
+172442 | Miso | 600
+172443 | Natto | 900
+174276 | Soya protein izolatı | 1000
+174268 | Soya kıyması (TVP) | 300
+169884 | Soya şehriyesi | 400
+174258 | Cam şehriye (maş fasulyesi) | 400
+1750337 | Soya sütü, şekersiz | 110
+2257044 | Soya sütü, şekerli | 110
+174295 | Soya sütü, kakaolu | 120
+167722 | Soya yoğurdu | 250
+174287 | Vegan burger köftesi | 600
+169067 | Vegan köfte | 600
+169886 | Vegan tavuk (bitkisel protein) | 650
+174269 | Vegan sosis | 600
+172439 | Vegan bacon | 700
+172455 | Falafel (hazır) | 300
+321358 | Humus (hazır) | 300
+172454 | Humus (ev yapımı) | 150
+168106 | Papad | 500
+
+@aisle baharat-sos
+174277 | Soya sosu | 250
+172473 | Soya sosu, az tuzlu | 280
+174278 | Tamari (glutensiz soya sosu) | 450

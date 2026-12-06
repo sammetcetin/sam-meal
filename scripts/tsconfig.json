@@ -1,0 +1,12 @@
+{
+  // Veri betikleri Node ile doğrudan çalışır (node scripts/x.ts): yalnız silinebilir TS sözdizimi.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "lib": ["ESNext"],
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true
+  },
+  "include": ["./**/*.ts"],
+  "exclude": []
+}

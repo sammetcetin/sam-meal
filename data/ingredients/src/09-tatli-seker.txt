@@ -1,0 +1,127 @@
+@aisle temel-gida
+334247 | Toz şeker | 45
+~334247 | Küp şeker | 55
+168833 | Esmer şeker | 90
+170674 | Ham şeker (turbinado) | 120
+169656 | Pudra şekeri | 80
+169658 | Akçaağaç şekeri | 1000
+170679 | Stevia | 1500
+169072 | Sakarin / tatlandırıcı | 1500
+169896 | Fruktoz | 300
+~170673 | Eritritol | 600
+169045 | Guar / keçiboynuzu sakızı | 1500
+169599 | Jelatin (toz, şekersiz) | 1200
+~169599 | Yaprak jelatin | 1500
+168821 | Pektin | 1500
+
+@aisle kahvaltilik
+169640 | Bal | 450
+~169640 | Çiçek balı | 450
+~169640 | Çam balı | 600
+~169640 | Kestane balı | 700
+~169640 | Petek bal | 650
+168820 | Pekmez (üzüm / dut) | 200
+~168820 | Keçiboynuzu pekmezi | 250
+~168820 | Harnup / hurma pekmezi | 300
+~168820 | Nar ekşisi | 250
+169641 | Reçel (karışık) | 200
+170645 | Kayısı reçeli | 200
+~169641 | Çilek reçeli | 200
+~169641 | Vişne reçeli | 220
+~169641 | Gül reçeli | 250
+~169641 | İncir reçeli | 220
+~169641 | Ayva reçeli | 200
+169058 | Şekersiz reçel | 300
+168819 | Portakal marmelatı | 220
+169642 | Jöle | 200
+168816 | Elma ezmesi (apple butter) | 250
+168000 | Fındık kremalı kakaolu krema | 350
+~168000 | Kakaolu fındık ezmesi (ev tipi) | 400
+167996 | Tahin helvası | 220
+~167996 | Fıstıklı tahin helvası | 300
+170276 | Akçaağaç şurubu | 800
+169661 | Akçaağaç aromalı şurup | 300
+170277 | Agave şurubu | 600
+169578 | Pankek şurubu | 250
+167743 | Şeker kamışı şurubu | 300
+168837 | Glikoz şurubu (mısır) | 150
+168835 | Çikolata sosu | 350
+168841 | Karamel sosu | 350
+168758 | Çilek sosu | 300
+169664 | Marshmallow kreması | 400
+167953 | Meyve şurubu | 200
+168088 | Nar şurubu (grenadin) | 250
+
+@aisle atistirmalik
+170271 | Bitter çikolata (%45-59) | 600
+170272 | Bitter çikolata (%60-69) | 700
+170273 | Bitter çikolata (%70-85) | 800
+167587 | Sütlü çikolata | 550
+168754 | Bademli sütlü çikolata | 650
+~168754 | Fındıklı sütlü çikolata | 600
+168755 | Pirinç patlaklı çikolata | 550
+167571 | Beyaz çikolata | 600
+167976 | Damla çikolata (yarı tatlı) | 600
+167568 | Pişirmelik çikolata (şekersiz) | 900
+167973 | Keçiboynuzu çikolatası (şekersiz) | 800
+169593 | Kakao (şekersiz) | 600
+169594 | Kakao, alkalize (koyu) | 650
+170657 | Kahvaltılık kakao tozu | 500
+167974 | Karamela | 400
+167990 | Akide / sert şeker | 300
+167989 | Jelibon | 300
+167991 | Jelly bean | 350
+167995 | Marshmallow | 400
+~167989 | Lokum | 300
+~167989 | Fıstıklı lokum | 500
+~169588 | Pestil | 500
+~169585 | Cevizli sucuk (köme) | 500
+169586 | Fıstık ezmeli kırma (brittle) | 400
+169588 | Susamlı gevrek (pasteli) | 350
+169060 | Bademli nuga | 600
+170656 | Badem şekeri | 600
+169580 | Trüf çikolata | 1000
+169671 | Tofi | 500
+168001 | Çikolata kaplı yer fıstığı | 450
+169576 | Çikolata kaplı kuru üzüm | 450
+169634 | Çikolata kaplı kahve çekirdeği | 900
+168771 | Sakız | 400
+169882 | Şekersiz sakız | 500
+167540 | Meyve pestili (fruit leather) | 500
+170279 | Meyveli jel şeker (fruit snack) | 400
+
+@aisle sut-kahvaltilik
+167575 | Dondurma, vanilyalı | 250
+168809 | Dondurma, çikolatalı | 250
+168810 | Dondurma, çilekli | 250
+167572 | Dondurma, light vanilyalı | 280
+~167575 | Maraş dondurması (sade) | 400
+167577 | Şerbet dondurma (portakal) | 250
+168105 | Dondurulmuş yoğurt | 300
+168813 | Buzlu meyve (su bazlı) | 200
+169632 | Meyve suyu bar | 250
+168778 | Çikolatalı puding (hazır) | 160
+169608 | Vanilyalı puding (hazır) | 160
+168782 | Sütlaç (hazır) | 180
+169614 | Tapyoka puding (hazır) | 200
+
+@aisle temel-gida
+169603 | Puding tozu, çikolatalı | 250
+169609 | Puding tozu, vanilyalı | 250
+168784 | Hazır puding tozu, vanilyalı (instant) | 280
+168779 | Hazır puding tozu, çikolatalı (instant) | 280
+168831 | Puding tozu, limonlu | 250
+168826 | Puding tozu, hindistan cevizli | 260
+169650 | Puding tozu, muzlu | 250
+168783 | Sütlaç karışımı (toz) | 220
+169602 | Krem karamel karışımı | 300
+168772 | Muhallebi / krema karışımı | 250
+168775 | Jöle tozu (aromalı) | 300
+169625 | Pasta kreması, çikolatalı (toz) | 350
+168802 | Pasta kreması, vanilyalı (toz) | 350
+169620 | Hazır pasta kreması (vanilya) | 350
+168795 | Hazır pasta kreması (çikolata) | 350
+169619 | Krem peynirli pasta kreması | 400
+168822 | Elmalı turta dolgusu (konserve) | 250
+168824 | Vişneli turta dolgusu | 300
+167738 | Yaban mersinli turta dolgusu | 350

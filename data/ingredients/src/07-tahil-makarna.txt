@@ -1,0 +1,138 @@
+@aisle temel-gida
+168879 | Pirinç, baldo | 110
+~168879 | Pirinç, osmancık | 90
+~2512381 | Pirinç, basmati | 180
+~2512381 | Pirinç, yasemin (jasmine) | 180
+2512381 | Pirinç, uzun taneli | 110
+~168931 | Pirinç, risotto (arborio) | 250
+168931 | Pirinç, suşi (kısa taneli) | 250
+2512380 | Esmer pirinç | 150
+2710825 | Siyah pirinç | 350
+2710838 | Kırmızı pirinç | 350
+169711 | Yapışkan pirinç (pişmiş) | 300
+2710821 | Yabani pirinç | 700
+169709 | Hazır pirinç (instant) | 200
+168880 | Pilav, pişmiş (beyaz pirinç) | 0
+169708 | Pirinç, parboiled (pişmiş) | 0
+170688 | Bulgur, pilavlık | 60
+~170688 | Bulgur, köftelik (ince) | 55
+~170688 | Bulgur, esmer | 70
+170287 | Bulgur, pişmiş | 0
+~170688 | Firik (yeşil buğday) | 150
+169699 | Kuskus | 120
+169700 | Kuskus, pişmiş | 0
+168874 | Kinoa | 350
+168917 | Kinoa, pişmiş | 0
+2346396 | Yulaf ezmesi | 110
+2346397 | Yulaf, iri kesim (steel-cut) | 200
+173904 | Yulaf ezmesi, ince (hızlı) | 110
+173905 | Yulaf lapası (suyla pişmiş) | 0
+168872 | Yulaf kepeği | 150
+169722 | Buğday kepeği | 80
+168892 | Buğday rüşeymi | 250
+169721 | Buğday (aşurelik / durum) | 60
+~169720 | Dövme buğday (yarma) | 70
+169725 | Filizlenmiş buğday | 300
+170284 | Arpa (inci arpa) | 70
+170283 | Arpa, kabuklu | 60
+170285 | Arpa, pişmiş | 0
+170286 | Karabuğday | 250
+170685 | Karabuğday, kavrulmuş (kasha) | 300
+169745 | Siyez / kılçıksız buğday (spelt) | 150
+2710827 | Siyez (einkorn) | 180
+2710828 | Farro | 250
+2710830 | Khorasan buğdayı (kamut) | 300
+170682 | Amarant | 400
+169702 | Darı | 120
+169747 | Teff | 600
+169716 | Sorgum | 200
+169718 | Tritikale | 100
+168884 | Çavdar | 100
+2710829 | Fonio | 600
+170288 | Mısır tanesi (kuru) | 50
+~170288 | Patlamış mısırlık mısır | 80
+169717 | Tapyoka incisi | 300
+789890 | Un, beyaz (çok amaçlı) | 35
+790018 | Un, beyaz, ağartılmamış | 40
+168896 | Ekmeklik un | 40
+2003586 | Un, 00 (pizza/makarna) | 80
+1104913 | Pasta-börek unu | 45
+169723 | Kek unu | 60
+168895 | Kabartma tozlu un | 50
+790085 | Tam buğday unu | 50
+168944 | Tam buğday unu, yumuşak | 50
+2003587 | Siyez unu (tam tahıl) | 150
+2512375 | Çavdar unu | 80
+168885 | Çavdar unu, koyu | 80
+2512376 | Arpa unu | 90
+2261421 | Yulaf unu | 120
+2512374 | Karabuğday unu | 250
+2512372 | Kinoa unu | 600
+2512371 | Amarant unu | 500
+2512373 | Sorgum unu | 250
+172023 | Darı unu | 200
+790214 | Pirinç unu | 80
+1104812 | Esmer pirinç unu | 150
+1104867 | Yapışkan pirinç unu (mochi) | 250
+170290 | Mısır unu | 50
+2710835 | Masa harina (nikstamalize mısır unu) | 250
+168867 | Mısır irmiği (polenta) | 70
+169697 | Mısır irmiği, tam tahıl | 80
+2003588 | İrmik (kaba) | 50
+2003589 | İrmik (ince) | 50
+169698 | Mısır nişastası | 80
+170684 | Ararot unu | 500
+2261420 | Badem unu | 900
+2515382 | Hindistan cevizi unu | 500
+2515377 | Kestane unu | 600
+168147 | Buğday glüteni (seitan unu) | 500
+169701 | Hominy (haşlanmış mısır, konserve) | 200
+
+@aisle makarna
+169736 | Makarna (spagetti, penne, burgu...) | 45
+~169736 | Spagetti | 45
+~169736 | Penne | 45
+~169736 | Burgu makarna | 45
+~169736 | Fiyonk (farfalle) | 50
+~169736 | Linguine | 55
+~169736 | Fettuccine | 55
+~169736 | Lazanya yaprağı | 80
+~169736 | Arpa şehriye | 45
+~169736 | Tel şehriye | 45
+~169736 | Kuskus makarnası (Türk usulü) | 55
+~169736 | Orzo | 60
+~169736 | Kannelloni / manikotti | 90
+~169736 | Rigatoni | 55
+169737 | Makarna, haşlanmış | 0
+168916 | Tam buğday makarna | 70
+168937 | Protein makarna | 120
+168911 | Ispanaklı spagetti | 80
+168903 | Sebzeli makarna (renkli) | 70
+169727 | Taze makarna | 250
+169729 | Taze makarna, ıspanaklı | 270
+168899 | Glutensiz makarna (mısır) | 150
+~173265 | Glutensiz makarna (mısır-pirinç) | 150
+~169731 | Erişte | 120
+169731 | Yumurtalı noodle | 120
+169734 | Ispanaklı yumurtalı noodle (pişmiş) | 0
+168906 | Soba (karabuğday noodle) | 400
+168908 | Somen (ince buğday noodle) | 300
+~168908 | Udon | 250
+~169731 | Ramen noodle (kuru) | 200
+168905 | Chow mein noodle | 250
+169742 | Pirinç noodle | 200
+~169742 | Pirinç kağıdı | 400
+168914 | Pirinç noodle, haşlanmış | 0
+~169736 | Mantı (kuru, çiğ hamur) | 180
+~169736 | Yufka hamuru (kuru) | 80
+
+@aisle kahvaltilik
+171646 | Granola | 300
+~171646 | Müsli | 250
+173912 | Patlamış pirinç | 300
+173913 | Patlamış buğday | 300
+167724 | Patlamış darı | 400
+~169077 | Mısır gevreği | 200
+169077 | Meyveli-kuruyemişli gevrek | 300
+173896 | Buğday rüşeymi, kavrulmuş | 300
+173916 | İrmik (kahvaltılık, farina) | 80

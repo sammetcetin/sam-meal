@@ -1,0 +1,30 @@
+{
+  "common": {
+    "continue": "Devam et",
+    "start": "Başla",
+    "back": "Geri"
+  },
+  "welcome": {
+    "badge": "Hoş geldin",
+    "tagline": "Haftanın tüm öğünleri, bütçene ve hedefine göre hazır",
+    "features": {
+      "plan": "Kalori ve protein hedefini her gün tutturan haftalık plan",
+      "market": "Plandan otomatik çıkan, bütçeye uyan market listesi",
+      "swap": "Beğenmediğin yemeği tek dokunuşla değiştir"
+    },
+    "openSource": "Açık kaynak · MIT lisanslı"
+  },
+  "tabs": {
+    "plan": "Plan",
+    "calories": "Kalori",
+    "market": "Market",
+    "profile": "Profil"
+  },
+  "placeholder": {
+    "plan": "Haftalık yemek planın burada olacak.",
+    "calories": "Günlük kalori ve protein takibin burada olacak.",
+    "market": "Alışveriş listen burada olacak.",
+    "profile": "Hedeflerin ve ayarların burada olacak.",
+    "comingSoon": "Yakında"
+  }
+}
