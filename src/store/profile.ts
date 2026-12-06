@@ -15,11 +15,14 @@ type ProfileState = {
   draft: ProfileDraft;
   /** Onboarding sonunda hedefler onaylandı mı? true ise uygulama doğrudan plana açılır. */
   onboarded: boolean;
+  /** Haftalık planın tohumu: aynı tohum aynı planı verir; "Planı yenile" artırır. */
+  planSeed: number;
   setGoal: (goal: Goal) => void;
   setSex: (sex: Sex) => void;
   setBody: (body: Partial<Pick<Profile, 'ageYears' | 'heightCm' | 'weightKg'>>) => void;
   setActivity: (activity: ActivityLevel) => void;
   finishOnboarding: () => void;
+  regeneratePlan: () => void;
   reset: () => void;
 };
 
@@ -28,18 +31,20 @@ export const useProfileStore = create<ProfileState>()(
     (set) => ({
       draft: {},
       onboarded: false,
+      planSeed: 1,
       setGoal: (goal) => set((s) => ({ draft: { ...s.draft, goal } })),
       setSex: (sex) => set((s) => ({ draft: { ...s.draft, sex } })),
       setBody: (body) => set((s) => ({ draft: { ...s.draft, ...body } })),
       setActivity: (activity) => set((s) => ({ draft: { ...s.draft, activity } })),
       finishOnboarding: () => set({ onboarded: true }),
-      reset: () => set({ draft: {}, onboarded: false }),
+      regeneratePlan: () => set((s) => ({ planSeed: s.planSeed + 1 })),
+      reset: () => set({ draft: {}, onboarded: false, planSeed: 1 }),
     }),
     {
       name: 'profile',
       version: 1,
       storage: createJSONStorage(() => Storage),
-      partialize: (s) => ({ draft: s.draft, onboarded: s.onboarded }),
+      partialize: (s) => ({ draft: s.draft, onboarded: s.onboarded, planSeed: s.planSeed }),
     },
   ),
 );

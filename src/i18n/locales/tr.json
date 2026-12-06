@@ -133,5 +133,27 @@
     "body": "Beden",
     "bodyValue": "{{age}} yaş · {{height}} cm · {{weight}} kg",
     "empty": "Henüz hedeflerini hesaplamadın."
+  },
+  "plan": {
+    "title": "Bu haftan",
+    "target": "Günlük hedef: {{kcal}} kcal · {{protein}} g protein",
+    "day": "{{n}}. gün",
+    "meals": {
+      "kahvalti": "Kahvaltı",
+      "ogle": "Öğle",
+      "aksam": "Akşam",
+      "ara": "Ara öğün"
+    },
+    "servings": "{{value}} porsiyon",
+    "dayTotal": "Gün toplamı",
+    "proteinLow": "Protein hedefin altında",
+    "kcalOff": "Kalori hedef aralığının dışında",
+    "regenerate": "Planı yenile",
+    "noProfile": "Planını hazırlamak için önce günlük hedeflerini hesaplayalım.",
+    "start": "Hedeflerimi hesapla",
+    "relaxed": "Seçimlerine uyan tarif az olduğu için bazı yemekler haftada {{n}} kez tekrar ediyor.",
+    "error": "Plan oluşturulamadı. Seçimlerine uyan tarif bulunamadı.",
+    "minutes": "{{value}} dk",
+    "proteinG": "{{value}} g protein"
   }
 }

@@ -133,5 +133,27 @@
     "body": "Body",
     "bodyValue": "{{age}} yrs · {{height}} cm · {{weight}} kg",
     "empty": "You haven't calculated your targets yet."
+  },
+  "plan": {
+    "title": "Your week",
+    "target": "Daily target: {{kcal}} kcal · {{protein}} g protein",
+    "day": "Day {{n}}",
+    "meals": {
+      "kahvalti": "Breakfast",
+      "ogle": "Lunch",
+      "aksam": "Dinner",
+      "ara": "Snack"
+    },
+    "servings": "{{value}} servings",
+    "dayTotal": "Day total",
+    "proteinLow": "Below your protein target",
+    "kcalOff": "Outside your calorie range",
+    "regenerate": "New plan",
+    "noProfile": "Let's calculate your daily targets first so we can build your plan.",
+    "start": "Calculate my targets",
+    "relaxed": "Few recipes match your choices, so some meals repeat up to {{n}} times this week.",
+    "error": "Couldn't build a plan. No recipes match your choices.",
+    "minutes": "{{value}} min",
+    "proteinG": "{{value}} g protein"
   }
 }
