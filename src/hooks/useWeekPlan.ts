@@ -21,12 +21,18 @@ function buildPlan(targets: CalorieTargets, prefs: Preferences, seed: number): W
 }
 
 /** Kayıtlı profil ve tercihlerden hedefler ve haftalık plan. Plan ve market sekmeleri aynı planı görür. */
-export function useWeekPlan(): { targets: CalorieTargets | null; plan: WeekPlan | null; planSeed: number } {
+export function useWeekPlan(): {
+  targets: CalorieTargets | null;
+  plan: WeekPlan | null;
+  planSeed: number;
+  planStart: string;
+} {
   const draft = useProfileStore((s) => s.draft);
   const planSeed = useProfileStore((s) => s.planSeed);
   const prefs = useProfileStore((s) => s.prefs);
+  const planStart = useProfileStore((s) => s.planStart);
   const profile = completeProfile(draft);
   const targets = profile ? calculateTargets(profile) : null;
   const plan = targets ? buildPlan(targets, prefs, planSeed) : null;
-  return { targets, plan, planSeed };
+  return { targets, plan, planSeed, planStart };
 }

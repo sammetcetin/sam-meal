@@ -314,5 +314,26 @@
     "noProfile": "Your shopping list comes from your weekly plan. Let's calculate your daily targets first.",
     "error": "There's no list because the plan couldn't be built.",
     "checkItem": "Mark {{name}} as picked up"
+  },
+  "calories": {
+    "title": "Today",
+    "planDay": "Day {{n}} of your plan",
+    "kcal": "kcal",
+    "protein": "g protein",
+    "kcalOf": "{{eaten}} / {{target}} kcal",
+    "proteinOf": "{{eaten}} / {{target}} g",
+    "remaining": "{{value}} kcal left",
+    "over": "{{value}} kcal over your target",
+    "done": "Today's target reached",
+    "streak": "{{count}}-day streak",
+    "streakStart": "Mark a meal today to start a streak.",
+    "streakKeep": "Mark a meal today to keep your streak.",
+    "ate": "Eaten",
+    "markAte": "Mark {{meal}} as eaten",
+    "note": "Eaten amounts are counted from the portions in your plan.",
+    "noProfile": "Let's calculate your targets first to start tracking.",
+    "error": "There's nothing to track because the plan couldn't be built.",
+    "ringKcal": "Calories eaten",
+    "ringProtein": "Protein eaten"
   }
 }

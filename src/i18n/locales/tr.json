@@ -314,5 +314,26 @@
     "noProfile": "Market listen, haftalık planından çıkar. Önce günlük hedeflerini hesaplayalım.",
     "error": "Plan oluşturulamadığı için liste de yok.",
     "checkItem": "{{name}}, alındı olarak işaretle"
+  },
+  "calories": {
+    "title": "Bugün",
+    "planDay": "Planın {{n}}. günü",
+    "kcal": "kcal",
+    "protein": "g protein",
+    "kcalOf": "{{eaten}} / {{target}} kcal",
+    "proteinOf": "{{eaten}} / {{target}} g",
+    "remaining": "Kalan {{value}} kcal",
+    "over": "Hedefin {{value}} kcal üstünde",
+    "done": "Bugünün hedefi tamam",
+    "streak": "{{count}} günlük seri",
+    "streakStart": "Bugün bir öğünü işaretle, seri başlasın.",
+    "streakKeep": "Bugün de bir öğün işaretlersen seri sürer.",
+    "ate": "Yedim",
+    "markAte": "{{meal}}: yedim olarak işaretle",
+    "note": "Yenenler, plandaki porsiyonlar üzerinden sayılır.",
+    "noProfile": "Günlük takip için önce hedeflerini hesaplayalım.",
+    "error": "Plan oluşturulamadığı için takip edilecek öğün yok.",
+    "ringKcal": "Yenen kalori",
+    "ringProtein": "Yenen protein"
   }
 }

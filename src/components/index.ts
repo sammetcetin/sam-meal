@@ -6,3 +6,4 @@ export { Screen } from './Screen';
 export { Stepper } from './Stepper';
 export { NumberField } from './NumberField';
 export { ONBOARDING_STEPS, OnboardingHeader } from './OnboardingHeader';
+export { ProgressRing } from './ProgressRing';

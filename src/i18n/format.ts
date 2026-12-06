@@ -20,3 +20,9 @@ export function formatGrams(g: number): string {
 export function formatUpper(text: string): string {
   return text.toLocaleUpperCase(i18n.language === 'en' ? 'en-US' : 'tr-TR');
 }
+
+/** "6 Aralık Cumartesi" / "Saturday, December 6". */
+export function formatDayDate(date: Date): string {
+  const locale = i18n.language === 'en' ? 'en-US' : 'tr-TR';
+  return date.toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' });
+}

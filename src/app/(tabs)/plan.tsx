@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { AlertTriangle, ChevronRight, RefreshCw } from 'lucide-react-native';
 import { Button, Screen } from '@/components';
 import type { DayPlan } from '@/core/planner';
+import { dateKey, planDayIndex } from '@/core/tracking';
 import { localName, recipeById } from '@/data/catalog';
 import { REQUESTED_REPEAT_LIMIT, useWeekPlan } from '@/hooks/useWeekPlan';
 import { formatNumber as n, formatUpper } from '@/i18n/format';
@@ -15,9 +16,10 @@ import { colors, font, radius, spacing } from '@/theme';
 export default function PlanScreen() {
   const router = useRouter();
   const { t, i18n } = useTranslation();
-  const { targets, plan } = useWeekPlan();
+  const { targets, plan, planStart } = useWeekPlan();
   const regeneratePlan = useProfileStore((s) => s.regeneratePlan);
-  const [dayIndex, setDayIndex] = useState(0);
+  // Açılışta bugünün plan günü seçili gelir.
+  const [dayIndex, setDayIndex] = useState(() => planDayIndex(planStart, dateKey(new Date())));
 
   if (!targets) {
     return (
