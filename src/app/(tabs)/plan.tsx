@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { AlertTriangle, RefreshCw } from 'lucide-react-native';
+import { AlertTriangle, ChevronRight, RefreshCw } from 'lucide-react-native';
 import { Button, Screen } from '@/components';
 import { calculateTargets, type CalorieTargets } from '@/core/calories';
 import { generateWeekPlan, type DayPlan, type WeekPlan } from '@/core/planner';
@@ -98,7 +98,17 @@ export default function PlanScreen() {
                 const recipe = recipeById.get(dish.recipeId);
                 if (!recipe) return null;
                 return (
-                  <View key={dish.recipeId} style={styles.dish}>
+                  <Pressable
+                    key={dish.recipeId}
+                    accessibilityRole="button"
+                    onPress={() =>
+                      router.push({
+                        pathname: '/tarif/[id]',
+                        params: { id: dish.recipeId, porsiyon: String(dish.servings) },
+                      })
+                    }
+                    style={({ pressed }) => [styles.dish, pressed && styles.pressed]}
+                  >
                     <View style={styles.dishText}>
                       <Text style={styles.dishName}>{nameOf(recipe)}</Text>
                       <Text style={font.caption}>
@@ -111,7 +121,8 @@ export default function PlanScreen() {
                       <Text style={styles.dishKcal}>{n(dish.kcal)} kcal</Text>
                       <Text style={font.caption}>{t('plan.proteinG', { value: n(dish.protein, 0) })}</Text>
                     </View>
-                  </View>
+                    <ChevronRight size={18} color={colors.textMuted} />
+                  </Pressable>
                 );
               })}
             </View>
@@ -194,6 +205,7 @@ const styles = StyleSheet.create({
   },
   mealTitle: { ...font.caption, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 1 },
   dish: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  pressed: { opacity: 0.6 },
   dishText: { flex: 1, gap: 2 },
   dishName: { ...font.bodyStrong },
   dishNums: { alignItems: 'flex-end', gap: 2 },

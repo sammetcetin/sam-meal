@@ -155,5 +155,95 @@
     "error": "Plan oluşturulamadı. Seçimlerine uyan tarif bulunamadı.",
     "minutes": "{{value}} dk",
     "proteinG": "{{value}} g protein"
+  },
+  "recipe": {
+    "back": "Geri",
+    "notFound": "Tarif bulunamadı.",
+    "time": "{{prep}} dk hazırlık · {{cook}} dk pişirme",
+    "perServing": "Porsiyon başına",
+    "yourPortion": "Senin porsiyonun: {{value}}",
+    "yourPortionDetail": "{{kcal}} kcal · {{protein}} g protein",
+    "ingredients": "Malzemeler",
+    "steps": "Yapılışı",
+    "allergens": "Alerjenler",
+    "diets": "Uygun diyetler",
+    "equipment": "Gerekenler",
+    "noEquipment": "Pişirme gerekmez",
+    "none": "Yok",
+    "cost": "Tahmini maliyet: porsiyon başına {{value}} TL",
+    "macros": {
+      "kcal": "kcal",
+      "protein": "Protein",
+      "fat": "Yağ",
+      "carbs": "Karb."
+    },
+    "cookServings": "Pişirilecek porsiyon"
+  },
+  "labels": {
+    "cuisine": {
+      "turk": "Türk",
+      "balkan": "Balkan",
+      "kafkas": "Kafkas",
+      "yunan": "Yunan",
+      "italyan": "İtalyan",
+      "ispanyol": "İspanyol",
+      "fransiz": "Fransız",
+      "orta-avrupa": "Orta Avrupa",
+      "ortadogu": "Orta Doğu",
+      "iran": "İran",
+      "kuzey-afrika": "Kuzey Afrika",
+      "hint": "Hint",
+      "cin": "Çin",
+      "japon": "Japon",
+      "kore": "Kore",
+      "tay": "Tay",
+      "vietnam": "Vietnam",
+      "meksika": "Meksika",
+      "latin-amerika": "Latin Amerika",
+      "amerikan": "Amerikan"
+    },
+    "kind": {
+      "kahvaltilik": "Kahvaltılık",
+      "corba": "Çorba",
+      "ana-yemek": "Ana yemek",
+      "tek-kap": "Tek kap",
+      "yan-yemek": "Yan yemek",
+      "salata": "Salata",
+      "meze": "Meze",
+      "tatli": "Tatlı",
+      "atistirmalik": "Atıştırmalık",
+      "icecek": "İçecek"
+    },
+    "allergen": {
+      "sut": "Süt",
+      "yumurta": "Yumurta",
+      "gluten": "Gluten",
+      "yer-fistigi": "Yer fıstığı",
+      "kuruyemis": "Kuruyemiş",
+      "soya": "Soya",
+      "balik": "Balık",
+      "kabuklu-deniz": "Kabuklu deniz ürünü",
+      "susam": "Susam",
+      "kereviz": "Kereviz",
+      "hardal": "Hardal",
+      "misir": "Mısır"
+    },
+    "diet": {
+      "vegan": "Vegan",
+      "vejetaryen": "Vejetaryen",
+      "pesketaryen": "Pesketaryen",
+      "helal": "Helal"
+    },
+    "equipment": {
+      "ocak": "Ocak",
+      "firin": "Fırın",
+      "mikrodalga": "Mikrodalga",
+      "airfryer": "Airfryer",
+      "blender": "Blender",
+      "mutfak-robotu": "Mutfak robotu",
+      "duduklu": "Düdüklü tencere",
+      "tost-makinesi": "Tost makinesi",
+      "izgara": "Izgara"
+    }
   }
 }

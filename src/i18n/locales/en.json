@@ -155,5 +155,95 @@
     "error": "Couldn't build a plan. No recipes match your choices.",
     "minutes": "{{value}} min",
     "proteinG": "{{value}} g protein"
+  },
+  "recipe": {
+    "back": "Back",
+    "notFound": "Recipe not found.",
+    "time": "{{prep}} min prep · {{cook}} min cooking",
+    "perServing": "Per serving",
+    "yourPortion": "Your portion: {{value}}",
+    "yourPortionDetail": "{{kcal}} kcal · {{protein}} g protein",
+    "ingredients": "Ingredients",
+    "steps": "Method",
+    "allergens": "Allergens",
+    "diets": "Suitable for",
+    "equipment": "You need",
+    "noEquipment": "No cooking needed",
+    "none": "None",
+    "cost": "Estimated cost: {{value}} TL per serving",
+    "macros": {
+      "kcal": "kcal",
+      "protein": "Protein",
+      "fat": "Fat",
+      "carbs": "Carbs"
+    },
+    "cookServings": "Servings to cook"
+  },
+  "labels": {
+    "cuisine": {
+      "turk": "Turkish",
+      "balkan": "Balkan",
+      "kafkas": "Caucasian",
+      "yunan": "Greek",
+      "italyan": "Italian",
+      "ispanyol": "Spanish",
+      "fransiz": "French",
+      "orta-avrupa": "Central European",
+      "ortadogu": "Middle Eastern",
+      "iran": "Persian",
+      "kuzey-afrika": "North African",
+      "hint": "Indian",
+      "cin": "Chinese",
+      "japon": "Japanese",
+      "kore": "Korean",
+      "tay": "Thai",
+      "vietnam": "Vietnamese",
+      "meksika": "Mexican",
+      "latin-amerika": "Latin American",
+      "amerikan": "American"
+    },
+    "kind": {
+      "kahvaltilik": "Breakfast",
+      "corba": "Soup",
+      "ana-yemek": "Main",
+      "tek-kap": "One-dish meal",
+      "yan-yemek": "Side",
+      "salata": "Salad",
+      "meze": "Meze",
+      "tatli": "Dessert",
+      "atistirmalik": "Snack",
+      "icecek": "Drink"
+    },
+    "allergen": {
+      "sut": "Milk",
+      "yumurta": "Egg",
+      "gluten": "Gluten",
+      "yer-fistigi": "Peanut",
+      "kuruyemis": "Tree nuts",
+      "soya": "Soy",
+      "balik": "Fish",
+      "kabuklu-deniz": "Shellfish",
+      "susam": "Sesame",
+      "kereviz": "Celery",
+      "hardal": "Mustard",
+      "misir": "Corn"
+    },
+    "diet": {
+      "vegan": "Vegan",
+      "vejetaryen": "Vegetarian",
+      "pesketaryen": "Pescatarian",
+      "helal": "Halal"
+    },
+    "equipment": {
+      "ocak": "Stovetop",
+      "firin": "Oven",
+      "mikrodalga": "Microwave",
+      "airfryer": "Air fryer",
+      "blender": "Blender",
+      "mutfak-robotu": "Food processor",
+      "duduklu": "Pressure cooker",
+      "tost-makinesi": "Sandwich press",
+      "izgara": "Grill"
+    }
   }
 }
